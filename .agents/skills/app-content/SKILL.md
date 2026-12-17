@@ -5,59 +5,79 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Rom: von der Stadt zum Weltreich“ (`geschichte-rom`), Strang `geschichte/antike`, Deutsch und Englisch,
+Epic Geschichte (lernapps/apps#546, Issue #506). Gemeinsame Regeln des Epics: `docs/konzepte/epic/regeln.md` im Branch
+`konzepte/geschichte` von lernapps/app-templates; sie gelten vor dem Issue-Text.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lehrpläne Hessen (HE LP 6.5), Bayern (BY G6 LB5) und Nordrhein-Westfalen (NW IF2) für das Fach Geschichte; Orientierung,
+nicht Pflicht. Die Lernlandkarte (`https://lernapps.net/apps/map/geschichte.json`, Strang `antike`) sagt, welche
+Bausteine geübt werden. In Titeln und Texten steht keine Klassenstufe, weil die Themen je Bundesland in anderen Jahren
+unterrichtet werden.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `gruendung-republik`: Wiederholung `vorwissen` (`recap`: quelle-und-darstellung, monarchie, attische-demokratie);
+`gruendungssage` (gruendungssage-roms); `herrschaftsformen`; `republik` (roemische-republik); `patrizier-plebejer`
+(patrizier-und-plebejer); `familie` (roemische-familie).
+
+Kapitel 2 `weltreich-kaiserzeit`: `expansion` (expansion-roms); `krise` (krise-der-republik); `caesar-augustus`
+(caesar-und-augustus); `leben-in-rom` (leben-in-rom).
+
+Kapitel 3 `provinzen-erbe`: Wiederholung `vorwissen` (`recap`: spuren-der-vergangenheit, attische-demokratie);
+`romanisierung`; `limes`; `christen` (christen-im-roemischen-reich); `erbe` (erbe-der-antike).
+
+Aufgaben-Ids stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebung`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Eine Seite: Abschnitte `einstieg` (Szene der Familie, Quelle oder Bild), `erklaerung` (Text, Karte, Schaubild, Tabelle),
+  `uebung`. Das erste Seite jedes Kapitels beginnt mit `leitfrage` und dem Zeitstrahl (G-01), die letzte endet mit
+  `urteil` („Meine Antwort auf die Leitfrage“: `multiple-choice` Belege, `single-choice` Urteilsart).
+- Je Seite 3 bis 5 Aufgaben aus `single-choice`, `multiple-choice`, `true-false`, `number`, `ordering`, `matching`.
+- Länge: höchstens etwa 350 Wörter Lesetext je Seite.
+- Die Familie (alles erfunden, sagt jede Szene): Senator Gaius Marcius, seine Frau Fabia, Tochter Marcia, Sohn Lucius,
+  der Sklave Philon (Kapitel 1 und 2, um 63 bis 14 v. Chr.); Marcus Marcius, ein Nachfahre und Offizier am Limes um 100
+  (Kapitel 3). Echte Personen sprechen nur mit Worten aus Quellen, mit „echt“ gekennzeichnet.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Form, einfache Sprache. Fachwörter erklärt auf jeder Seite beim ersten Vorkommen und als `definition` (Glossar):
+Republik, Senat, Konsul, Volkstribun, Patrizier, Plebejer, pater familias, Provinz, Prinzipat, Limes, Romanisierung u. a.
+Jahreszahlen „753 v. Chr.“, „um 100“; Jahrhunderte „16. Jahrhundert“. Englisch: plain English, „you“, „753 BC“.
+„Kaiser“ erst ab Augustus; Augustus nannte sich „princeps“ (erster Bürger).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- `ordering`: **keine Zahl in den Optionen** (keine Jahre, Mengen, Nummern, auch nicht als Wort wie „zwölf“); Zahlen stehen
+  in Rückmeldung und Lösung.
+- Quelle: `quote` mit `origin`, `source`, `licence`, danach `table` (Quellenkärtchen: Was? Wer? Wann? Für wen? Warum?
+  Überrest oder Tradition?). Eine Übung bringt ihr Material mit (Text, Zitat, Bild), Komponenten gehen nicht als Material.
+- Karte (G-02): `vue-component KarteAnzeige` mit Ständen; Karten-Übungen mit einem `figure` (Kartenbild als SVG) oder
+  `labelled-figure` als Material.
+- Schaubild (G-03): `vue-component SchaubildAnzeige`; Übung mit Quelle als `quote`.
+- Rückmeldung (`info`, `explanation`) sagt warum, verrät die Lösung nicht.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Eigene SVG in `src/images/`, in den Daten als „Zeichnung“ oder „Nachzeichnung“ benannt, Lizenz CC0-1.0, Quelle „eigene
+Zeichnung“. Kein Text im SVG (Beschriftung über `labelled-figure` oder Props). Die Kartenbilder `karte-*.svg` sind
+aus denselben Daten wie die Karte erzeugt (Küsten: Natural Earth über world-atlas, gemeinfrei/ISC). Jede Karte, jedes
+Schaubild hat seinen Inhalt auch als Text (`nojs`, Sätze unter dem Bild).
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Antike Texte nur in eigener Übersetzung oder Nacherzählung, so gekennzeichnet: Livius, Ab urbe condita 1 und 2;
+Polybios 1 und 6; Plutarch, Tiberius Gracchus; Res Gestae Divi Augusti 34; Tacitus, Agricola 21 und Annalen 15;
+Plinius, Briefe 10,96; Juvenal, Satire 10; Vindolanda-Tafel 291. Karte und Daten: Lernlandkarte `map/geschichte.yaml`.
+Im Zweifel weglassen; was ungeprüft ist, steht im Pull Request.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Baustein in der Lernlandkarte prüfen (`strand: geschichte/antike`), Seite als `src/<kapitel>/<seite>.yaml` mit
+   `competencies`.
+2. Seite in `pages` der `chapter.yaml`, Kapitel in `chapters` der `src/app.yaml`.
+3. Muster wie oben: Einstieg, Erklärung, Übung; Deutsch und Englisch vollständig; neue Karten-Stände in
+   `src/data/rom-gebiete.yaml`, `rom-orte.yaml`.
+4. `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
