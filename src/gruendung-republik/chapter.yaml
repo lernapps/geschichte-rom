@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gründung und Republik
+  en: Founding and Republic
+summary:
+  de: "Von der Sage zur Republik: Wer in Rom herrschte und wer mitreden durfte."
+  en: "From legend to republic: who ruled Rome and who had a say."
+pages: [gruendungssage]

@@ -1,0 +1,276 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Gründungssage Roms
+  en: The founding legend of Rome
+description:
+  de: Die Sage von Romulus und Remus erzählen und erklären, warum sie keine sichere Geschichte ist.
+  en: Tell the legend of Romulus and Remus and explain why it is not safe history.
+competencies: [gruendungssage-roms]
+blocks:
+  - type: section
+    id: leitfrage
+    title:
+      de: Leitfrage des Kapitels
+      en: Key question of the chapter
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?**
+
+            Der Strahl zeigt, wann Rom bestand: von der Gründung nach der Sage bis zum Ende des Weströmischen Reiches. Davor liegen schon Ägypten und Griechenland.
+          en: |
+            **Key question: Who had a say in Rome, and how did that change?**
+
+            The line shows when Rome existed: from its founding in the legend to the end of the Western Roman Empire. Egypt and Greece come before.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: -753
+            bis: 476
+            name: { de: Rom, en: Rome }
+          frueher:
+            - { name: { de: Ägypten, en: Egypt }, jahr: -3000 }
+            - { name: { de: Griechenland, en: Greece }, jahr: -800 }
+          ereignisse:
+            - { name: { de: "Gründung nach der Sage", en: "Founding in the legend" }, jahr: -753 }
+            - { name: { de: "Beginn der Republik", en: "Start of the Republic" }, jahr: -509 }
+            - { name: { de: "Ende des Weströmischen Reiches", en: "End of the Western Roman Empire" }, jahr: 476 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl: Rom von 753 v. Chr. bis 476, nach Ägypten und Griechenland."
+              en: "Timeline: Rome from 753 BC to AD 476, after Egypt and Greece."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
+          en: "Timeline of ancient times: Rome lasts from 753 BC (founding in the legend) to AD 476 (end of the Western Roman Empire). Marked are the start of the Republic in 509 BC and the end of the Western Roman Empire in AD 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Frage in Rom
+      en: A question in Rome
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator. Heute zeigt er ihr und ihrem Bruder Lucius ein Bild der Wölfin mit den Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
+          en: |
+            **Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator. Today he shows her and her brother Lucius a picture of the she-wolf with the twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
+      - type: figure
+        image: images/woelfin.svg
+        alt:
+          de: "Zeichnung: Eine Wölfin steht über zwei Kleinkindern, die unter ihr liegen."
+          en: "Drawing: A she-wolf stands over two small children who lie under her."
+        caption:
+          de: "Zeichnung: Die Wölfin und die Zwillinge, wie die Sage sie erzählt. Das Bild zeigt keine Quelle, sondern erzählt die Sage nach."
+          en: "Drawing: The she-wolf and the twins as the legend tells it. The picture is not a source; it retells the legend."
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Sage oder Geschichte?
+      en: Legend or history?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Sage** von der Gründung Roms geht so: Zwei Brüder, Romulus und Remus, wurden als Babys am Fluss Tiber ausgesetzt. Eine Wölfin säugte sie, ein Hirte zog sie auf. Als sie groß waren, wollten sie eine Stadt gründen. Sie stritten, wer herrschen sollte. Romulus erschlug Remus und wurde der erste König von Rom. Das soll 753 v. Chr. gewesen sein. (Eigene Nacherzählung.)
+          en: |
+            The **legend** of Rome's founding goes like this: Two brothers, Romulus and Remus, were left as babies by the river Tiber. A she-wolf nursed them, and a shepherd raised them. When they were grown up they wanted to found a city. They quarrelled about who should rule. Romulus killed Remus and became the first king of Rome. This is said to have happened in 753 BC. (Own retelling.)
+      - type: definition
+        term: { de: Sage, en: Legend }
+        explanation:
+          de: Eine Erzählung darüber, wie etwas entstand. Götter, Wunder und Helden kommen oft vor. Man gab sie lange mündlich weiter, und sie veränderte sich dabei.
+          en: A story about how something began. Gods, wonders and heroes often appear. People passed it on by word of mouth for a long time, and it changed on the way.
+      - type: quote
+        text:
+          de: "Eine durstige Wölfin sei dem Wimmern der Kinder entgegengelaufen und habe ihnen so sanft die Zitzen gereicht, dass der Hirte des königlichen Viehs sie fand, wie sie die Knaben mit der Zunge leckte."
+          en: "A thirsty she-wolf is said to have run toward the whimpering of the children and to have offered them her teats so gently that the keeper of the king's herd found her licking the boys with her tongue."
+        origin:
+          author: Titus Livius
+          work: { de: "Ab urbe condita 1,4,6 (eigene Übersetzung)", en: "Ab urbe condita 1,4,6 (own translation)" }
+          year: { de: "um 27 v. Chr.", en: "about 27 BC" }
+        source:
+          de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung"
+          en: "Latin text in the public domain, English version own translation"
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+      - type: table
+        caption:
+          { de: "Quellenkärtchen: Livius über die Gründung Roms", en: "Source card: Livy on the founding of Rome" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Geschichtswerk über Rom: „Seit der Gründung der Stadt“.",
+                en: "A history of Rome: “From the Founding of the City”.",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Titus Livius, ein römischer Schriftsteller (echt).",
+                en: "Titus Livius (Livy), a Roman writer (real).",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Er schrieb ab etwa 27 v. Chr.", en: "He wrote from about 27 BC." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für gebildete Römer, die lesen konnten.", en: "For educated Romans who could read." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte die Taten des römischen Volkes festhalten und zeigen, was Rom groß machte.",
+                en: "He wanted to record the deeds of the Roman people and show what made Rome great.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Tradition: Livius erzählt weiter, was man sich erzählte. Er war nicht dabei.",
+                en: "Tradition: Livy passes on what people told. He was not there.",
+              }
+      - type: text
+        text:
+          de: |
+            Livius lebte rund 700 Jahre nach dem Jahr, das er beschreibt. Für ihn sind die Zwillinge Söhne des Kriegsgottes Mars. Ein Geschichtsbericht dagegen versucht zu sagen, was wirklich geschah, und stützt sich auf Quellen. Archäologen fanden auf dem Palatin, einem Hügel Roms, Reste von Hütten aus dem 8. Jahrhundert v. Chr. Dort lebten also früh Menschen. Für Romulus und Remus gibt es keinen Beleg.
+
+            Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des Augustus ihre eigene Herkunft sehen wollten.
+          en: |
+            Livy lived about 700 years after the year he describes. For him the twins are sons of the war god Mars. A history, by contrast, tries to say what really happened and relies on sources. Archaeologists found remains of huts from the 8th century BC on the Palatine, one of the hills of Rome. So people lived there early. There is no proof for Romulus and Remus.
+
+            Livy's book is still valuable: it shows how the Romans in the time of Augustus wanted to see their own origin.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: true-false
+        id: livius-dabei
+        text:
+          de: "Titus Livius erlebte die Gründung Roms selbst und schrieb sie auf."
+          en: "Titus Livius (Livy) experienced the founding of Rome himself and wrote it down."
+        answer: false
+        explanation:
+          de: "Livius schrieb etwa 700 Jahre nach dem Jahr 753 v. Chr. Er gab weiter, was man sich erzählte. Das nennt man Tradition."
+          en: "Livy wrote about 700 years after the year 753 BC. He passed on what people told. That is called tradition."
+      - type: single-choice
+        id: sage-aussage
+        text:
+          de: "Welche Aussage gehört in eine Sage und nicht in einen Geschichtsbericht?"
+          en: "Which statement belongs in a legend and not in a history?"
+        options:
+          - text: { de: "Eine Wölfin säugt zwei ausgesetzte Kinder.", en: "A she-wolf nurses two abandoned children." }
+            correct: true
+            info:
+              {
+                de: "Das ist ein Wunder, wie es in Sagen vorkommt. Belegen lässt es sich nicht.",
+                en: "That is a wonder of the kind legends tell. It cannot be proven.",
+              }
+          - text:
+              {
+                de: "Auf dem Palatin standen im 8. Jahrhundert v. Chr. Hütten.",
+                en: "Huts stood on the Palatine in the 8th century BC.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das haben Archäologen ausgegraben. Es ist ein Fund, kein Wunder.",
+                en: "Archaeologists dug this up. It is a find, not a wonder.",
+              }
+          - text: { de: "Livius schrieb sein Werk nach 27 v. Chr.", en: "Livy wrote his work after 27 BC." }
+            correct: false
+            info:
+              {
+                de: "Das ist eine Angabe zur Quelle und lässt sich prüfen.",
+                en: "That is a fact about the source and can be checked.",
+              }
+          - text: { de: "Rom liegt am Fluss Tiber.", en: "Rome lies on the river Tiber." }
+            correct: false
+            info: { de: "Das kann man auf jeder Karte sehen.", en: "You can see that on any map." }
+        explanation:
+          de: "Wunder, Götter und Helden sind Merkmale einer Sage. Was man prüfen kann, gehört eher in einen Geschichtsbericht."
+          en: "Wonders, gods and heroes mark a legend. What you can check belongs more in a history."
+      - type: number
+        id: livius-abstand
+        text:
+          de: "Nach der Sage wurde Rom 753 v. Chr. gegründet. Livius begann sein Werk um 27 v. Chr. Wie viele Jahre liegen dazwischen?"
+          en: "In the legend Rome was founded in 753 BC. Livy began his work about 27 BC. How many years lie between?"
+        answer: 726
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        hint:
+          de: "Beide Zahlen sind vor Christus. Das Spätere hat die kleinere Zahl."
+          en: "Both years are before Christ. The later one has the smaller number."
+        mistakes:
+          - answer: 780
+            message:
+              {
+                de: "Das ist die Summe. Beide Jahre liegen vor Christus, also rechne den Unterschied.",
+                en: "That is the sum. Both years are BC, so work out the difference.",
+              }
+        explanation:
+          de: "753 − 27 = 726. Bei Jahren vor Christus ist das Spätere die kleinere Zahl."
+          en: "753 − 27 = 726. With years BC the later year is the smaller number."
+      - type: ordering
+        id: sage-reihenfolge
+        text:
+          de: "Bringe die Sage in die Reihenfolge, in der sie erzählt wird. Das Erste steht oben."
+          en: "Put the legend in the order in which it is told. The first event comes first."
+        items:
+          - { de: "Die Zwillinge werden am Tiber ausgesetzt.", en: "The twins are left by the Tiber." }
+          - { de: "Eine Wölfin säugt sie.", en: "A she-wolf nurses them." }
+          - { de: "Ein Hirte zieht die Jungen auf.", en: "A shepherd raises the boys." }
+          - { de: "Romulus erschlägt Remus.", en: "Romulus kills Remus." }
+          - { de: "Romulus wird der erste König von Rom.", en: "Romulus becomes the first king of Rome." }
+        explanation:
+          de: "Die Sage folgt dem Leben der Brüder. Erst am Ende steht die Stadt: Sie soll 753 v. Chr. entstanden sein."
+          en: "The legend follows the brothers' lives. The city stands only at the end: it is said to have begun in 753 BC."
+      - type: multiple-choice
+        id: sage-zweifel
+        text:
+          de: "Was spricht dafür, dass die Gründungssage kein sicherer Geschichtsbericht ist? Wähle alle passenden Antworten."
+          en: "What suggests that the founding legend is not a safe history? Choose all that fit."
+        options:
+          - text: { de: "Eine Wölfin zieht Kinder groß.", en: "A she-wolf raises children." }
+            correct: true
+            info: { de: "Wunder wie dieses kennt man aus Sagen.", en: "Wonders like this are known from legends." }
+          - text: { de: "Livius schrieb rund 700 Jahre später.", en: "Livy wrote about 700 years later." }
+            correct: true
+            info:
+              {
+                de: "Er war nicht dabei und kannte nur, was man erzählte.",
+                en: "He was not there and knew only what people told.",
+              }
+          - text:
+              {
+                de: "Der Kriegsgott Mars soll der Vater der Zwillinge sein.",
+                en: "The war god Mars is said to be the father of the twins.",
+              }
+            correct: true
+            info: { de: "Götter als Eltern gehören zu Sagen.", en: "Gods as parents belong to legends." }
+          - text:
+              {
+                de: "Auf dem Palatin gibt es Reste alter Hütten.",
+                en: "There are remains of old huts on the Palatine.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dieser Fund zeigt, dass dort früh Menschen lebten. Er spricht nicht gegen die Sage, belegt aber auch keine Zwillinge.",
+                en: "This find shows that people lived there early. It does not speak against the legend, but it does not prove any twins either.",
+              }
+        explanation:
+          de: "Wunder, Götter und ein großer Abstand zur Zeit sind Warnzeichen. Funde dagegen sind Überreste."
+          en: "Wonders, gods and a long gap in time are warning signs. Finds, on the other hand, are remains."

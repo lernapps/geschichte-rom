@@ -1,10 +1,17 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/antike
+title:
+  de: "Rom: von der Stadt zum Weltreich"
+  en: "Rome: from a city to a world empire"
+intro:
+  de: |
+    Rom war einmal eine Stadt am Fluss Tiber. Später beherrschte es das ganze Mittelmeer und viele Länder darum herum. Du begleitest eine **erfundene** römische Familie: den Senator Gaius Marcius, seine Frau Fabia, ihre Kinder Marcia und Lucius und den Sklaven Philon. Später triffst du ihren Nachfahren Marcus, einen Offizier am Limes. Echte Menschen kommen nur mit Worten aus Quellen vor.
+
+    Auf dem Weg fragst du immer wieder: Ist das Sage oder Geschichte? Wer erzählt hier, und warum? Und du siehst die Karte des Reiches wachsen.
+  en: |
+    Rome was once a city on the river Tiber. Later it ruled the whole Mediterranean and many lands around it. You follow an **invented** Roman family: the senator Gaius Marcius, his wife Fabia, their children Marcia and Lucius and the slave Philon. Later you meet their descendant Marcus, an officer on the limes. Real people appear only with words from sources.
+
+    On the way you keep asking: Is this legend or history? Who is telling this, and why? And you watch the map of the empire grow.
+languages: [de, en]
+chapters: [gruendung-republik]
