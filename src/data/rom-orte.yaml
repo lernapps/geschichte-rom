@@ -1,0 +1,94 @@
+# Orte der Karte des Römischen Reiches (Längen und Breiten nach allgemein bekannten Angaben)
+# Projektion x = (Länge + 11) * 12, y = (56 - Breite) * 15.7.
+- id: "rom"
+  name: { "de": "Rom", "en": "Rome" }
+  x: 282.0
+  y: 221.4
+- id: "tarent"
+  name: { "de": "Tarent", "en": "Tarentum" }
+  x: 338.4
+  y: 243.3
+- id: "karthago"
+  name: { "de": "Karthago", "en": "Carthage" }
+  x: 255.6
+  y: 300.7
+- id: "cannae"
+  name: { "de": "Cannae", "en": "Cannae" }
+  x: 325.2
+  y: 230.8
+- id: "syrakus"
+  name: { "de": "Syrakus", "en": "Syracuse" }
+  x: 315.6
+  y: 296.7
+- id: "korinth"
+  name: { "de": "Korinth", "en": "Corinth" }
+  x: 406.8
+  y: 284.2
+- id: "pergamon"
+  name: { "de": "Pergamon", "en": "Pergamum" }
+  x: 458.4
+  y: 265.3
+- id: "numantia"
+  name: { "de": "Numantia", "en": "Numantia" }
+  x: 103.2
+  y: 222.9
+- id: "alesia"
+  name: { "de": "Alesia", "en": "Alesia" }
+  x: 186.0
+  y: 133.4
+- id: "pharsalos"
+  name: { "de": "Pharsalos", "en": "Pharsalus" }
+  x: 400.8
+  y: 262.2
+- id: "actium"
+  name: { "de": "Actium", "en": "Actium" }
+  x: 380.4
+  y: 267.7
+- id: "alexandria"
+  name: { "de": "Alexandria", "en": "Alexandria" }
+  x: 490.8
+  y: 389.4
+- id: "koeln"
+  name: { "de": "Köln", "en": "Cologne" }
+  x: 215.4
+  y: 79.4
+- id: "mainz"
+  name: { "de": "Mainz", "en": "Mainz" }
+  x: 231.2
+  y: 94.2
+- id: "trier"
+  name: { "de": "Trier", "en": "Trier" }
+  x: 211.7
+  y: 98.1
+- id: "xanten"
+  name: { "de": "Xanten", "en": "Xanten" }
+  x: 209.4
+  y: 68.1
+- id: "augsburg"
+  name: { "de": "Augsburg", "en": "Augsburg" }
+  x: 262.8
+  y: 119.8
+- id: "regensburg"
+  name: { "de": "Regensburg", "en": "Regensburg" }
+  x: 277.2
+  y: 109.9
+- id: "kalkriese"
+  name: { "de": "Kalkriese", "en": "Kalkriese" }
+  x: 229.6
+  y: 56.5
+- id: "vindolanda"
+  name: { "de": "Vindolanda", "en": "Vindolanda" }
+  x: 103.7
+  y: 15.7
+- id: "london"
+  name: { "de": "Londinium", "en": "Londinium" }
+  x: 130.8
+  y: 70.6
+- id: "jerusalem"
+  name: { "de": "Jerusalem", "en": "Jerusalem" }
+  x: 554.4
+  y: 379.9
+- id: "konstantinopel"
+  name: { "de": "Byzanz", "en": "Byzantium" }
+  x: 479.8
+  y: 235.5

@@ -1,0 +1,272 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alltag im antiken Rom
+  en: Daily life in ancient Rome
+description:
+  de: "Das Alltagsleben in der Großstadt Rom beschreiben: Wohnen, Thermen, Forum und Brot und Spiele."
+  en: "Describe daily life in the big city of Rome: housing, baths, forum and bread and games."
+competencies: [leben-in-rom]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Gang durch die Stadt
+      en: A walk through the city
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 10 v. Chr.** Philon (erfunden) wurde freigelassen. Heute führt er den Nachbarjungen durch die Stadt. Schätzungen sagen: Rund eine Million Menschen leben hier. Auf dem **Forum**, dem Platz im Zentrum, stehen Tempel, Gerichte und Marktstände. Die meisten wohnen aber ganz anders als Gaius.
+          en: |
+            **Rome, in the year 10 BC.** Philon (invented) has been set free. Today he leads the boy next door through the city. Estimates say: about a million people live here. On the **forum**, the square in the centre, stand temples, courts and market stalls. But most people live very differently from Gaius.
+  - type: section
+    id: erklaerung
+    title:
+      de: Wohnen, Baden, Brot und Spiele
+      en: Housing, bathing, bread and games
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die meisten Römer mieteten eine Wohnung in einer **Insula**, einem Mietshaus mit mehreren Stockwerken. Unten lagen Läden. Oben wurden die Zimmer kleiner, heißer und billiger. Es gab kaum fließendes Wasser: Man holte es am Brunnen. Feuer war eine große Gefahr. Reiche wie Gaius wohnten in einem eigenen Haus mit Hof.
+
+            In den **Thermen**, den öffentlichen Bädern, wuschen sich die Römer, trieben Sport und trafen Freunde. Der Eintritt war billig.
+
+            Der Kaiser sorgte für die Stadt: Er ließ Getreide verteilen und gab Spiele: Wagenrennen im Circus Maximus und später Kämpfe im Kolosseum. Ein Dichter spottete darüber.
+          en: |
+            Most Romans rented a flat in an **insula**, a block of flats with several floors. Shops lay on the ground floor. Higher up the rooms became smaller, hotter and cheaper. There was hardly any running water: people fetched it from the fountain. Fire was a great danger. Rich people like Gaius lived in a house of their own with a courtyard.
+
+            In the **baths** (thermae), the public bathhouses, Romans washed, did sport and met friends. Entry was cheap.
+
+            The emperor cared for the city: he had grain handed out and gave games: chariot races in the Circus Maximus and later fights in the Colosseum. A poet mocked this.
+      - type: labelled-figure
+        image: images/insula.svg
+        alt:
+          de: "Zeichnung eines Mietshauses im Querschnitt mit fünf Stockwerken. Unten, bei Marke 1, liegen drei Läden. Bei Marke 2 liegen die größeren Wohnungen der unteren Stockwerke. Bei Marke 3 liegen die kleinen Zimmer ganz oben. Bei Marke 4 steht ein Brunnen vor dem Haus."
+          en: "Drawing of a block of flats in cross-section with five floors. At the bottom, at marker 1, are three shops. At marker 2 are the larger flats of the lower floors. At marker 3 are the small rooms right at the top. At marker 4 a fountain stands in front of the house."
+        caption:
+          {
+            de: "Zeichnung: Eine Insula (Mietshaus) im Querschnitt",
+            en: "Drawing: an insula (block of flats) in cross-section",
+          }
+        source: { de: "eigene Zeichnung", en: "own drawing" }
+        licence: CC0-1.0
+        legend: true
+        labels:
+          - { marker: "1", x: 36, y: 90, text: { de: "Läden im Erdgeschoss", en: "Shops on the ground floor" } }
+          - { marker: "2", x: 36, y: 62, text: { de: "größere Wohnungen unten", en: "larger flats below" } }
+          - { marker: "3", x: 36, y: 30, text: { de: "kleine, heiße Zimmer oben", en: "small, hot rooms at the top" } }
+          - { marker: "4", x: 86, y: 82, text: { de: "Brunnen auf der Straße", en: "fountain in the street" } }
+      - type: definition
+        term: { de: Insula, en: Insula }
+        explanation:
+          de: Ein römisches Mietshaus mit mehreren Stockwerken. Es gab oft Feuer, und Wasser holte man am Brunnen.
+          en: A Roman block of rented flats with several floors. Fires were frequent, and people fetched water at the fountain.
+      - type: quote
+        text:
+          de: "Das Volk, das einst Heere, Ämter und alles vergab, hält sich jetzt zurück und wünscht sich nur noch zwei Dinge: Brot und Spiele."
+          en: "The people, who once gave out armies, offices and everything, now hold back and wish for only two things: bread and games."
+        origin:
+          author: Juvenal
+          work:
+            {
+              de: "Satire 10, Verse 78 bis 81 (eigene Übersetzung, sinngemäß)",
+              en: "Satire 10, lines 78 to 81 (own translation, in sense)",
+            }
+          year: { de: "um 110 n. Chr.", en: "about AD 110" }
+        source:
+          {
+            de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
+            en: "Latin text in the public domain, English version own translation",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Juvenal über Brot und Spiele", en: "Source card: Juvenal on bread and games" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Spottschrift (Satire) in Versen", en: "A mocking poem (satire)" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Juvenal, ein römischer Dichter (echt)", en: "Juvenal, a Roman poet (real)" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 110 n. Chr.", en: "about AD 110" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für gebildete Leser in Rom", en: "For educated readers in Rome" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er spottet: Das Volk gibt sich mit Geschenken zufrieden und will nicht mehr mitbestimmen. Er übertreibt.",
+                en: "He mocks: the people are content with gifts and no longer want a say. He exaggerates.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - { de: "Tradition: absichtlich geschrieben", en: "Intentional: written on purpose" }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: insula-teile
+        text:
+          de: "Die Zeichnung zeigt eine Insula. Ordne jeder Marke ihre Bedeutung zu."
+          en: "The drawing shows an insula. Match each marker to its meaning."
+        material:
+          - type: labelled-figure
+            image: images/insula.svg
+            legend: false
+            alt:
+              de: "Zeichnung eines Mietshauses im Querschnitt mit fünf Stockwerken. Marke A liegt unten im Erdgeschoss, B in den unteren Stockwerken, C ganz oben unter dem Dach, D bei dem Brunnen vor dem Haus."
+              en: "Drawing of a block of flats in cross-section with five floors. Marker A is on the ground floor, B on the lower floors, C right at the top under the roof, D at the fountain in front of the house."
+            caption: { de: "Zeichnung einer Insula", en: "Drawing of an insula" }
+            source: { de: "eigene Zeichnung", en: "own drawing" }
+            licence: CC0-1.0
+            labels:
+              - { marker: A, x: 36, y: 90, text: { de: "Läden", en: "Shops" } }
+              - { marker: B, x: 36, y: 62, text: { de: "größere Wohnungen", en: "larger flats" } }
+              - { marker: C, x: 36, y: 30, text: { de: "kleine, heiße Zimmer", en: "small, hot rooms" } }
+              - { marker: D, x: 86, y: 82, text: { de: "Wasserstelle", en: "water source" } }
+        pairsFrom: material
+        explanation:
+          de: "Unten Läden, in der Mitte bessere Wohnungen, oben kleine Zimmer. Wasser holte man auf der Straße."
+          en: "Shops below, better flats in the middle, small rooms at the top. Water was fetched in the street."
+      - type: single-choice
+        id: juvenal-brot
+        text:
+          de: "Juvenal schreibt, das Volk wünsche sich nur „Brot und Spiele“. Was meint er damit?"
+          en: "Juvenal writes that the people wish only for “bread and games”. What does he mean?"
+        options:
+          - text:
+              {
+                de: "Das Volk gibt sich mit Essen und Unterhaltung zufrieden und kümmert sich nicht mehr um Politik.",
+                en: "The people are content with food and entertainment and no longer care about politics.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das ist Spott über die Menschen in der Kaiserzeit.",
+                en: "That is mockery of the people of the imperial age.",
+              }
+          - text: { de: "Das Volk verlangt, dass es Bäckereien gibt.", en: "The people demand that there be bakeries." }
+            correct: false
+            info:
+              {
+                de: "Es geht um Geschenke von oben, nicht um Bäckereien.",
+                en: "It is about gifts from above, not about bakeries.",
+              }
+          - text: { de: "Das Volk will in den Krieg ziehen.", en: "The people want to go to war." }
+            correct: false
+            info:
+              {
+                de: "Juvenal sagt das Gegenteil: Es hält sich zurück.",
+                en: "Juvenal says the opposite: they hold back.",
+              }
+        explanation:
+          de: "Der Dichter übertreibt, aber er zeigt: Der Kaiser kaufte Zufriedenheit mit Getreide und Spielen."
+          en: "The poet exaggerates, but he shows: the emperor bought contentment with grain and games."
+      - type: multiple-choice
+        id: thermen
+        text:
+          de: "Wozu gingen die Römer in die Thermen? Wähle alle richtigen Antworten."
+          en: "What did Romans go to the baths for? Choose all correct answers."
+        options:
+          - text: { de: "Sich waschen und baden", en: "To wash and bathe" }
+            correct: true
+            info: { de: "Wohnungen hatten kaum Bäder.", en: "Flats had hardly any baths." }
+          - text: { de: "Sport treiben", en: "To do sport" }
+            correct: true
+            info: { de: "Dazu gab es Höfe und Räume.", en: "There were courtyards and rooms for it." }
+          - text: { de: "Freunde treffen und reden", en: "To meet friends and talk" }
+            correct: true
+            info: { de: "Die Thermen waren ein Treffpunkt.", en: "The baths were a meeting place." }
+          - text: { de: "Gesetze beschließen", en: "To pass laws" }
+            correct: false
+            info:
+              {
+                de: "Gesetze beschloss man in Versammlungen, nicht in den Bädern.",
+                en: "Laws were passed in assemblies, not in the baths.",
+              }
+        explanation:
+          de: "Die Thermen waren Bad, Sportplatz und Treffpunkt in einem."
+          en: "The baths were bathhouse, sports ground and meeting place in one."
+      - type: true-false
+        id: wasser-wohnung
+        text:
+          de: "In den meisten Wohnungen einer Insula floss Wasser aus dem Hahn."
+          en: "In most flats of an insula water ran from a tap."
+        answer: false
+        explanation:
+          de: "Fließendes Wasser gab es kaum. Die Bewohner holten es am Brunnen auf der Straße."
+          en: "There was hardly any running water. The residents fetched it from the fountain in the street."
+  - type: section
+    id: urteil
+    title:
+      de: Meine Antwort auf die Leitfrage
+      en: My answer to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?** Wähle Belege und ein Urteil.
+          en: |
+            The **key question** of this chapter was: **How did the city of Rome become a world empire, and what did that do to the city?** Choose evidence and a judgement.
+      - type: multiple-choice
+        id: urteil-weltreich-belege
+        text:
+          de: "Welche Belege passen zur Leitfrage? Wähle alle passenden."
+          en: "Which pieces of evidence fit the key question? Choose all that fit."
+        options:
+          - text:
+              {
+                de: "Rom eroberte Karthago, Griechenland und Gallien.",
+                en: "Rome conquered Carthage, Greece and Gaul.",
+              }
+            correct: true
+            info: { de: "So wuchs das Reich.", en: "That is how the empire grew." }
+          - text:
+              {
+                de: "Reiche Römer kauften Land und Sklaven, Bauern verarmten.",
+                en: "Rich Romans bought land and slaves, farmers grew poor.",
+              }
+            correct: true
+            info: { de: "Das zeigt, was der Erfolg in Rom auslöste.", en: "That shows what success set off in Rome." }
+          - text:
+              {
+                de: "Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps.",
+                en: "Professional armies followed their generals, and Augustus became princeps.",
+              }
+            correct: true
+            info: { de: "Aus der Republik wurde ein Kaiserreich.", en: "The republic became an empire." }
+          - text: { de: "Rom blieb eine kleine Stadt am Tiber.", en: "Rome stayed a small city on the Tiber." }
+            correct: false
+            info: { de: "Rom wurde eine Millionenstadt.", en: "Rome became a city of about a million." }
+        explanation:
+          de: "Belege zeigen das Wachsen des Reiches und die Folgen für die Stadt."
+          en: "Evidence shows the growth of the empire and its results for the city."
+      - type: single-choice
+        id: urteil-weltreich
+        text:
+          de: "Welches Urteil passt am besten?"
+          en: "Which judgement fits best?"
+        options:
+          - text:
+              {
+                de: "Die Eroberungen machten Rom reich und groß, brachten aber Streit, Bürgerkrieg und am Ende die Herrschaft eines Einzelnen.",
+                en: "The conquests made Rome rich and large but brought quarrels, civil war and in the end rule by one man.",
+              }
+            correct: true
+            info: { de: "Es nennt Gewinn und Preis.", en: "It names gain and price." }
+          - text:
+              {
+                de: "Die Eroberungen waren für alle in Rom nur gut.",
+                en: "The conquests were only good for everyone in Rome.",
+              }
+            correct: false
+            info: { de: "Arme Bauern und Sklaven litten.", en: "Poor farmers and slaves suffered." }
+          - text: { de: "Die Eroberungen änderten Rom nicht.", en: "The conquests did not change Rome." }
+            correct: false
+            info:
+              { de: "Sie veränderten Politik, Heer und Alltag.", en: "They changed politics, army and everyday life." }
+        explanation:
+          de: "Ein gutes Urteil wägt ab: Was gewann Rom, und was kostete es?"
+          en: "A good judgement weighs up: what did Rome gain, and what did it cost?"

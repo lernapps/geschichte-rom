@@ -1,0 +1,208 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Krise der Republik
+  en: The crisis of the republic
+description:
+  de: "Erklären, wie die Eroberungen zu Konflikten in Rom führten und die Republik in eine Krise stürzten."
+  en: "Explain how the conquests led to conflicts in Rome and threw the republic into crisis."
+competencies: [krise-der-republik]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Rede vor dem Volk
+      en: A speech to the people
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Gaius gibt ihm eine alte Rede zu lesen.
+          en: |
+            **Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. Gaius gives him an old speech to read.
+      - type: quote
+        text:
+          de: "Die wilden Tiere in Italien haben jedes eine Höhle und ein Lager. Die Männer aber, die für Italien kämpfen und sterben, haben nichts als Luft und Licht. Ohne Haus und ohne festen Ort irren sie mit Frau und Kindern umher."
+          en: "The wild animals in Italy each have a den and a lair. But the men who fight and die for Italy have nothing but air and light. Without a house and without a fixed place they wander about with wife and children."
+        origin:
+          author: Plutarch
+          work:
+            {
+              de: "Tiberius Gracchus 9 (eigene Übersetzung, gekürzt; Rede des Tiberius Gracchus)",
+              en: "Tiberius Gracchus 9 (own translation, shortened; speech of Tiberius Gracchus)",
+            }
+          year: { de: "um 100 n. Chr.", en: "about AD 100" }
+        source:
+          {
+            de: "Griechischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
+            en: "Greek text in the public domain, English version own translation",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen: Rede des Tiberius Gracchus bei Plutarch",
+            en: "Source card: speech of Tiberius Gracchus in Plutarch",
+          }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Rede, wiedergegeben in einer Lebensbeschreibung", en: "A speech, reported in a biography" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Gesprochen von Tiberius Gracchus (echt), aufgeschrieben von dem Griechen Plutarch (echt)",
+                en: "Spoken by Tiberius Gracchus (real), written down by the Greek Plutarch (real)",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Rede 133 v. Chr., Text um 100 n. Chr.", en: "Speech 133 BC, text about AD 100" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leser im Römischen Reich", en: "For readers in the Roman Empire" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Plutarch wollte berühmte Männer als Vorbilder oder Warnung zeigen.",
+                en: "Plutarch wanted to show famous men as models or warnings.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede.",
+                en: "Intentional (tradition): Plutarch wrote about 230 years later. The words may not be exactly those of the speech.",
+              }
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie aus Siegen Streit wurde
+      en: How victories became conflict
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und ließen es von Sklaven bewirtschaften, auf riesigen Gütern. Kleine Bauern waren lange im Heer. Ihre Höfe verfielen, sie verloren sie und zogen arm nach Rom.
+
+            133 v. Chr. wollte der **Volkstribun** Tiberius Gracchus Staatsland an arme Bürger verteilen. Er wurde im Streit getötet, ebenso später sein Bruder Gaius. Um 107 v. Chr. machte der Feldherr Marius das Heer zu einem **Berufsheer**: Soldaten dienten gegen Sold und hofften auf Land vom Feldherrn. Sie folgten nun ihm und nicht mehr dem Staat. So konnten Feldherren wie Sulla mit ihren Soldaten gegen Rom ziehen. 73 bis 71 v. Chr. erhob sich der Sklave Spartacus mit vielen Sklaven. Die Republik geriet in Bürgerkriege.
+          en: |
+            The conquests brought loot and many slaves. Rich Romans bought land and had slaves farm it on huge estates. Small farmers were in the army for a long time. Their farms fell into ruin, they lost them and moved to Rome poor.
+
+            In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state land to poor citizens. He was killed in the quarrel, and later so was his brother Gaius. About 107 BC the general Marius turned the army into a **professional army**: soldiers served for pay and hoped for land from their general. Now they followed him and no longer the state. So generals like Sulla could march on Rome with their soldiers. From 73 to 71 BC the slave Spartacus rose with many slaves. The republic slid into civil wars.
+      - type: definition
+        term: { de: Berufsheer, en: Professional army }
+        explanation:
+          de: Ein Heer, dessen Soldaten Sold bekommen und viele Jahre dienen. Es gehorcht oft seinem Feldherrn.
+          en: An army whose soldiers receive pay and serve many years. It often obeys its general.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: krise-kette
+        text:
+          de: "Bringe die Ursachenkette in die richtige Reihenfolge. Die früheste Ursache steht oben."
+          en: "Put the chain of causes in the right order. The earliest cause comes first."
+        items:
+          - { de: "Rom erobert viele Länder.", en: "Rome conquers many lands." }
+          - {
+              de: "Reiche kaufen Land und lassen Sklaven darauf arbeiten.",
+              en: "Rich men buy land and have slaves work on it.",
+            }
+          - {
+              de: "Kleinbauern verlieren ihre Höfe und ziehen in die Stadt.",
+              en: "Small farmers lose their farms and move to the city.",
+            }
+          - {
+              de: "Tiberius Gracchus will Land an Arme verteilen.",
+              en: "Tiberius Gracchus wants to give land to the poor.",
+            }
+        explanation:
+          de: "Aus den Eroberungen folgte die Not der Bauern, und daraus folgte der Streit um das Land."
+          en: "The conquests led to the farmers' hardship, and that led to the struggle over land."
+      - type: matching
+        id: krise-personen
+        text:
+          de: "Ordne jede Person oder Gruppe ihrer Rolle in der Krise zu."
+          en: "Match each person or group to their role in the crisis."
+        pairs:
+          - left: { de: Tiberius Gracchus, en: Tiberius Gracchus }
+            right: { de: "wollte Land an arme Bürger verteilen", en: "wanted to give land to poor citizens" }
+          - left: { de: Marius, en: Marius }
+            right: { de: "machte das Heer zu einem Berufsheer", en: "made the army a professional army" }
+          - left: { de: Sulla, en: Sulla }
+            right: { de: "zog mit seinem Heer gegen Rom", en: "marched on Rome with his army" }
+          - left: { de: Spartacus, en: Spartacus }
+            right: { de: "führte einen Aufstand von Sklaven an", en: "led a revolt of slaves" }
+        explanation:
+          de: "Alle vier zeigen, dass die alte Ordnung die Spannungen nicht mehr hielt."
+          en: "All four show that the old order could no longer hold the tensions."
+      - type: single-choice
+        id: berufsheer-gefahr
+        text:
+          de: "Warum war ein Berufsheer für die Republik gefährlich?"
+          en: "Why was a professional army dangerous for the republic?"
+        options:
+          - text:
+              {
+                de: "Die Soldaten hingen vom Feldherrn ab, der ihnen Sold und Land versprach, und folgten ihm auch gegen den Staat.",
+                en: "The soldiers depended on their general, who promised them pay and land, and followed him even against the state.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Treue ging vom Staat auf den Feldherrn über.",
+                en: "Loyalty passed from the state to the general.",
+              }
+          - text:
+              {
+                de: "Berufssoldaten kämpften schlechter als Bauern.",
+                en: "Professional soldiers fought worse than farmers.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie waren gut ausgebildet. Das Problem war ihre Treue.",
+                en: "They were well trained. The problem was their loyalty.",
+              }
+          - text: { de: "Es gab kein Geld mehr für Waffen.", en: "There was no more money for weapons." }
+            correct: false
+            info: { de: "Die Eroberungen brachten viel Beute.", en: "The conquests brought a great deal of loot." }
+        explanation:
+          de: "Wer Soldaten bezahlte und versorgte, hatte ihre Gefolgschaft. Das schwächte die Republik."
+          en: "Whoever paid and provided for soldiers had their loyalty. That weakened the republic."
+      - type: multiple-choice
+        id: krise-ursachen
+        text:
+          de: "Was gehörte zu den Ursachen der Krise? Wähle alle passenden Antworten."
+          en: "What was among the causes of the crisis? Choose all that fit."
+        options:
+          - text: { de: "Große Güter, die von Sklaven bewirtschaftet wurden", en: "Huge estates farmed by slaves" }
+            correct: true
+            info:
+              { de: "Freie Bauern verloren ihre Arbeit und ihr Land.", en: "Free farmers lost their work and land." }
+          - text: { de: "Soldaten, die ihrem Feldherrn folgten", en: "Soldiers who followed their general" }
+            correct: true
+            info: { de: "Daraus entstanden Bürgerkriege.", en: "Civil wars arose from that." }
+          - text: { de: "Streit um die Verteilung von Land", en: "Quarrel over the sharing of land" }
+            correct: true
+            info:
+              {
+                de: "Daran stritten sich Gracchen und ihre Gegner.",
+                en: "The Gracchi and their opponents fought over it.",
+              }
+          - text: { de: "Der Verlust aller eroberten Gebiete", en: "The loss of all conquered areas" }
+            correct: false
+            info:
+              {
+                de: "Rom behielt seine Gebiete. Die Krise entstand gerade aus dem Erfolg.",
+                en: "Rome kept its areas. The crisis arose from success.",
+              }
+        explanation:
+          de: "Die Krise wuchs aus den Folgen des Erfolgs: Reichtum, Sklaverei und mächtige Feldherren."
+          en: "The crisis grew from the results of success: wealth, slavery and powerful generals."
+      - type: true-false
+        id: gracchen-ende
+        text:
+          de: "Tiberius Gracchus und sein Bruder Gaius starben gewaltsam im Streit mit ihren Gegnern."
+          en: "Tiberius Gracchus and his brother Gaius died violently in the quarrel with their opponents."
+        answer: true
+        explanation:
+          de: "Beide kamen im Streit um ihre Reformen ums Leben. Politik wurde in Rom gefährlicher."
+          en: "Both died in the quarrel over their reforms. Politics in Rome became more dangerous."

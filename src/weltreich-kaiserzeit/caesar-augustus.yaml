@@ -1,0 +1,314 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Caesar, Augustus und das Prinzipat
+  en: Caesar, Augustus and the Principate
+description:
+  de: "Erklären, wie Caesar und Augustus die Alleinherrschaft errichteten und wie aus der Republik das Kaisertum wurde."
+  en: "Explain how Caesar and Augustus set up sole rule and how the republic became an empire."
+competencies: [caesar-und-augustus]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Quellen eines Herrschers
+      en: Two sources of one ruler
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 44 v. Chr.** Senatoren ermorden Caesar. Er hatte sich zum Diktator auf Lebenszeit machen lassen. Gaius Marcius (erfunden) sagt: „Sie wollten die Republik retten. Aber der Streit geht weiter.“ Am Ende siegt Caesars Adoptivsohn Octavian. Er nennt sich später **Augustus**. Was er über sich sagte, kannst du lesen und auf einer Münze sehen.
+          en: |
+            **Rome, in the year 44 BC.** Senators murder Caesar. He had had himself made dictator for life. Gaius Marcius (invented) says: “They wanted to save the republic. But the fight goes on.” In the end Caesar's adopted son Octavian wins. Later he calls himself **Augustus**. What he said about himself you can read and see on a coin.
+      - type: quote
+        text:
+          de: "Nachdem ich die Bürgerkriege beendet hatte, gab ich die Staatsgewalt aus meiner Macht dem Senat und dem römischen Volk zurück. Seit dieser Zeit übertraf ich alle an Ansehen, an Amtsgewalt aber besaß ich nicht mehr als die anderen, die mit mir im Amt waren."
+          en: "After I had ended the civil wars, I gave the power of the state back from my hands to the senate and the Roman people. Since that time I surpassed all in standing, but in official power I had no more than the others who held office with me."
+        origin:
+          author: Augustus
+          work:
+            {
+              de: "Tatenbericht (Res Gestae) 34 (eigene Übersetzung, gekürzt)",
+              en: "Deeds of the Divine Augustus (Res Gestae) 34 (own translation, shortened)",
+            }
+          year: { de: "um 14 n. Chr.", en: "about AD 14" }
+        source:
+          {
+            de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
+            en: "Latin text in the public domain, English version own translation",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Der Tatenbericht des Augustus", en: "Source card: the Deeds of Augustus" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Text über seine Taten, auf Pfeilern vor seinem Grab aufgestellt",
+                en: "A text about his deeds, set up on pillars in front of his tomb",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Augustus selbst (echt)", en: "Augustus himself (real)" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 14 n. Chr., kurz vor seinem Tod", en: "about AD 14, shortly before his death" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für alle Römer, die ihn lesen sollten", en: "For all Romans who were meant to read it" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte als gerechter Retter der Republik gelten.",
+                en: "He wanted to be seen as a just saviour of the republic.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich für die Nachwelt geschrieben",
+                en: "Intentional: written on purpose for posterity",
+              }
+      - type: figure
+        image: images/muenze-krokodil.svg
+        alt:
+          de: "Zeichnung einer Silbermünze. Ein Krokodil liegt an einer Kette neben einer Palme."
+          en: "Drawing of a silver coin. A crocodile lies on a chain next to a palm tree."
+        caption:
+          de: "Nachzeichnung (Darstellung) eines Denars von etwa 28 v. Chr. Das Original zeigt auf der Vorderseite den Kopf des Octavian und auf der Rückseite ein Krokodil mit der Umschrift AEGVPTO CAPTA („Ägypten erobert“)."
+          en: "Redrawing (account) of a denarius of about 28 BC. The original shows the head of Octavian on the front and a crocodile on the back with the inscription AEGVPTO CAPTA (“Egypt captured”)."
+        source: { de: "eigene Nachzeichnung eines römischen Münztyps", en: "own redrawing of a Roman coin type" }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Die Münze mit dem Krokodil", en: "Source card: the coin with the crocodile" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Silbermünze (Denar)", en: "A silver coin (denarius)" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Octavian ließ sie prägen (echt)", en: "Octavian had it minted (real)" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 28 v. Chr.", en: "about 28 BC" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für alle, die damit bezahlten", en: "For everyone who paid with it" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er wollte den Sieg über Ägypten feiern.", en: "He wanted to celebrate the victory over Egypt." }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Das Bild wurde mit Absicht gewählt. Die Münze selbst ist ein erhaltener Gegenstand.",
+                en: "Intentional: the picture was chosen on purpose. The coin itself is an object that survived.",
+              }
+  - type: section
+    id: erklaerung
+    title:
+      de: Vom Diktator zum Princeps
+      en: From dictator to princeps
+    blocks:
+      - type: text
+        text:
+          de: |
+            Caesar eroberte 58 bis 50 v. Chr. Gallien. 49 v. Chr. zog er mit seinem Heer über den Rubikon nach Italien und begann einen Bürgerkrieg. Er siegte und wurde Diktator auf Lebenszeit. 44 v. Chr. ermordeten ihn Senatoren.
+
+            Octavian besiegte 31 v. Chr. bei Actium Marcus Antonius und Kleopatra. 27 v. Chr. gab ihm der Senat den Ehrennamen **Augustus**. Er nannte sich nur **Princeps**, „erster Bürger“, und ließ Senat und Ämter bestehen. Doch das Heer gehorchte ihm, und er bezahlte es. So entstand das **Prinzipat**, die Kaiserzeit. Sie brachte lange Frieden, die „Pax Augusta“.
+          en: |
+            Caesar conquered Gaul from 58 to 50 BC. In 49 BC he crossed the Rubicon into Italy with his army and began a civil war. He won and became dictator for life. In 44 BC senators murdered him.
+
+            In 31 BC Octavian defeated Marcus Antonius and Cleopatra at Actium. In 27 BC the senate gave him the honorary name **Augustus**. He called himself only **princeps**, “first citizen”, and let senate and offices continue. But the army obeyed him, and he paid it. So the **principate**, the imperial age, arose. It brought a long peace, the “Pax Augusta”.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: princeps
+              art: herrscher
+              platz: oben
+              name: { de: "Augustus, der Princeps", en: "Augustus, the princeps" }
+              zeile: { de: "erster Bürger", en: "first citizen" }
+              satzVon: { de: "Der Princeps", en: "The princeps" }
+              satzNach: { de: "den Princeps", en: "the princeps" }
+            - id: senat
+              art: versammlung
+              platz: links
+              name: { de: "Senat", en: "Senate" }
+              zeile: { de: "bleibt bestehen", en: "continues" }
+              satzVon: { de: "Der Senat", en: "The senate" }
+              satzNach: { de: "den Senat", en: "the senate" }
+            - id: heer
+              art: amt
+              platz: rechts
+              name: { de: "Heer", en: "Army" }
+              zeile: { de: "Berufssoldaten", en: "professional soldiers" }
+              satzVon: { de: "Das Heer", en: "The army" }
+              satzNach: { de: "das Heer", en: "the army" }
+            - id: volk
+              art: volk
+              platz: unten-links
+              name: { de: "Bürger", en: "Citizens" }
+              zeile: { de: "Volksversammlung", en: "assembly" }
+              satzVon: { de: "Die Bürger", en: "The citizens" }
+              satzNach: { de: "die Bürger", en: "the citizens" }
+              mehrzahl: true
+            - id: beamte
+              art: amt
+              platz: unten-rechts
+              name: { de: "Beamte", en: "Officials" }
+              zeile: { de: "Konsuln und andere", en: "consuls and others" }
+              satzVon: { de: "Die Beamten", en: "The officials" }
+              satzNach: { de: "die Beamten", en: "the officials" }
+              mehrzahl: true
+          pfeile:
+            - { von: princeps, nach: heer, verb: befehligt }
+            - { von: senat, nach: princeps, verb: beraet }
+            - { von: volk, nach: beamte, verb: waehlt, weg: { de: "14", en: "14" } }
+            - { von: senat, nach: beamte, verb: waehlt }
+          verben:
+            - {
+                id: befehligt,
+                text: { de: "befehligt und bezahlt", en: "commands and pays" },
+                mehr: { de: "befehligen und bezahlen", en: "command and pay" },
+              }
+            - { id: beraet, text: { de: berät, en: advises }, mehr: { de: beraten, en: advise } }
+            - { id: waehlt, text: { de: wählt, en: elects }, mehr: { de: wählen, en: elect } }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+            weg: { de: bis, en: until }
+            titel: { de: "Schaubild: Das Prinzipat des Augustus", en: "Diagram: the principate of Augustus" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Amt, en: Office }
+            versammlung: { de: Versammlung, en: Assembly }
+            herrscher: { de: Herrscher, en: Ruler }
+        nojs:
+          de: "Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Heer. Der Senat berät den Princeps und wählt die Beamten. Die Bürger wählten die Beamten früher selbst, seit 14 n. Chr. nicht mehr."
+          en: "Diagram of the principate: The princeps commands and pays the army. The senate advises the princeps and elects the officials. The citizens used to elect the officials themselves, but no longer since AD 14."
+      - type: definition
+        term: { de: Prinzipat, en: Principate }
+        explanation:
+          de: Die Herrschaft des Princeps. Sie sah noch aus wie die Republik, doch einer hatte die Macht.
+          en: The rule of the princeps. It still looked like the republic, but one man held the power.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: muenze-zweck
+        text:
+          de: "Was wollte Augustus mit der Münze zeigen, auf der ein Krokodil an einer Kette liegt? Das Krokodil steht für Ägypten."
+          en: "What did Augustus want to show with the coin that has a crocodile on a chain? The crocodile stands for Egypt."
+        options:
+          - text:
+              {
+                de: "Er hatte Ägypten besiegt, und alle, die mit der Münze zahlten, sollten das sehen.",
+                en: "He had defeated Egypt, and everyone who paid with the coin was meant to see it.",
+              }
+            correct: true
+            info:
+              {
+                de: "Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.",
+                en: "Coins passed through many hands. So the message spread.",
+              }
+          - text: { de: "Er züchtete Krokodile für Rom.", en: "He bred crocodiles for Rome." }
+            correct: false
+            info:
+              {
+                de: "Das Tier ist ein Zeichen für das Land Ägypten.",
+                en: "The animal is a sign for the land of Egypt.",
+              }
+          - text: { de: "Er wollte mit Ägypten Handel treiben.", en: "He wanted to trade with Egypt." }
+            correct: false
+            info:
+              {
+                de: "Die Kette und die Umschrift zeigen: Ägypten wurde erobert.",
+                en: "The chain and the inscription show: Egypt was captured.",
+              }
+        explanation:
+          de: "Münzen waren auch Werbung für den Herrscher: Sie zeigen, wie er gesehen werden wollte."
+          en: "Coins were also advertising for the ruler: they show how he wanted to be seen."
+      - type: single-choice
+        id: augustus-bericht
+        text:
+          de: "Augustus schreibt, er habe nicht mehr Amtsgewalt gehabt als die anderen. Warum darf man das nicht einfach glauben?"
+          en: "Augustus writes that he had no more official power than the others. Why should you not simply believe this?"
+        options:
+          - text:
+              {
+                de: "Er schrieb über sich selbst und wollte gut dastehen. Heer und Geld lagen in seiner Hand.",
+                en: "He wrote about himself and wanted to look good. Army and money were in his hand.",
+              }
+            correct: true
+            info:
+              {
+                de: "Wer über sich selbst schreibt, wählt aus. Das Schaubild zeigt, wer das Heer führte.",
+                en: "Whoever writes about himself chooses what to say. The diagram shows who led the army.",
+              }
+          - text:
+              {
+                de: "Der Text wurde erst 1000 Jahre später geschrieben.",
+                en: "The text was written only 1000 years later.",
+              }
+            correct: false
+            info: { de: "Er entstand zu Lebzeiten des Augustus.", en: "It was made in Augustus's lifetime." }
+          - text: { de: "Augustus konnte nicht schreiben.", en: "Augustus could not write." }
+            correct: false
+            info:
+              {
+                de: "Er war gebildet. Das Problem ist seine Absicht.",
+                en: "He was educated. The problem is his purpose.",
+              }
+        explanation:
+          de: "Eine Quelle sagt auch dann etwas, wenn sie nicht ganz stimmt: Sie zeigt, wie der Schreiber gesehen werden wollte."
+          en: "A source tells us something even when it is not quite true: it shows how the writer wanted to be seen."
+      - type: ordering
+        id: caesar-folge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben."
+          en: "Put the events in the right order. The earliest comes first."
+        items:
+          - { de: "Caesar erobert Gallien.", en: "Caesar conquers Gaul." }
+          - { de: "Caesar zieht mit seinem Heer nach Italien.", en: "Caesar marches into Italy with his army." }
+          - { de: "Senatoren ermorden Caesar.", en: "Senators murder Caesar." }
+          - { de: "Octavian siegt bei Actium.", en: "Octavian wins at Actium." }
+          - { de: "Octavian erhält den Namen Augustus.", en: "Octavian receives the name Augustus." }
+        explanation:
+          de: "Gallien 58 bis 50 v. Chr., Rubikon 49, Caesars Tod 44, Actium 31, der Name Augustus 27 v. Chr."
+          en: "Gaul 58 to 50 BC, Rubicon 49, Caesar's death 44, Actium 31, the name Augustus 27 BC."
+      - type: matching
+        id: caesar-augustus-zuordnen
+        text:
+          de: "Ordne zu: Was passt zu wem?"
+          en: "Match: what fits whom?"
+        pairs:
+          - left: { de: Caesar, en: Caesar }
+            right:
+              {
+                de: "eroberte Gallien und wurde Diktator auf Lebenszeit",
+                en: "conquered Gaul and became dictator for life",
+              }
+          - left: { de: Augustus, en: Augustus }
+            right:
+              {
+                de: "nannte sich „erster Bürger“ und ließ den Senat bestehen",
+                en: "called himself “first citizen” and let the senate continue",
+              }
+          - left: { de: "Die Mörder Caesars", en: "Caesar's murderers" }
+            right: { de: "wollten die Republik retten", en: "wanted to save the republic" }
+        explanation:
+          de: "Caesar nahm die Macht offen. Augustus ließ die Formen der Republik bestehen und herrschte doch allein."
+          en: "Caesar took power openly. Augustus kept the forms of the republic and yet ruled alone."
+      - type: number
+        id: caesar-augustus-jahre
+        text:
+          de: "Caesar wurde 44 v. Chr. ermordet. Octavian erhielt 27 v. Chr. den Namen Augustus. Wie viele Jahre liegen dazwischen?"
+          en: "Caesar was murdered in 44 BC. Octavian received the name Augustus in 27 BC. How many years lie between?"
+        answer: 17
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        explanation:
+          de: "44 − 27 = 17. In dieser Zeit gab es Bürgerkriege, bis Augustus allein stand."
+          en: "44 − 27 = 17. In this time there were civil wars until Augustus stood alone."
+      - type: true-false
+        id: augustus-koenig
+        text:
+          de: "Augustus nannte sich König."
+          en: "Augustus called himself king."
+        answer: false
+        explanation:
+          de: "Er nannte sich Princeps, „erster Bürger“. Das Wort König war in Rom verhasst."
+          en: "He called himself princeps, “first citizen”. The word king was hated in Rome."
