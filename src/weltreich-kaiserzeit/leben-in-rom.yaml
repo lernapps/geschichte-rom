@@ -73,7 +73,7 @@ blocks:
               de: "Satire 10, Verse 78 bis 81 (eigene Übersetzung, sinngemäß)",
               en: "Satire 10, lines 78 to 81 (own translation, in sense)",
             }
-          year: { de: "um 110 n. Chr.", en: "about AD 110" }
+          year: { de: "um 110 bis 130", en: "about 110 to 130" }
         source:
           {
             de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
@@ -90,7 +90,7 @@ blocks:
           - - { de: "Wer?", en: "Who?" }
             - { de: "Juvenal, ein römischer Dichter (echt)", en: "Juvenal, a Roman poet (real)" }
           - - { de: "Wann?", en: "When?" }
-            - { de: "um 110 n. Chr.", en: "about AD 110" }
+            - { de: "um 110 bis 130", en: "about 110 to 130" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für gebildete Leser in Rom", en: "For educated readers in Rome" }
           - - { de: "Warum?", en: "Why?" }
@@ -98,7 +98,7 @@ blocks:
                 de: "Er spottet: Das Volk gibt sich mit Geschenken zufrieden und will nicht mehr mitbestimmen. Er übertreibt.",
                 en: "He mocks: the people are content with gifts and no longer want a say. He exaggerates.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - { de: "Tradition: absichtlich geschrieben", en: "Intentional: written on purpose" }
   - type: section
     id: uebung

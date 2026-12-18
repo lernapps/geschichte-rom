@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?**
 
-            Der Strahl zeigt, wann Rom bestand: von der Gründung nach der Sage bis zum Ende des Weströmischen Reiches. Davor liegen schon Ägypten und Griechenland.
+            Der Zeitstrahl zeigt, wann Rom bestand: von der Gründung nach der Sage bis zum Ende des Weströmischen Reiches. Davor liegen schon Ägypten und Griechenland.
           en: |
             **Key question: Who had a say in Rome, and how did that change?**
 
-            The line shows when Rome existed: from its founding in the legend to the end of the Western Roman Empire. Egypt and Greece come before.
+            The timeline shows when Rome existed: from its founding in the legend to the end of the Western Roman Empire. Egypt and Greece come before.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -133,7 +133,7 @@ blocks:
                 de: "Er wollte die Taten des römischen Volkes festhalten und zeigen, was Rom groß machte.",
                 en: "He wanted to record the deeds of the Roman people and show what made Rome great.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
                 de: "Tradition (absichtlich geschrieben): Livius erzählt weiter, was man sich erzählte. Er war nicht dabei.",
                 en: "Intentional (tradition): Livy passes on what people told. He was not there.",

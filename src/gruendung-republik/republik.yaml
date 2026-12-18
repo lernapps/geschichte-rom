@@ -27,7 +27,7 @@ blocks:
           author: Polybios
           work:
             { de: "Historien 6,11 (eigene Übersetzung, sinngemäß)", en: "Histories 6,11 (own translation, in sense)" }
-          year: { de: "um 150 v. Chr.", en: "about 150 BC" }
+          year: { de: "um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)", en: "about 150 BC" }
         source:
           {
             de: "Griechischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
@@ -50,7 +50,10 @@ blocks:
                 en: "Polybius, a Greek who lived in Rome for a long time (real)",
               }
           - - { de: "Wann?", en: "When?" }
-            - { de: "um 150 v. Chr.", en: "about 150 BC" }
+            - {
+                de: "um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)",
+                en: "about 150 BC (describes the time about 216 BC)",
+              }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für griechische Leser", en: "For Greek readers" }
           - - { de: "Warum?", en: "Why?" }
@@ -58,7 +61,7 @@ blocks:
                 de: "Er wollte erklären, warum Rom so erfolgreich wurde.",
                 en: "He wanted to explain why Rome became so successful.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - { de: "Tradition: absichtlich für Leser geschrieben", en: "Intentional: written on purpose for readers" }
   - type: section
     id: erklaerung
@@ -103,7 +106,7 @@ blocks:
               art: versammlung
               platz: links
               name: { de: "Senat", en: "Senate" }
-              zeile: { de: "etwa 300, lebenslang", en: "about 300, for life" }
+              zeile: { de: "etwa 600, lebenslang", en: "about 600, for life" }
               satzVon: { de: "Der Senat", en: "The senate" }
               satzNach: { de: "den Senat", en: "the senate" }
             - id: diktator
@@ -135,14 +138,14 @@ blocks:
             versammlung: { de: Versammlung, en: Assembly }
             herrscher: { de: Herrscher, en: Ruler }
         nojs:
-          de: "Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 300 Männern auf Lebenszeit berät die Konsuln. In einer Notlage ernennen die Konsuln einen Diktator für höchstens sechs Monate."
-          en: "Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 300 men for life advises the consuls. In an emergency the consuls appoint a dictator for six months at most."
+          de: "Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 600 Männern auf Lebenszeit berät die Konsuln. In einer Notlage ernennen die Konsuln einen Diktator für höchstens sechs Monate."
+          en: "Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 600 men for life advises the consuls. In an emergency the consuls appoint a dictator for six months at most."
       - type: text
         text:
           de: |
-            Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwei waren es, damit keiner zu mächtig wurde. Der **Senat** war der Rat der Erfahrenen: Etwa 300 Männer, meist frühere Beamte, blieben es ihr Leben lang. Die **Volksversammlung** wählte die Beamten und beschloss Gesetze. In großer Gefahr ernannten die Konsuln einen **Diktator**, der sechs Monate lang fast allein entschied.
+            Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwei waren es, damit keiner zu mächtig wurde. Der **Senat** war der Rat der Erfahrenen: Etwa 600 Männer, meist frühere Beamte, blieben es ihr Leben lang. Die **Volksversammlung** wählte die Beamten und beschloss Gesetze. In der älteren Republik ernannten die Konsuln in großer Gefahr einen **Diktator**, der höchstens sechs Monate lang fast allein entschied. Später machten sich Sulla und Caesar zu Diktatoren, ohne diese Frist.
           en: |
-            The two **consuls** led the state for one year and led the army. There were two so that neither became too powerful. The **senate** was the council of the experienced: about 300 men, mostly former officials, stayed members for life. The **assembly** elected the officials and passed laws. In great danger the consuls appointed a **dictator**, who decided almost alone for six months.
+            The two **consuls** led the state for one year and led the army. There were two so that neither became too powerful. The **senate** was the council of the experienced: about 600 men, mostly former officials, stayed members for life. The **assembly** elected the officials and passed laws. In the older republic the consuls appointed, in great danger, a **dictator**, who decided almost alone for six months at most. Later Sulla and Caesar made themselves dictators without this limit.
       - type: definition
         term: { de: Konsul, en: Consul }
         explanation:
@@ -151,8 +154,8 @@ blocks:
       - type: definition
         term: { de: Senat, en: Senate }
         explanation:
-          de: Der Rat der Republik mit etwa 300 erfahrenen Männern, die auf Lebenszeit Mitglied blieben.
-          en: The council of the republic with about 300 experienced men who stayed members for life.
+          de: Der Rat der Republik mit etwa 600 erfahrenen Männern, die auf Lebenszeit Mitglied blieben.
+          en: The council of the republic with about 600 experienced men who stayed members for life.
       - type: definition
         term: { de: Diktator, en: Dictator }
         explanation:
@@ -221,8 +224,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Das wäre eine Demokratie. Im Senat saßen nur etwa 300 Männer.",
-                en: "That would be a democracy. The senate had only about 300 men.",
+                de: "Das wäre eine Demokratie. Im Senat saßen nur etwa 600 Männer.",
+                en: "That would be a democracy. The senate had only about 600 men.",
               }
         explanation:
           de: "Polybios sieht in der Republik alle drei Formen gemischt: Konsuln, Senat und Volk."

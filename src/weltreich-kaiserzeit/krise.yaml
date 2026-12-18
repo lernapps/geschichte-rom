@@ -16,9 +16,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Gaius gibt ihm eine alte Rede zu lesen.
+            **Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Sein Vater Gaius Marcius gibt ihm eine alte Rede zu lesen.
           en: |
-            **Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. Gaius gives him an old speech to read.
+            **Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. His father Gaius Marcius gives him an old speech to read.
       - type: quote
         text:
           de: "Die wilden Tiere in Italien haben jedes eine Höhle und ein Lager. Die Männer aber, die für Italien kämpfen und sterben, haben nichts als Luft und Licht. Ohne Haus und ohne festen Ort irren sie mit Frau und Kindern umher."
@@ -62,7 +62,7 @@ blocks:
                 de: "Plutarch wollte berühmte Männer als Vorbilder oder Warnung zeigen.",
                 en: "Plutarch wanted to show famous men as models or warnings.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
                 de: "Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede.",
                 en: "Intentional (tradition): Plutarch wrote about 230 years later. The words may not be exactly those of the speech.",
@@ -78,11 +78,11 @@ blocks:
           de: |
             Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und ließen es von Sklaven bewirtschaften, auf riesigen Gütern. Kleine Bauern waren lange im Heer. Ihre Höfe verfielen, sie verloren sie und zogen arm nach Rom.
 
-            133 v. Chr. wollte der **Volkstribun** Tiberius Gracchus Staatsland an arme Bürger verteilen. Er wurde im Streit getötet, ebenso später sein Bruder Gaius. Um 107 v. Chr. machte der Feldherr Marius das Heer zu einem **Berufsheer**: Soldaten dienten gegen Sold und hofften auf Land vom Feldherrn. Sie folgten nun ihm und nicht mehr dem Staat. So konnten Feldherren wie Sulla mit ihren Soldaten gegen Rom ziehen. 73 bis 71 v. Chr. erhob sich der Sklave Spartacus mit vielen Sklaven. Die Republik geriet in Bürgerkriege.
+            133 v. Chr. wollte der **Volkstribun** (ein von den einfachen Bürgern gewählter Beamter) Tiberius Gracchus Staatsland an arme Bürger verteilen. Er wurde im Streit getötet, ebenso später sein Bruder Gaius Gracchus. Um 107 v. Chr. machte der Feldherr (Anführer des Heeres) Marius das Heer zu einem **Berufsheer**: Soldaten dienten gegen Sold und hofften auf Land vom Feldherrn. Sie folgten nun ihm und nicht mehr dem Staat. So konnten Feldherren wie Sulla mit ihren Soldaten gegen Rom ziehen. 73 bis 71 v. Chr. erhob sich der Sklave Spartacus mit vielen Sklaven. Die Republik geriet in Bürgerkriege.
           en: |
             The conquests brought loot and many slaves. Rich Romans bought land and had slaves farm it on huge estates. Small farmers were in the army for a long time. Their farms fell into ruin, they lost them and moved to Rome poor.
 
-            In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state land to poor citizens. He was killed in the quarrel, and later so was his brother Gaius. About 107 BC the general Marius turned the army into a **professional army**: soldiers served for pay and hoped for land from their general. Now they followed him and no longer the state. So generals like Sulla could march on Rome with their soldiers. From 73 to 71 BC the slave Spartacus rose with many slaves. The republic slid into civil wars.
+            In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state land to poor citizens. He was killed in the quarrel, and later so was his brother Gaius Gracchus. About 107 BC the general (leader of the army) Marius turned the army into a **professional army**: soldiers served for pay and hoped for land from their general. Now they followed him and no longer the state. So generals like Sulla could march on Rome with their soldiers. From 73 to 71 BC the slave Spartacus rose with many slaves. The republic slid into civil wars.
       - type: definition
         term: { de: Berufsheer, en: Professional army }
         explanation:

@@ -54,10 +54,10 @@ blocks:
                 de: "Er brauchte eine Anweisung, wie er vorgehen sollte.",
                 en: "He needed instructions on how to proceed.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
-                de: "Überrest: ein Amtsbrief. Er zeigt die Sicht der Römer, nicht die der Christen.",
-                en: "Unintentional: an official letter. It shows the Romans' view, not that of the Christians.",
+                de: "Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen.",
+                en: "Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians.",
               }
   - type: section
     id: erklaerung
@@ -202,6 +202,14 @@ blocks:
         answer: 67
         tolerance: 0
         unit: { de: Jahre, en: years }
+        hint: { de: "Zieh die kleinere Zahl von der größeren ab.", en: "Subtract the smaller number from the larger." }
+        mistakes:
+          - answer: 693
+            message:
+              {
+                de: "Das ist die Summe. Gesucht ist der Abstand.",
+                en: "That is the sum. You need the gap between them.",
+              }
         explanation:
           de: "380 − 313 = 67. Der Weg von der Duldung zur Staatsreligion dauerte also Jahrzehnte."
           en: "380 − 313 = 67. The way from toleration to state religion took decades."

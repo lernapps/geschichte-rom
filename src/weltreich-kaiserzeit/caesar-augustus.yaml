@@ -58,7 +58,7 @@ blocks:
                 de: "Er wollte als gerechter Retter der Republik gelten.",
                 en: "He wanted to be seen as a just saviour of the republic.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
                 de: "Tradition: absichtlich für die Nachwelt geschrieben",
                 en: "Intentional: written on purpose for posterity",
@@ -66,8 +66,8 @@ blocks:
       - type: figure
         image: images/muenze-krokodil.svg
         alt:
-          de: "Zeichnung einer Silbermünze. Ein Krokodil liegt an einer Kette neben einer Palme."
-          en: "Drawing of a silver coin. A crocodile lies on a chain next to a palm tree."
+          de: "Zeichnung einer Silbermünze. Ein Krokodil liegt auf der Münze."
+          en: "Drawing of a silver coin. A crocodile lies on the coin."
         caption:
           de: "Nachzeichnung (Darstellung) eines Denars von etwa 28 v. Chr. Das Original zeigt auf der Vorderseite den Kopf des Octavian und auf der Rückseite ein Krokodil mit der Umschrift AEGVPTO CAPTA („Ägypten erobert“)."
           en: "Redrawing (account) of a denarius of about 28 BC. The original shows the head of Octavian on the front and a crocodile on the back with the inscription AEGVPTO CAPTA (“Egypt captured”)."
@@ -79,19 +79,25 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Eine Silbermünze (Denar)", en: "A silver coin (denarius)" }
+            - {
+                de: "Eine Silbermünze, ein Denar (so hieß die römische Silbermünze)",
+                en: "A silver coin, a denarius (the Roman silver coin)",
+              }
           - - { de: "Wer?", en: "Who?" }
-            - { de: "Octavian ließ sie prägen (echt)", en: "Octavian had it minted (real)" }
+            - {
+                de: "Octavian, Caesars Adoptivsohn, ließ sie prägen (echt)",
+                en: "Octavian, Caesar's adopted son, had it minted (real)",
+              }
           - - { de: "Wann?", en: "When?" }
             - { de: "um 28 v. Chr.", en: "about 28 BC" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für alle, die damit bezahlten", en: "For everyone who paid with it" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er wollte den Sieg über Ägypten feiern.", en: "He wanted to celebrate the victory over Egypt." }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
-                de: "Tradition: Das Bild wurde mit Absicht gewählt. Die Münze selbst ist ein erhaltener Gegenstand.",
-                en: "Intentional: the picture was chosen on purpose. The coin itself is an object that survived.",
+                de: "Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt.",
+                en: "Both: the coin is an object that survived (remains). The picture on it was chosen on purpose.",
               }
   - type: section
     id: erklaerung
@@ -104,11 +110,11 @@ blocks:
           de: |
             Caesar eroberte 58 bis 50 v. Chr. Gallien. 49 v. Chr. zog er mit seinem Heer über den Rubikon nach Italien und begann einen Bürgerkrieg. Er siegte und wurde Diktator auf Lebenszeit. 44 v. Chr. ermordeten ihn Senatoren.
 
-            Octavian besiegte 31 v. Chr. bei Actium Marcus Antonius und Kleopatra. 27 v. Chr. gab ihm der Senat den Ehrennamen **Augustus**. Er nannte sich nur **Princeps**, „erster Bürger“, und ließ Senat und Ämter bestehen. Doch das Heer gehorchte ihm, und er bezahlte es. So entstand das **Prinzipat**, die Kaiserzeit. Sie brachte lange Frieden, die „Pax Augusta“.
+            Octavian besiegte 31 v. Chr. bei Actium, einem Ort an der griechischen Küste, Marcus Antonius und Kleopatra. 27 v. Chr. gab ihm der Senat den Ehrennamen **Augustus**. Er nannte sich nur **Princeps**, „erster Bürger“, und ließ Senat und Ämter bestehen. Doch das Heer gehorchte ihm, und er bezahlte es. So entstand das **Prinzipat**, die Kaiserzeit. Sie brachte lange Frieden, die „Pax Augusta“.
           en: |
             Caesar conquered Gaul from 58 to 50 BC. In 49 BC he crossed the Rubicon into Italy with his army and began a civil war. He won and became dictator for life. In 44 BC senators murdered him.
 
-            In 31 BC Octavian defeated Marcus Antonius and Cleopatra at Actium. In 27 BC the senate gave him the honorary name **Augustus**. He called himself only **princeps**, “first citizen”, and let senate and offices continue. But the army obeyed him, and he paid it. So the **principate**, the imperial age, arose. It brought a long peace, the “Pax Augusta”.
+            In 31 BC Octavian defeated, at Actium on the Greek coast, Marcus Antonius and Cleopatra at Actium. In 27 BC the senate gave him the honorary name **Augustus**. He called himself only **princeps**, “first citizen”, and let senate and offices continue. But the army obeyed him, and he paid it. So the **principate**, the imperial age, arose. It brought a long peace, the “Pax Augusta”.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -190,8 +196,8 @@ blocks:
       - type: single-choice
         id: muenze-zweck
         text:
-          de: "Was wollte Augustus mit der Münze zeigen, auf der ein Krokodil an einer Kette liegt? Das Krokodil steht für Ägypten."
-          en: "What did Augustus want to show with the coin that has a crocodile on a chain? The crocodile stands for Egypt."
+          de: "Was wollte Augustus mit der Münze zeigen, auf der ein Krokodil liegt? Das Krokodil steht für Ägypten."
+          en: "What did Augustus want to show with the coin that has a crocodile on it? The crocodile stands for Egypt."
         options:
           - text:
               {
@@ -213,11 +219,7 @@ blocks:
               }
           - text: { de: "Er wollte mit Ägypten Handel treiben.", en: "He wanted to trade with Egypt." }
             correct: false
-            info:
-              {
-                de: "Die Kette und die Umschrift zeigen: Ägypten wurde erobert.",
-                en: "The chain and the inscription show: Egypt was captured.",
-              }
+            info: { de: "Die Umschrift sagt: Ägypten wurde erobert.", en: "The inscription says: Egypt was captured." }
         explanation:
           de: "Münzen waren auch Werbung für den Herrscher: Sie zeigen, wie er gesehen werden wollte."
           en: "Coins were also advertising for the ruler: they show how he wanted to be seen."
@@ -300,6 +302,18 @@ blocks:
         answer: 17
         tolerance: 0
         unit: { de: Jahre, en: years }
+        hint:
+          {
+            de: "Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.",
+            en: "Both years are before Christ. Subtract the smaller number from the larger.",
+          }
+        mistakes:
+          - answer: 71
+            message:
+              {
+                de: "Das ist die Summe. Gesucht ist der Abstand.",
+                en: "That is the sum. You need the gap between them.",
+              }
         explanation:
           de: "44 − 27 = 17. In dieser Zeit gab es Bürgerkriege, bis Augustus allein stand."
           en: "44 − 27 = 17. In this time there were civil wars until Augustus stood alone."

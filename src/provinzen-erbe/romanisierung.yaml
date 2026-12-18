@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?**
 
-            Der Strahl zeigt die Kaiserzeit, in der dieses Kapitel spielt.
+            Der Zeitstrahl zeigt die Kaiserzeit, in der dieses Kapitel spielt.
           en: |
             **Key question: How did Rome change the lands it ruled, and what remained of it?**
 
-            The line shows the imperial age in which this chapter is set.
+            The timeline shows the imperial age in which this chapter is set.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -78,9 +78,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer Soldat oder Beamter wurde, bekam das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
+            **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer lange als Soldat gedient hatte, bekam oft das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
           en: |
-            **Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever became a soldier or official received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
+            **Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever had served long as a soldier often received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -107,7 +107,6 @@ blocks:
                   gallien-sued,
                   gallien,
                   kleinasien,
-                  kleinasien-ost,
                   syrien,
                   aegypten,
                   alpen-donau,
@@ -216,7 +215,7 @@ blocks:
                 de: "Er lobt Agricola, übt aber auch Kritik an der römischen Herrschaft.",
                 en: "He praises Agricola but also criticises Roman rule.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
                 de: "Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Briten.",
                 en: "Intentional: written on purpose. We hear only the Roman here, not the Britons.",
@@ -306,10 +305,7 @@ blocks:
           - text: { de: "Trier", en: "Trier" }
             correct: true
             info:
-              {
-                de: "Trier war eine römische Stadt am Rhein-Mosel-Gebiet.",
-                en: "Trier was a Roman city on the Moselle.",
-              }
+              { de: "Trier war eine römische Stadt an der Mosel.", en: "Trier was a Roman city on the river Moselle." }
           - text: { de: "Augsburg", en: "Augsburg" }
             correct: true
             info: { de: "Augsburg wurde als römisches Lager gegründet.", en: "Augsburg began as a Roman camp." }

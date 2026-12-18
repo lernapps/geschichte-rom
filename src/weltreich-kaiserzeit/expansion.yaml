@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?**
 
-            Der Strahl zeigt die Zeit dieses Kapitels: vom Kampf um Italien bis zur größten Ausdehnung des Reiches.
+            Der Zeitstrahl zeigt die Zeit dieses Kapitels: vom Kampf um Italien bis zur größten Ausdehnung des Reiches.
           en: |
             **Key question: How did the city of Rome become a world empire, and what did that do to the city?**
 
-            The line shows the time of this chapter: from the fight for Italy to the greatest extent of the empire.
+            The timeline shows the time of this chapter: from the fight for Italy to the greatest extent of the empire.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -42,7 +42,7 @@ blocks:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
             kaestchen: { de: "", en: "" }
             satz:
-              de: "Zeitstrahl: Das Weltreich Rom von 264 v. Chr. bis 117, nach Ägypten und Griechenland."
+              de: "Zeitstrahl: Das Weltreich Rom von 264 v. Chr. bis 117 n. Chr., nach Ägypten und Griechenland."
               en: "Timeline: the Roman world empire from 264 BC to AD 117, after Egypt and Greece."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
@@ -112,11 +112,11 @@ blocks:
             - id: karthago
               name: { de: "146 v. Chr.", en: "146 BC" }
               gebiete: [latium, italien, norditalien, sizilien, sardinien, hispanien, africa, makedonien, achaia]
-              orte: [rom, karthago, korinth, syrakus, numantia]
+              orte: [rom, karthago, korinth, syrakus]
               satz:
                 {
-                  de: "146 v. Chr.: Rom hat Karthago zerstört und beherrscht auch Sizilien, Sardinien, Hispanien, Makedonien und Griechenland.",
-                  en: "146 BC: Rome has destroyed Carthage and also rules Sicily, Sardinia, Hispania, Macedonia and Greece.",
+                  de: "146 v. Chr.: Rom hat Karthago zerstört. Dazu kommen Norditalien, Sizilien, Sardinien, Hispanien, Africa, Makedonien und Griechenland.",
+                  en: "146 BC: Rome has destroyed Carthage. Northern Italy, Sicily, Sardinia, Hispania, Africa, Macedonia and Greece have been added.",
                 }
               ausschnitt: { west: -10, ost: 30, sued: 30, nord: 48 }
             - id: caesar
@@ -137,7 +137,7 @@ blocks:
                   kleinasien,
                   syrien,
                 ]
-              orte: [rom, karthago, korinth, alesia, pharsalos, pergamon]
+              orte: [rom, karthago, korinth, alesia, pharsalos, pergamon, numantia]
               satz:
                 {
                   de: "44 v. Chr.: Dazu kommen Südgallien, Gallien, Kleinasien und Syrien.",
@@ -209,7 +209,7 @@ blocks:
               - { marker: B, x: 60.0, y: 58.9, text: { de: Sizilien, en: Sicily } }
               - { marker: C, x: 49.7, y: 70.0, text: { de: Africa, en: Africa } }
               - { marker: D, x: 81.5, y: 37.2, text: { de: Makedonien, en: Macedonia } }
-              - { marker: E, x: 80.5, y: 52.2, text: { de: "Achaia (Griechenland)", en: "Achaea (Greece)" } }
+              - { marker: E, x: 80.5, y: 52.2, text: { de: "Griechenland", en: "Greece" } }
         pairsFrom: material
         explanation:
           de: "Auf der Karte oben stehen alle Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland."
@@ -235,7 +235,18 @@ blocks:
         answer: 118
         tolerance: 0
         unit: { de: Jahre, en: years }
-        hint: { de: "Beide Jahre liegen vor Christus.", en: "Both years are before Christ." }
+        hint:
+          {
+            de: "Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.",
+            en: "Both years are before Christ. Subtract the smaller number from the larger.",
+          }
+        mistakes:
+          - answer: 410
+            message:
+              {
+                de: "Das ist die Summe. Gesucht ist der Abstand.",
+                en: "That is the sum. You need the gap between them.",
+              }
         explanation:
           de: "264 − 146 = 118. Die Kämpfe mit Karthago dauerten also mehr als ein Jahrhundert."
           en: "264 − 146 = 118. So the struggles with Carthage lasted more than a century."

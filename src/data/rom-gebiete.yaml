@@ -1,6 +1,6 @@
 # Gebiete der Karte des Römischen Reiches (eigene grobe Zeichnung nach Längen- und Breitengraden)
 # Grundlage: Grundkarte Mittelmeer (Natural Earth 1:50m, gemeinfrei, über world-atlas 2.0.2, ISC).
-# Die Grenzen sind vereinfacht und nach Fachliteratur und frei lizenzierten Karten gezeichnet, nicht abgezeichnet.
+# Die Grenzen sind vereinfacht und nach Fachliteratur gezeichnet, nicht abgezeichnet.
 # Erzeugt aus Längen und Breiten; Projektion x = (Länge + 11) * 12, y = (56 - Breite) * 15.7.
 - id: "hispanien-nordwest"
   name: { "de": "Nordwest-Hispanien", "en": "North-west Hispania" }
@@ -52,7 +52,7 @@
   x: 403.2
   y: 230.8
 - id: "achaia"
-  name: { "de": "Achaia (Griechenland)", "en": "Achaea (Greece)" }
+  name: { "de": "Griechenland", "en": "Greece" }
   kuerzel: "C"
   muster: 2
   pfad: "M360.0 252.8L444.0 246.5L444.0 314.0L360.0 314.0Z"

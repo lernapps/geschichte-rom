@@ -60,7 +60,7 @@ blocks:
                 de: "Sie wollte eine Freundin zum Geburtstag einladen.",
                 en: "She wanted to invite a friend to her birthday.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
             - {
                 de: "Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten.",
                 en: "Unintentional: an everyday letter not meant for posterity. It survived in the damp soil.",
@@ -108,8 +108,8 @@ blocks:
               }
             karte: { de: "Karte des Limes.", en: "Map of the limes." }
         nojs:
-          de: "Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Regensburg. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese."
-          en: "Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Regensburg. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese."
+          de: "Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese."
+          en: "Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese."
       - type: definition
         term: { de: Limes, en: Limes }
         explanation:
