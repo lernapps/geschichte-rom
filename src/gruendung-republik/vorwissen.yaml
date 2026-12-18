@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Kurze Wiederholung zu Quellen, Monarchie und Demokratie in Athen.
+  en: A short reminder about sources, monarchy and democracy in Athens.
+recap: [geschichte/quelle-und-darstellung, geschichte/monarchie, geschichte/attische-demokratie]
+blocks:
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Quelle und Darstellung:** Ich kann eine Quelle von einer Darstellung unterscheiden, zum Beispiel einen Brief aus der Zeit von einem Text im Schulbuch. Eine Quelle stammt aus der Zeit selbst. Eine Darstellung erzählt später davon.
+
+            **Monarchie:** Ich kann am Beispiel des Pharaos erklären, was eine Monarchie ist und wie ein Herrscher seine Macht begründen kann. Ein Einzelner herrscht, oft bis zum Tod.
+
+            **Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte, zum Beispiel mit Volksversammlung, Rat und Scherbengericht. Dort stimmten die Bürger selbst ab. Frauen, Fremde und Sklaven durften nicht mitbestimmen.
+          en: |
+            **Source and account:** I can tell a source from an account, for example a letter from the time from a text in a schoolbook. A source comes from the time itself. An account tells about it later.
+
+            **Monarchy:** I can explain with the pharaoh what a monarchy is and how a ruler can justify his power. One person rules, often until death.
+
+            **Athenian democracy:** I can describe how democracy worked in Athens, for example with the assembly, the council and ostracism. There the citizens voted themselves. Women, foreigners and slaves could not take part.
+      - type: self-test
+        question:
+          de: "Ein Brief, den ein Pharao selbst diktierte, ist für uns …"
+          en: "A letter that a pharaoh dictated himself is for us …"
+        options:
+          - text: { de: "eine Quelle.", en: "a source." }
+            correct: true
+            info: { de: "Er stammt aus der Zeit selbst.", en: "It comes from the time itself." }
+          - text: { de: "eine Darstellung.", en: "an account." }
+            correct: false
+            info: { de: "Eine Darstellung entsteht erst später.", en: "An account is made later." }
+        right: { de: "Richtig. Das gilt auch für Rom.", en: "Right. That holds for Rome too." }
+        wrong: { de: "Lies oben noch einmal nach, was eine Quelle ist.", en: "Read above again what a source is." }

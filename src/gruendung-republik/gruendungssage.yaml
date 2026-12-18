@@ -78,8 +78,7 @@ blocks:
           de: "Zeichnung: Die Wölfin und die Zwillinge, wie die Sage sie erzählt. Das Bild zeigt keine Quelle, sondern erzählt die Sage nach."
           en: "Drawing: The she-wolf and the twins as the legend tells it. The picture is not a source; it retells the legend."
         source: { de: eigene Zeichnung, en: own drawing }
-        author: Oliver Jägle
-        licence: CC-BY-4.0
+        licence: CC0-1.0
   - type: section
     id: erklaerung
     title:
@@ -108,8 +107,7 @@ blocks:
         source:
           de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung"
           en: "Latin text in the public domain, English version own translation"
-        author: Oliver Jägle
-        licence: CC-BY-4.0
+        licence: CC0-1.0
       - type: table
         caption:
           { de: "Quellenkärtchen: Livius über die Gründung Roms", en: "Source card: Livy on the founding of Rome" }
@@ -135,10 +133,10 @@ blocks:
                 de: "Er wollte die Taten des römischen Volkes festhalten und zeigen, was Rom groß machte.",
                 en: "He wanted to record the deeds of the Roman people and show what made Rome great.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
             - {
-                de: "Tradition: Livius erzählt weiter, was man sich erzählte. Er war nicht dabei.",
-                en: "Tradition: Livy passes on what people told. He was not there.",
+                de: "Tradition (absichtlich geschrieben): Livius erzählt weiter, was man sich erzählte. Er war nicht dabei.",
+                en: "Intentional (tradition): Livy passes on what people told. He was not there.",
               }
       - type: text
         text:

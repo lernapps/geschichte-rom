@@ -81,3 +81,9 @@ Im Zweifel weglassen; was ungeprüft ist, steht im Pull Request.
 3. Muster wie oben: Einstieg, Erklärung, Übung; Deutsch und Englisch vollständig; neue Karten-Stände in
    `src/data/rom-gebiete.yaml`, `rom-orte.yaml`.
 4. `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
+
+## Rules learned from mistakes
+
+- Texte mit Doppelpunkt oder Komma in YAML immer in Anführungszeichen setzen, sonst bricht der Build.
+- Quellenangaben (`source`) von Bildern und Zitaten sind Sprach-Maps (`{ de: …, en: … }`).
+- `ordering`: keine Ziffer und keine Zahl in den Optionen, auch nicht ausgeschrieben.
