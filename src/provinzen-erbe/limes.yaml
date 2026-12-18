@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Der Limes: Römer und Germanen"
+  en: "The limes: Romans and Germanic peoples"
+description:
+  de: "Erklären, was der Limes war und wie Römer und Germanen an dieser Grenze zusammenlebten und Handel trieben."
+  en: "Explain what the limes was and how Romans and Germanic peoples lived and traded together on this border."
+competencies: [limes]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Briefe von der Grenze
+      en: Two letters from the border
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Am Limes, um das Jahr 100.** Marcus Marcius (erfunden) schreibt an seine Schwester Valeria (erfunden): „Die Nächte sind kalt. Schick mir bitte warme Socken. Gestern kam ein Händler aus dem Norden. Er bot Felle und Bernstein an. Wir gaben ihm Wein und Salz. Ein Wachturm brannte letzte Woche, wir wissen nicht, wer es war.“ Dieser Brief ist erfunden. Er ist nach den Briefen gestaltet, die man in Vindolanda in Britannien fand.
+          en: |
+            **On the limes, about the year 100.** Marcus Marcius (invented) writes to his sister Valeria (invented): “The nights are cold. Please send me warm socks. Yesterday a trader came from the north. He offered furs and amber. We gave him wine and salt. A watchtower burned last week; we do not know who did it.” This letter is invented. It is modelled on the letters found at Vindolanda in Britain.
+      - type: quote
+        text:
+          de: "Am dritten Tag vor den Iden des September, liebe Lepidina, lade ich dich herzlich zu meinem Geburtstag ein. Komm unbedingt, damit der Tag für mich schöner wird. Grüße deinen Cerialis. Mein Aelius und der kleine Sohn grüßen dich."
+          en: "On the third day before the Ides of September, dear Lepidina, I warmly invite you to my birthday. Do come, so that the day will be nicer for me. Greet your Cerialis. My Aelius and our little son greet you."
+        origin:
+          author: Claudia Severa
+          work: { de: "Vindolanda-Tafel 291 (eigene Nacherzählung)", en: "Vindolanda tablet 291 (own retelling)" }
+          year: { de: "um 100", en: "about 100" }
+        source:
+          {
+            de: "Lateinische Tafel gemeinfrei, deutsche Fassung eigene Nacherzählung",
+            en: "Latin tablet in the public domain, English version own retelling",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Die Geburtstagseinladung", en: "Source card: the birthday invitation" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Einladung auf einer dünnen Holztafel, mit Tinte geschrieben",
+                en: "An invitation on a thin wooden tablet, written in ink",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Claudia Severa (echt), Frau eines römischen Kommandanten, an Sulpicia Lepidina (echt)",
+                en: "Claudia Severa (real), wife of a Roman commander, to Sulpicia Lepidina (real)",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 100", en: "about 100" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Nur für Lepidina, die Frau des Kommandanten von Vindolanda",
+                en: "Only for Lepidina, wife of the commander of Vindolanda",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie wollte eine Freundin zum Geburtstag einladen.",
+                en: "She wanted to invite a friend to her birthday.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten.",
+                en: "Unintentional: an everyday letter not meant for posterity. It survived in the damp soil.",
+              }
+  - type: section
+    id: erklaerung
+    title:
+      de: Eine Grenze, an der Menschen sich begegneten
+      en: A border where people met
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der **Limes** war die Grenze des Römischen Reiches, gesichert durch Wachtürme, Kastelle, einen Graben und eine Palisade oder Mauer. Der Obergermanisch-Raetische Limes zog sich vom Rhein bis zur Donau, etwa 550 Kilometer. Die Römer und die **Germanen** jenseits der Grenze kämpften manchmal. Im Jahr 9 verlor der römische Feldherr Varus drei Legionen im Teutoburger Wald gegen Germanen unter Arminius. Meist aber herrschte Alltag: Händler kreuzten die Grenze, Germanen dienten als Soldaten im römischen Heer, und römische Waren kamen weit nach Norden. Karte: Der Limes ist als schmaler Streifen eingezeichnet.
+          en: |
+            The **limes** was the border of the Roman Empire, secured by watchtowers, forts, a ditch and a palisade or wall. The Upper German–Raetian limes ran from the Rhine to the Danube, about 550 kilometres. The Romans and the **Germanic peoples** beyond the border sometimes fought. In the year 9 the Roman general Varus lost three legions in the Teutoburg Forest against Germanic fighters under Arminius. Most of the time, though, there was everyday life: traders crossed the border, Germanic men served as soldiers in the Roman army, and Roman goods travelled far north. Map: the limes is drawn as a narrow strip.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: mittelmeer-grundkarte }
+          gebiete: { data: rom-gebiete }
+          orte: { data: rom-orte }
+          start: limes
+          staende:
+            - id: limes
+              name: { de: "Um 150", en: "About 150" }
+              gebiete: [gallien, alpen-donau, rechts-rhein, limes]
+              orte: [koeln, mainz, trier, xanten, augsburg, regensburg, kalkriese]
+              satz:
+                {
+                  de: "Um 150: Der Limes schützt das römische Land rechts des Rheins. Bei Kalkriese wurde vermutlich die Schlacht im Teutoburger Wald geschlagen.",
+                  en: "About 150: The limes protects the Roman land east of the Rhine. The battle of the Teutoburg Forest was probably fought near Kalkriese.",
+                }
+              ausschnitt: { west: 3, ost: 17, sued: 45.5, nord: 53.5 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte des Limes.", en: "Map of the limes." }
+        nojs:
+          de: "Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Regensburg. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese."
+          en: "Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Regensburg. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese."
+      - type: definition
+        term: { de: Limes, en: Limes }
+        explanation:
+          de: Die befestigte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
+          en: The fortified border of the Roman Empire with watchtowers and forts.
+      - type: definition
+        term: { de: Germanen, en: Germanic peoples }
+        explanation:
+          de: Die vielen Völker, die nördlich und östlich des Römischen Reiches lebten. Das Wort „Germanen“ kommt von den Römern.
+          en: The many peoples who lived north and east of the Roman Empire. The word “Germanic” comes from the Romans.
+      - type: text
+        text:
+          de: |
+            **Zwei Sichten (erfunden):** **Marcus** (Offizier): „Der Limes schützt Rom. Wer hier handeln will, meldet sich bei uns.“ **Hrodo** (germanischer Händler): „Ich verkaufe Felle und Bernstein. Römische Münzen sind in meinem Dorf gern gesehen.“
+          en: |
+            **Two views (invented):** **Marcus** (officer): “The limes protects Rome. Whoever wants to trade here reports to us.” **Hrodo** (Germanic trader): “I sell furs and amber. Roman coins are welcome in my village.”
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: limes-sicht
+        text:
+          de: "Ordne zu, wer was sagen könnte."
+          en: "Match who could say what."
+        pairs:
+          - left: { de: "Marcus, Offizier", en: "Marcus, officer" }
+            right:
+              {
+                de: "„Der Limes schützt das Reich, und wir kontrollieren den Handel.“",
+                en: "“The limes protects the empire, and we control the trade.”",
+              }
+          - left: { de: "Hrodo, Händler", en: "Hrodo, trader" }
+            right:
+              {
+                de: "„Römisches Geld hilft mir, Felle und Bernstein zu verkaufen.“",
+                en: "“Roman money helps me to sell furs and amber.”",
+              }
+          - left: { de: "Claudia Severa", en: "Claudia Severa" }
+            right: { de: "„Ich lade dich zu meinem Geburtstag ein.“", en: "“I invite you to my birthday.”" }
+        explanation:
+          de: "Jede Person sieht die Grenze anders: als Schutz, als Marktplatz oder als Ort ihres Alltags."
+          en: "Each person sees the border differently: as protection, as a market or as the place of their daily life."
+      - type: single-choice
+        id: limes-brief
+        text:
+          de: "Marcus schreibt, ein Händler habe Felle und Bernstein gebracht und Wein und Salz bekommen. Was zeigt das?"
+          en: "Marcus writes that a trader brought furs and amber and received wine and salt. What does that show?"
+        options:
+          - text: { de: "An der Grenze wurde auch Handel getrieben.", en: "Trade also took place at the border." }
+            correct: true
+            info: { de: "Die Grenze trennte, aber verband auch.", en: "The border divided but also connected." }
+          - text:
+              { de: "Römer und Germanen lagen immer im Krieg.", en: "Romans and Germanic peoples were always at war." }
+            correct: false
+            info:
+              {
+                de: "Der Händler wurde empfangen und tauschte Waren.",
+                en: "The trader was received and exchanged goods.",
+              }
+          - text:
+              {
+                de: "Der Limes war eine offene Straße ohne Kontrolle.",
+                en: "The limes was an open road without control.",
+              }
+            correct: false
+            info:
+              {
+                de: "Wachtürme und Kastelle kontrollierten den Übergang.",
+                en: "Watchtowers and forts controlled the crossing.",
+              }
+        explanation:
+          de: "Am Limes mischten sich Krieg und Handel. Der Brief ist erfunden, aber die Waren sind durch Funde belegt."
+          en: "On the limes war and trade mixed. The letter is invented, but the goods are shown by finds."
+      - type: multiple-choice
+        id: limes-waren
+        text:
+          de: "Was wurde über den Limes gehandelt? Wähle alle richtigen Antworten."
+          en: "What was traded across the limes? Choose all correct answers."
+        options:
+          - text: { de: "Wein aus dem Süden", en: "Wine from the south" }
+            correct: true
+            info: { de: "Römischer Wein war bei Germanen begehrt.", en: "Roman wine was desired by Germanic peoples." }
+          - text: { de: "Felle", en: "Furs" }
+            correct: true
+            info: { de: "Felle kamen aus dem Norden.", en: "Furs came from the north." }
+          - text: { de: "Bernstein", en: "Amber" }
+            correct: true
+            info:
+              {
+                de: "Bernstein von der Ostsee war bei Römern begehrt.",
+                en: "Amber from the Baltic Sea was desired by Romans.",
+              }
+          - text: { de: "Kartoffeln", en: "Potatoes" }
+            correct: false
+            info:
+              {
+                de: "Kartoffeln kamen erst viel später aus Amerika nach Europa.",
+                en: "Potatoes came to Europe from America only much later.",
+              }
+        explanation:
+          de: "Gehandelt wurde, was der andere nicht hatte. Kartoffeln gab es in Europa noch nicht."
+          en: "People traded what the other side lacked. There were no potatoes in Europe yet."
+      - type: number
+        id: limes-laenge
+        text:
+          de: "Wie lang war der Obergermanisch-Raetische Limes ungefähr? Bis 50 Kilometer daneben zählt noch als richtig."
+          en: "About how long was the Upper German–Raetian limes? Up to 50 kilometres off still counts as right."
+        answer: 550
+        tolerance: 50
+        unit: { de: Kilometer, en: kilometres }
+        explanation:
+          de: "Etwa 550 Kilometer. Heute gehört der Limes zum Welterbe."
+          en: "About 550 kilometres. Today the limes is a World Heritage Site."
+      - type: true-false
+        id: limes-nur-kampf
+        text:
+          de: "Am Limes gab es nur Kämpfe zwischen Römern und Germanen."
+          en: "There was only fighting between Romans and Germanic peoples on the limes."
+        answer: false
+        explanation:
+          de: "Es gab auch Handel, Alltag und Soldaten aus germanischen Völkern im römischen Heer."
+          en: "There was also trade, daily life and soldiers from Germanic peoples in the Roman army."

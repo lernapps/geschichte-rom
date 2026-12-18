@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Erbe der Antike
+  en: The legacy of antiquity
+description:
+  de: "Spuren der griechischen und römischen Antike in unserer Kultur zeigen, zum Beispiel in Sprache, Bauwerken, Recht und Politik."
+  en: "Show traces of Greek and Roman antiquity in our culture, for example in language, buildings, law and politics."
+competencies: [erbe-der-antike]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Spuren in deiner Umgebung
+      en: Traces around you
+    blocks:
+      - type: text
+        text:
+          de: |
+            Marcus Marcius (erfunden) ahnt nicht, dass seine Welt Spuren hinterlässt. Du kennst sie vielleicht schon: Wörter, Namen, Gebäude. In diesem Abschnitt suchst du Spuren der Antike in deinem eigenen Alltag.
+          en: |
+            Marcus Marcius (invented) has no idea that his world will leave traces. You may know some already: words, names, buildings. In this part you look for traces of antiquity in your own everyday life.
+      - type: note
+        title: { de: "Auftrag: Geh auf Spurensuche", en: "Task: go looking for traces" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Suche in deiner Stadt oder in deinem Dorf drei Spuren der Römer. Schau auf Ortsnamen, Straßennamen, alte Mauern, Brücken oder Wörter. Notiere, was du gefunden hast, und frage dich: Wer hat das gebaut oder benannt?
+              en: |
+                Look in your town or village for three traces of the Romans. Look at place names, street names, old walls, bridges or words. Write down what you found and ask yourself: who built it or named it?
+  - type: section
+    id: erklaerung
+    title:
+      de: Was uns Griechen und Römer hinterließen
+      en: What the Greeks and Romans left us
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Sprache:** Viele Wörter kommen aus dem Lateinischen: Straße (strata), Mauer (murus), Fenster (fenestra), Kaiser (von Caesar). **Orte:** Köln (Colonia), Trier, Augsburg und Regensburg waren römische Städte. **Bauwerke:** Straßen, Brücken, Bäder und Wasserleitungen der Römer haben viele Städte geprägt. **Recht:** Römisches Recht, aufgeschrieben und geordnet, wirkt in vielen heutigen Gesetzen weiter. **Politik:** Begriffe wie Republik und Senat stammen aus Rom. Die Demokratie, in der Bürger selbst entscheiden, kennst du aus Athen. **Kalender:** Die Monate Juli und August sind nach Caesar und Augustus benannt.
+          en: |
+            **Language:** Many words come from Latin: street (strata), wall (murus), window (fenestra), emperor (German Kaiser, from Caesar). **Places:** Cologne (Colonia), Trier, Augsburg and Regensburg were Roman cities. **Buildings:** Roman roads, bridges, baths and aqueducts have shaped many cities. **Law:** Roman law, written down and ordered, still works on in many of today's laws. **Politics:** Terms like republic and senate come from Rome. Democracy, in which citizens decide themselves, you know from Athens. **Calendar:** The months July and August are named after Caesar and Augustus.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: erbe-woerter
+        text:
+          de: "Ordne jedes deutsche Wort dem lateinischen Wort zu, aus dem es stammt."
+          en: "Match each German word to the Latin word it comes from."
+        pairs:
+          - left: { de: Straße, en: "Straße (street)" }
+            right: { de: strata, en: strata }
+          - left: { de: Mauer, en: "Mauer (wall)" }
+            right: { de: murus, en: murus }
+          - left: { de: Fenster, en: "Fenster (window)" }
+            right: { de: fenestra, en: fenestra }
+          - left: { de: Kaiser, en: "Kaiser (emperor)" }
+            right: { de: Caesar, en: Caesar }
+        explanation:
+          de: "Diese Wörter brachten die Römer mit Bauten und Herrschaft zu den Germanen."
+          en: "The Romans brought these words with buildings and rule to the Germanic peoples."
+      - type: single-choice
+        id: erbe-ort
+        text:
+          de: "Welcher Ortsname geht auf ein römisches Wort zurück?"
+          en: "Which place name goes back to a Roman word?"
+        options:
+          - text: { de: "Köln (Colonia)", en: "Cologne (Colonia)" }
+            correct: true
+            info:
+              { de: "Colonia bedeutet Siedlung römischer Bürger.", en: "Colonia means a settlement of Roman citizens." }
+          - text: { de: "Berlin", en: "Berlin" }
+            correct: false
+            info: { de: "Berlin entstand erst im Mittelalter.", en: "Berlin arose only in the Middle Ages." }
+          - text: { de: "Hamburg", en: "Hamburg" }
+            correct: false
+            info:
+              {
+                de: "Hamburg liegt nördlich des Limes und hat einen anderen Ursprung.",
+                en: "Hamburg lies north of the limes and has a different origin.",
+              }
+        explanation:
+          de: "Orte am Rhein und an der Donau waren römisch. Ihre Namen klingen oft noch lateinisch."
+          en: "Places on the Rhine and the Danube were Roman. Their names often still sound Latin."
+      - type: multiple-choice
+        id: erbe-gebiete
+        text:
+          de: "Was haben wir von den Römern geerbt? Wähle alle richtigen Antworten."
+          en: "What have we inherited from the Romans? Choose all correct answers."
+        options:
+          - text: { de: "Wörter wie Straße und Mauer", en: "Words like street and wall" }
+            correct: true
+            info: { de: "Sie kommen aus dem Lateinischen.", en: "They come from Latin." }
+          - text: { de: "Die Monatsnamen Juli und August", en: "The month names July and August" }
+            correct: true
+            info: { de: "Sie erinnern an Caesar und Augustus.", en: "They recall Caesar and Augustus." }
+          - text: { de: "Ideen des römischen Rechts", en: "Ideas of Roman law" }
+            correct: true
+            info: { de: "Sie leben in vielen Gesetzen weiter.", en: "They live on in many laws." }
+          - text:
+              { de: "Die Volksversammlung von Athen in ihrer alten Form", en: "The Athenian assembly in its old form" }
+            correct: false
+            info:
+              {
+                de: "Das ist ein Erbe der Griechen, und heute gibt es Wahlen für alle Erwachsenen.",
+                en: "That is a legacy of the Greeks, and today all adults vote.",
+              }
+        explanation:
+          de: "Das Erbe der Römer steckt in Sprache, Namen, Recht und Bauten."
+          en: "The Romans' legacy is in language, names, law and buildings."
+      - type: true-false
+        id: erbe-demokratie
+        text:
+          de: "Die Demokratie, in der Bürger selbst entscheiden, haben wir von den Römern."
+          en: "We have democracy, in which citizens decide themselves, from the Romans."
+        answer: false
+        explanation:
+          de: "Die Idee der Demokratie stammt aus Athen. Von Rom haben wir eher Begriffe wie Republik und Senat und viel Recht."
+          en: "The idea of democracy comes from Athens. From Rome we have more terms like republic and senate, and much law."
+  - type: section
+    id: urteil
+    title:
+      de: Meine Antwort auf die Leitfrage
+      en: My answer to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?** Marcus' Welt ging zu Ende: Das Westreich zerfiel 476. Aber seine Spuren bleiben.
+          en: |
+            The **key question** was: **How did Rome change the lands it ruled, and what remained of it?** Marcus's world came to an end: the Western empire fell apart in 476. But its traces remain.
+      - type: multiple-choice
+        id: urteil-erbe-belege
+        text:
+          de: "Welche Belege stützen deine Antwort? Wähle alle passenden."
+          en: "Which pieces of evidence support your answer? Choose all that fit."
+        options:
+          - text:
+              {
+                de: "Römische Städte wie Köln und Trier gibt es noch.",
+                en: "Roman cities like Cologne and Trier still exist.",
+              }
+            correct: true
+            info: { de: "Das zeigt dauerhafte Spuren.", en: "That shows lasting traces." }
+          - text:
+              {
+                de: "Latein wurde Sprache der Verwaltung, viele Wörter blieben.",
+                en: "Latin became the language of administration and many words stayed.",
+              }
+            correct: true
+            info: { de: "So veränderte Rom die Sprache.", en: "So Rome changed language." }
+          - text:
+              {
+                de: "Tacitus sah in der römischen Bildung auch Unterwerfung.",
+                en: "Tacitus saw subjection in Roman education as well.",
+              }
+            correct: true
+            info: { de: "Die Veränderung hatte zwei Seiten.", en: "The change had two sides." }
+          - text: { de: "Die Provinzen blieben völlig unverändert.", en: "The provinces stayed completely unchanged." }
+            correct: false
+            info: { de: "Straßen, Städte und Sprache veränderten sich.", en: "Roads, towns and language changed." }
+        explanation:
+          de: "Belege zeigen Veränderung und Dauer."
+          en: "Evidence shows change and duration."
+      - type: single-choice
+        id: urteil-erbe
+        text:
+          de: "Welches Urteil passt am besten?"
+          en: "Which judgement fits best?"
+        options:
+          - text:
+              {
+                de: "Rom veränderte Sprache, Städte und Recht in den Provinzen, brachte aber auch Unterwerfung. Vieles davon besteht bis heute.",
+                en: "Rome changed language, cities and law in the provinces but also brought subjection. Much of it remains today.",
+              }
+            correct: true
+            info:
+              { de: "Es nennt Wirkung, Kehrseite und Dauer.", en: "It names effect, other side and lasting result." }
+          - text:
+              {
+                de: "Rom veränderte die Provinzen nur zu ihrem Vorteil.",
+                en: "Rome changed the provinces only to their advantage.",
+              }
+            correct: false
+            info: { de: "Das übersieht die Unterwerfung.", en: "That overlooks the subjection." }
+          - text: { de: "Von Rom ist nichts geblieben.", en: "Nothing remains of Rome." }
+            correct: false
+            info: { de: "Wörter, Orte und Recht bestehen noch.", en: "Words, places and law still exist." }
+        explanation:
+          de: "Ein gutes Urteil zeigt, was Rom veränderte, wen das traf und was bleibt. Wie das Reich zerfiel und was daraus wurde, erfährst du in anderen Explainern."
+          en: "A good judgement shows what Rome changed, who it affected and what remains. How the empire fell and what came of it you learn in other explainers."

@@ -152,8 +152,8 @@ page, which a link. -->
       Creator: Freigabe Orchestrator: Musterseite per send_message gemeldet, weiterbauen ohne Wartepflicht
 - [x] Komponenten kopieren (G-01, G-02 mit Grundkarte, G-03), App-Gerüst, Kapitelstruktur und Wiederholungsseiten
 - [x] Kapitel 1: herrschaftsformen, republik (Schaubild), patrizier-plebejer, familie
-- [ ] Kartendaten Rom: Gebiete, Orte, Stände, Kartenbilder
-- [ ] Kapitel 2: expansion, krise, caesar-augustus, leben-in-rom
+- [x] Kartendaten Rom: Gebiete, Orte, Stände, Kartenbilder
+- [x] Kapitel 2: expansion, krise, caesar-augustus, leben-in-rom
 - [ ] Kapitel 3: romanisierung, limes, christen, erbe, Gegenwartsbezug
 - [ ] Englische Fassung, Glossar, Medienübersicht prüfen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

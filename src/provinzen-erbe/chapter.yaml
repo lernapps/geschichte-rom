@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Römer in den Provinzen und das Erbe Roms
+  en: Romans in the provinces and Rome's legacy
+summary:
+  de: "Wie die Provinzen römisch wurden, was am Limes geschah, wie sich das Christentum ausbreitete und was bis heute bleibt."
+  en: "How the provinces became Roman, what happened on the limes, how Christianity spread and what remains today."
+pages: [vorwissen, romanisierung, limes, christen, erbe]

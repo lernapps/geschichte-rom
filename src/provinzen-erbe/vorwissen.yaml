@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung zu Spuren der Vergangenheit und zur Demokratie in Athen."
+  en: "A short reminder about traces of the past and democracy in Athens."
+recap: [geschichte/spuren-der-vergangenheit, geschichte/attische-demokratie]
+blocks:
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Spuren der Vergangenheit:** Ich kann in meiner Umgebung Spuren der Vergangenheit finden, zum Beispiel alte Gebäude, Straßennamen oder Denkmäler. Solche Spuren erzählen, was früher war.
+
+            **Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte, zum Beispiel mit Volksversammlung, Rat und Scherbengericht. Dort entschieden die Bürger selbst.
+          en: |
+            **Traces of the past:** I can find traces of the past in my surroundings, for example old buildings, street names or monuments. Such traces tell what was there before.
+
+            **Athenian democracy:** I can describe how democracy worked in Athens, for example with the assembly, the council and ostracism. There the citizens decided themselves.
+      - type: self-test
+        question:
+          de: "Ein Straßenname wie „Römerstraße“ ist …"
+          en: "A street name like “Roman Road” is …"
+        options:
+          - text: { de: "eine Spur der Vergangenheit.", en: "a trace of the past." }
+            correct: true
+            info: { de: "Er erinnert an früher.", en: "It reminds us of earlier times." }
+          - text: { de: "kein Hinweis auf früher.", en: "no hint of earlier times." }
+            correct: false
+            info: { de: "Namen bewahren oft alte Geschichte.", en: "Names often keep old history." }
+        right:
+          {
+            de: "Richtig. Am Ende suchst du solche Spuren selbst.",
+            en: "Right. At the end you look for such traces yourself.",
+          }
+        wrong: { de: "Lies oben noch einmal nach.", en: "Read above again." }

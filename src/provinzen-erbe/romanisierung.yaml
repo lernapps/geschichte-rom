@@ -1,0 +1,322 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Romanisierung
+  en: Romanisation
+description:
+  de: "Erklären, wie die Römer das Leben in den Provinzen prägten, auch im heutigen Deutschland."
+  en: "Explain how the Romans shaped life in the provinces, including in present-day Germany."
+competencies: [romanisierung]
+blocks:
+  - type: section
+    id: leitfrage
+    title:
+      de: Leitfrage des Kapitels
+      en: Key question of the chapter
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?**
+
+            Der Strahl zeigt die Kaiserzeit, in der dieses Kapitel spielt.
+          en: |
+            **Key question: How did Rome change the lands it ruled, and what remained of it?**
+
+            The line shows the imperial age in which this chapter is set.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 14
+            bis: 476
+            name: { de: "Kaiserzeit", en: "Imperial age" }
+          frueher:
+            - { name: { de: Ägypten, en: Egypt }, jahr: -3000 }
+            - { name: { de: Griechenland, en: Greece }, jahr: -800 }
+          ereignisse:
+            - { name: { de: "Größte Ausdehnung des Reiches", en: "Greatest extent of the empire" }, jahr: 117 }
+            - { name: { de: "Christentum Staatsreligion", en: "Christianity state religion" }, jahr: 380 }
+            - { name: { de: "Ende des Weströmischen Reiches", en: "End of the Western Roman Empire" }, jahr: 476 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl: Die römische Kaiserzeit von 14 bis 476, nach Ägypten und Griechenland."
+              en: "Timeline: the Roman imperial age from AD 14 to 476, after Egypt and Greece."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Antike: Die römische Kaiserzeit läuft in diesem Kapitel von 14 bis 476. Eingetragen sind die größte Ausdehnung des Reiches 117, das Christentum als Staatsreligion 380 und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
+          en: "Timeline of ancient times: the Roman imperial age runs from AD 14 to 476 in this chapter. Marked are the greatest extent of the empire in 117, Christianity as state religion in 380 and the end of the Western Roman Empire in 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
+  - type: section
+    id: einstieg
+    title:
+      de: Marcus an der Grenze
+      en: Marcus on the border
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Am Rhein, um das Jahr 100.** Etwa 160 Jahre nach Gaius lebt sein Nachfahre Marcus Marcius (erfunden). Er ist Offizier und soll in der Provinz Obergermanien dienen. Er staunt: In Köln und Trier gibt es Straßen, Marktplätze und Bäder wie in Rom.
+          en: |
+            **On the Rhine, about the year 100.** About 160 years after Gaius lives his descendant Marcus Marcius (invented). He is an officer and is to serve in the province of Upper Germany. He is amazed: in Cologne and Trier there are streets, market places and baths as in Rome.
+  - type: section
+    id: erklaerung
+    title:
+      de: Römisch werden
+      en: Becoming Roman
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer Soldat oder Beamter wurde, bekam das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
+          en: |
+            **Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever became a soldier or official received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: mittelmeer-grundkarte }
+          gebiete: { data: rom-gebiete }
+          orte: { data: rom-orte }
+          start: augustus
+          staende:
+            - id: augustus
+              name: { de: "Im Jahr 14", en: "In AD 14" }
+              gebiete:
+                [
+                  latium,
+                  italien,
+                  norditalien,
+                  sizilien,
+                  sardinien,
+                  hispanien,
+                  hispanien-nordwest,
+                  africa,
+                  numidien,
+                  makedonien,
+                  achaia,
+                  gallien-sued,
+                  gallien,
+                  kleinasien,
+                  kleinasien-ost,
+                  syrien,
+                  aegypten,
+                  alpen-donau,
+                ]
+              orte: [rom, trier, koeln]
+              satz:
+                {
+                  de: "14: Beim Tod des Augustus reicht das Reich bis zu Rhein und Donau.",
+                  en: "14: When Augustus dies the empire reaches the Rhine and the Danube.",
+                }
+              ausschnitt: { west: -11, ost: 45, sued: 24, nord: 56 }
+            - id: trajan
+              name: { de: "Im Jahr 117", en: "In AD 117" }
+              gebiete:
+                [
+                  latium,
+                  italien,
+                  norditalien,
+                  sizilien,
+                  sardinien,
+                  hispanien,
+                  hispanien-nordwest,
+                  africa,
+                  numidien,
+                  mauretanien,
+                  makedonien,
+                  achaia,
+                  gallien-sued,
+                  gallien,
+                  kleinasien,
+                  kleinasien-ost,
+                  syrien,
+                  aegypten,
+                  alpen-donau,
+                  britannien,
+                  dakien,
+                  arabien,
+                  rechts-rhein,
+                ]
+              orte: [rom, trier, koeln, london]
+              satz:
+                {
+                  de: "117: Das Reich ist am größten. Dazu kommen Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins.",
+                  en: "117: The empire is at its largest. Britain, Dacia, Arabia, Mauretania and the land east of the Rhine have been added.",
+                }
+              ausschnitt: { west: -11, ost: 45, sued: 24, nord: 56 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte des Römischen Reiches.", en: "Map of the Roman Empire." }
+        nojs:
+          de: "Karte des Römischen Reiches in zwei Ständen. 14: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins."
+          en: "Map of the Roman Empire in two stages. 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine."
+      - type: definition
+        term: { de: Romanisierung, en: Romanisation }
+        explanation:
+          de: Die Menschen in eroberten Gebieten übernehmen römische Sprache, Bauten, Recht und Lebensweise.
+          en: People in conquered areas take over Roman language, buildings, law and way of life.
+      - type: quote
+        text:
+          de: "Allmählich verfiel man auf die Reize des Lasters: Säulenhallen, Bäder und üppige Gastmähler. Das nannten die Unerfahrenen Bildung, während es doch Teil ihrer Knechtschaft war."
+          en: "Gradually they were drawn to the charms of vice: colonnades, baths and lavish dinners. The inexperienced called this education, when it was really part of their slavery."
+        origin:
+          author: Tacitus
+          work:
+            {
+              de: "Agricola 21 (eigene Übersetzung, über Britannien)",
+              en: "Agricola 21 (own translation, about Britain)",
+            }
+          year: { de: "um 98", en: "about 98" }
+        source:
+          {
+            de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
+            en: "Latin text in the public domain, English version own translation",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Tacitus über Britannien", en: "Source card: Tacitus on Britain" }
+        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Abschnitt aus einem Lebensbericht über Agricola, den Statthalter von Britannien",
+                en: "A passage from a life of Agricola, governor of Britain",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Tacitus, ein römischer Geschichtsschreiber (echt), der Schwiegersohn Agricolas",
+                en: "Tacitus, a Roman historian (real), son-in-law of Agricola",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 98", en: "about 98" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für römische Leser", en: "For Roman readers" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er lobt Agricola, übt aber auch Kritik an der römischen Herrschaft.",
+                en: "He praises Agricola but also criticises Roman rule.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Briten.",
+                en: "Intentional: written on purpose. We hear only the Roman here, not the Britons.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: romanisierung-zeichen
+        text:
+          de: "Ordne jedes römische Mittel seiner Wirkung in den Provinzen zu."
+          en: "Match each Roman means to its effect in the provinces."
+        pairs:
+          - left: { de: Straßen, en: Roads }
+            right: { de: "verbanden die Provinzen für Heer und Handel", en: "linked the provinces for army and trade" }
+          - left: { de: Latein, en: Latin }
+            right:
+              {
+                de: "wurde die gemeinsame Sprache von Verwaltung und Handel",
+                en: "became the common language of administration and trade",
+              }
+          - left: { de: Bürgerrecht, en: Citizenship }
+            right:
+              { de: "machte Menschen aus den Provinzen zu Römern", en: "made people from the provinces into Romans" }
+          - left: { de: Thermen, en: Baths }
+            right:
+              { de: "brachten die römische Badekultur in die Städte", en: "brought Roman bathing culture to the towns" }
+        explanation:
+          de: "Alles zusammen machte das Reich zu einem Raum mit ähnlichen Regeln, Wörtern und Bauten."
+          en: "Together all this made the empire a space with similar rules, words and buildings."
+      - type: single-choice
+        id: tacitus-sicht
+        text:
+          de: "Wie bewertet Tacitus, dass die Briten Bäder und Gastmähler übernahmen?"
+          en: "How does Tacitus judge that the Britons took over baths and dinners?"
+        options:
+          - text:
+              {
+                de: "Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung.",
+                en: "He says the Britons took it for education, but it belonged to their subjection.",
+              }
+            correct: true
+            info:
+              {
+                de: "Tacitus sieht die Kehrseite der Romanisierung.",
+                en: "Tacitus sees the other side of romanisation.",
+              }
+          - text:
+              {
+                de: "Er lobt, dass die Briten endlich zivilisiert wurden.",
+                en: "He praises that the Britons were at last civilised.",
+              }
+            correct: false
+            info: { de: "Er spottet vielmehr über die „Bildung“.", en: "On the contrary, he mocks the “education”." }
+          - text:
+              {
+                de: "Er schreibt, die Briten lehnten alles Römische ab.",
+                en: "He writes that the Britons refused everything Roman.",
+              }
+            correct: false
+            info:
+              { de: "Er schreibt, sie übernahmen es allmählich.", en: "He writes that they took it over gradually." }
+        explanation:
+          de: "Romanisierung hatte zwei Seiten: Neues für die Menschen vor Ort, aber auch Unterwerfung."
+          en: "Romanisation had two sides: new things for the local people, but also subjection."
+      - type: true-false
+        id: alle-roemer
+        text:
+          de: "Sobald Rom ein Gebiet erobert hatte, wurden alle Menschen dort sofort römische Bürger."
+          en: "As soon as Rome had conquered an area, all people there became Roman citizens at once."
+        answer: false
+        explanation:
+          de: "Das Bürgerrecht kam Schritt für Schritt, oft durch Dienst im Heer. Erst ab 212 hatten es fast alle freien Menschen im Reich."
+          en: "Citizenship came step by step, often through army service. Only from 212 did almost all free people in the empire have it."
+      - type: multiple-choice
+        id: roemische-staedte
+        text:
+          de: "Welche heutigen Städte in Deutschland gehen auf römische Gründungen zurück? Wähle alle richtigen Antworten."
+          en: "Which of today's cities in Germany go back to Roman foundations? Choose all correct answers."
+        options:
+          - text: { de: "Köln", en: "Cologne" }
+            correct: true
+            info: { de: "Köln hieß bei den Römern Colonia.", en: "The Romans called Cologne Colonia." }
+          - text: { de: "Trier", en: "Trier" }
+            correct: true
+            info:
+              {
+                de: "Trier war eine römische Stadt am Rhein-Mosel-Gebiet.",
+                en: "Trier was a Roman city on the Moselle.",
+              }
+          - text: { de: "Augsburg", en: "Augsburg" }
+            correct: true
+            info: { de: "Augsburg wurde als römisches Lager gegründet.", en: "Augsburg began as a Roman camp." }
+          - text: { de: "Berlin", en: "Berlin" }
+            correct: false
+            info:
+              { de: "Berlin entstand viel später, im Mittelalter.", en: "Berlin arose much later, in the Middle Ages." }
+        explanation:
+          de: "Viele Städte am Rhein und an der Donau waren römisch. Berlin lag weit außerhalb des Reiches."
+          en: "Many cities on the Rhine and the Danube were Roman. Berlin lay far outside the empire."
