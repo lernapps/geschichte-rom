@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+  <circle cx="120" cy="120" r="112" fill="#c9ccd1" stroke="#7b8088" stroke-width="6"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="#8d9199" stroke-width="3" stroke-dasharray="3 6"/>
+  <g stroke="#3d4147" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Krokodil -->
+    <path d="M44 152 C60 134 100 130 140 136 C160 139 176 146 184 160 L172 164 C160 158 140 156 124 158 C100 160 70 162 44 168 Z" fill="#8a9a6a"/>
+    <path d="M44 152 L28 150 L28 158 L44 162 Z" fill="#8a9a6a"/>
+    <path d="M60 164 L56 178 M96 160 L94 176 M128 158 L130 174" fill="none" stroke-width="5"/>
+    <path d="M184 160 C198 170 206 182 214 186" fill="none" stroke-width="5"/>
+    <circle cx="40" cy="152" r="2.5" fill="#1d1f22"/>
+    <path d="M70 138 l6 -6 l6 6 M96 134 l6 -6 l6 6 M122 136 l6 -6 l6 6" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>

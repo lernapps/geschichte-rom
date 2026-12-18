@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img">
+  <rect width="400" height="240" fill="#e9dfc6"/>
+  <rect y="190" width="400" height="50" fill="#c9b88a"/>
+  <!-- Wölfin -->
+  <g fill="#6b6459" stroke="#3b362f" stroke-width="3" stroke-linejoin="round">
+    <path d="M70 150 C70 110 120 95 190 100 C250 104 290 112 310 135 C318 145 316 160 306 166 L300 192 L284 192 L282 170 L220 172 L216 192 L200 192 L198 172 L110 170 L104 192 L88 192 L88 168 C76 164 70 158 70 150 Z"/>
+    <path d="M300 118 C320 100 345 100 358 112 C368 121 368 134 358 140 C350 146 335 148 322 148 Z"/>
+    <path d="M338 102 L346 80 L358 104 Z"/>
+    <path d="M70 140 C50 130 38 110 32 98 C48 104 66 116 80 128 Z"/>
+  </g>
+  <circle cx="348" cy="121" r="4" fill="#1d1a16"/>
+  <path d="M366 128 q6 2 3 7" stroke="#1d1a16" stroke-width="3" fill="none"/>
+  <!-- Zwillinge unter dem Bauch -->
+  <g stroke="#3b362f" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="150" cy="182" rx="32" ry="14" fill="#c98f6b"/>
+    <circle cx="124" cy="176" r="12" fill="#e0a984"/>
+    <ellipse cx="250" cy="182" rx="32" ry="14" fill="#c98f6b"/>
+    <circle cx="224" cy="176" r="12" fill="#e0a984"/>
+    <path d="M140 172 q10 -6 22 0 M240 172 q10 -6 22 0" fill="none"/>
+  </g>
+</svg>
