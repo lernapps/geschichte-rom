@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { app-content-guide: 2 }
+failedChecks: { app-content-guide: 2, checks-pass: 1 }
 ---
 
 # Plan: geschichte-rom, first version
@@ -143,13 +143,14 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite gruendungssage mit Zeitstrahl, Quelle, Bild und Übungen
+- [x] Musterseite gruendungssage mit Zeitstrahl, Quelle, Bild und Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] (skipped: Prüfung durch Lernende und Fach folgt als zwei Prüfer über die ganze App vor dem PR (Auftrag des Orchestrators)) Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: siehe vorige Aufgabe: Fachprüfung über die ganze App) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Komponenten kopieren (G-01, G-02 mit Grundkarte, G-03), App-Gerüst, Kapitelstruktur und Wiederholungsseiten
+      Creator: Freigabe Orchestrator: Musterseite per send_message gemeldet, weiterbauen ohne Wartepflicht
+- [x] Komponenten kopieren (G-01, G-02 mit Grundkarte, G-03), App-Gerüst, Kapitelstruktur und Wiederholungsseiten
 - [ ] Kapitel 1: herrschaftsformen, republik (Schaubild), patrizier-plebejer, familie
 - [ ] Kartendaten Rom: Gebiete, Orte, Stände, Kartenbilder
 - [ ] Kapitel 2: expansion, krise, caesar-augustus, leben-in-rom

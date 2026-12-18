@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Patrizier und Plebejer
+  en: Patricians and plebeians
+description:
+  de: "Den Streit zwischen Patriziern und Plebejern erklären und beschreiben, wie die Plebejer mehr Rechte erkämpften."
+  en: "Explain the struggle between patricians and plebeians and how the plebeians won more rights."
+competencies: [patrizier-und-plebejer]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Gruppen in Rom
+      en: Two groups in Rome
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Marcia hört, wie Gäste ihres Vaters über „alte Familien“ reden. Gaius erklärt: „Wir Marcier sind Plebejer. Unsere Vorfahren durften früher kein hohes Amt haben. Heute sitze ich im Senat.“ Wie kam es dazu?
+          en: |
+            **Rome, in the year 63 BC.** Marcia hears guests of her father talk about “old families”. Gaius explains: “We Marcii are plebeians. Our ancestors were once not allowed any high office. Today I sit in the senate.” How did that come about?
+  - type: section
+    id: erklaerung
+    title:
+      de: Der Streit um Rechte
+      en: The struggle for rights
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Patrizier** waren die alten Adelsfamilien. Lange besetzten nur sie die hohen Ämter und die Priesterämter. Die **Plebejer** waren alle anderen Bürger: Bauern, Handwerker, Händler. Sie mussten im Heer dienen, hatten aber kaum Rechte.
+
+            Nach der Überlieferung zogen die Plebejer 494 v. Chr. aus der Stadt auf einen Berg und verweigerten ihre Arbeit und den Dienst im Heer. Livius erzählt dazu die Fabel des Menenius Agrippa: Die Glieder des Körpers streikten gegen den Magen, der nur esse. Bald waren sie alle schwach. So zeigte Menenius, dass Reiche und Arme einander brauchen. (Eigene Nacherzählung nach Livius 2,32. Livius schrieb Jahrhunderte später; es ist Tradition.)
+          en: |
+            The **patricians** were the old noble families. For a long time only they held the high offices and the priesthoods. The **plebeians** were all other citizens: farmers, craftsmen, traders. They had to serve in the army but had hardly any rights.
+
+            According to tradition the plebeians left the city for a hill in 494 BC and refused to work or to serve in the army. Livy tells the fable of Menenius Agrippa: the limbs of the body went on strike against the stomach, which only ate. Soon they were all weak. So Menenius showed that rich and poor need each other. (Own retelling after Livy 2,32. Livy wrote centuries later; it is tradition.)
+      - type: text
+        text:
+          de: |
+            Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **Volkstribunen**, die sie schützten und Entscheidungen stoppen konnten (Veto). Um 450 v. Chr. wurden die Gesetze aufgeschrieben, sodass alle sie lesen konnten. 367 v. Chr. durfte ein Konsul Plebejer sein. 287 v. Chr. galten Beschlüsse der Plebejer für alle Bürger.
+          en: |
+            With such actions the plebeians gained more and more: they elected **tribunes of the people**, who protected them and could stop decisions (veto). About 450 BC the laws were written down so that everyone could read them. In 367 BC one consul could be a plebeian. In 287 BC decisions of the plebeians counted for all citizens.
+      - type: definition
+        term: { de: Patrizier, en: Patricians }
+        explanation:
+          de: Die alten Adelsfamilien Roms. Sie hatten lange alle hohen Ämter.
+          en: The old noble families of Rome. For a long time they held all the high offices.
+      - type: definition
+        term: { de: Plebejer, en: Plebeians }
+        explanation:
+          de: Die übrigen Bürger Roms, zum Beispiel Bauern, Handwerker und Händler.
+          en: The other citizens of Rome, for example farmers, craftsmen and traders.
+      - type: definition
+        term: { de: Volkstribun, en: Tribune of the people }
+        explanation:
+          de: Ein von den Plebejern gewählter Beamter. Er schützte sie und konnte Beschlüsse durch Einspruch (Veto) stoppen.
+          en: An official elected by the plebeians. He protected them and could stop decisions by objecting (veto).
+      - type: text
+        text:
+          de: |
+            **Zwei Sichten (erfunden, nach den Quellen):** **Aulus** (Patrizier): „Seit Generationen führen unsere Familien den Staat. Warum soll sich das ändern?“ **Titus** (Plebejer, Schuhmacher): „Ich kämpfe im Heer für Rom. Dann will ich auch mitbestimmen.“
+          en: |
+            **Two views (invented, based on the sources):** **Aulus** (patrician): “For generations our families have led the state. Why should that change?” **Titus** (plebeian, shoemaker): “I fight in the army for Rome. Then I also want a say.”
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: rechte-reihenfolge
+        text:
+          de: "Bringe die Schritte der Plebejer in die Reihenfolge, in der sie nach der Überlieferung geschahen. Das Früheste steht oben."
+          en: "Put the steps of the plebeians in the order in which they happened according to tradition. The earliest comes first."
+        items:
+          - { de: "Die Plebejer ziehen aus der Stadt auf einen Berg.", en: "The plebeians leave the city for a hill." }
+          - {
+              de: "Die Gesetze werden aufgeschrieben und öffentlich aufgestellt.",
+              en: "The laws are written down and put up in public.",
+            }
+          - { de: "Ein Plebejer darf Konsul werden.", en: "A plebeian may become consul." }
+          - {
+              de: "Beschlüsse der Plebejer gelten für alle Bürger.",
+              en: "Decisions of the plebeians count for all citizens.",
+            }
+        explanation:
+          de: "494 v. Chr. zogen die Plebejer aus. Um 450 v. Chr. wurden die Gesetze aufgeschrieben, 367 v. Chr. wurde das Konsulat geöffnet und 287 v. Chr. galten ihre Beschlüsse für alle."
+          en: "In 494 BC the plebeians left. About 450 BC the laws were written down, in 367 BC the consulship was opened and in 287 BC their decisions counted for all."
+      - type: matching
+        id: gruppe-merkmal
+        text:
+          de: "Ordne zu: Was gehört zu wem?"
+          en: "Match: what belongs to whom?"
+        pairs:
+          - left: { de: Patrizier, en: Patricians }
+            right:
+              {
+                de: "alte Adelsfamilien, die lange alle hohen Ämter besetzten",
+                en: "old noble families that long held all high offices",
+              }
+          - left: { de: Plebejer, en: Plebeians }
+            right:
+              {
+                de: "die übrigen Bürger, die im Heer dienten, aber kaum Rechte hatten",
+                en: "the other citizens who served in the army but had hardly any rights",
+              }
+          - left: { de: Volkstribun, en: Tribune of the people }
+            right:
+              {
+                de: "schützte die Plebejer und konnte Beschlüsse durch Veto stoppen",
+                en: "protected the plebeians and could stop decisions by veto",
+              }
+        explanation:
+          de: "Der Streit drehte sich darum, wer Ämter besetzen und mitentscheiden durfte."
+          en: "The struggle was about who could hold offices and help decide."
+      - type: single-choice
+        id: plebejer-druck
+        text:
+          de: "Wie setzten die Plebejer nach der Überlieferung ihre Forderungen durch?"
+          en: "How, according to tradition, did the plebeians push through their demands?"
+        options:
+          - text:
+              {
+                de: "Sie verweigerten gemeinsam Arbeit und Dienst im Heer.",
+                en: "Together they refused to work and to serve in the army.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ohne sie stand Rom still. Das machte Druck auf die Patrizier.",
+                en: "Without them Rome stood still. That put pressure on the patricians.",
+              }
+          - text:
+              {
+                de: "Sie stürzten den König und riefen die Republik aus.",
+                en: "They overthrew the king and declared the republic.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Königszeit endete schon vorher. Der Streit der Plebejer fand in der Republik statt.",
+                en: "The time of the kings had ended before. The plebeians' struggle took place in the republic.",
+              }
+          - text:
+              { de: "Die Patrizier schenkten ihnen alle Rechte.", en: "The patricians gave them all rights as a gift." }
+            correct: false
+            info:
+              {
+                de: "Die Rechte kamen Schritt für Schritt und nach Druck.",
+                en: "The rights came step by step and after pressure.",
+              }
+        explanation:
+          de: "Die Plebejer waren für Rom wichtig, besonders als Soldaten. Darum konnten sie mit ihrem Streik etwas erreichen."
+          en: "The plebeians mattered for Rome, especially as soldiers. That is why their strike could achieve something."
+      - type: multiple-choice
+        id: plebejer-rechte
+        text:
+          de: "Welche dieser Rechte erkämpften die Plebejer? Wähle alle richtigen Antworten."
+          en: "Which of these rights did the plebeians win? Choose all correct answers."
+        options:
+          - text: { de: "Eigene Volkstribunen mit Veto", en: "Tribunes of their own with a veto" }
+            correct: true
+            info:
+              {
+                de: "Sie schützten die Plebejer und stoppten Beschlüsse.",
+                en: "They protected the plebeians and stopped decisions.",
+              }
+          - text: { de: "Aufgeschriebene Gesetze, die alle lesen konnten", en: "Written laws that everyone could read" }
+            correct: true
+            info:
+              {
+                de: "So konnten Richter das Recht nicht mehr nach Belieben beugen.",
+                en: "So judges could no longer bend the law at will.",
+              }
+          - text: { de: "Zugang zum Amt des Konsuls", en: "Access to the office of consul" }
+            correct: true
+            info: { de: "Später durfte ein Konsul Plebejer sein.", en: "Later one consul could be a plebeian." }
+          - text: { de: "Wahlrecht für Frauen", en: "The vote for women" }
+            correct: false
+            info:
+              {
+                de: "Frauen durften in Rom nicht wählen, auch nicht in der Republik.",
+                en: "Women could not vote in Rome, not even in the republic.",
+              }
+        explanation:
+          de: "Die Plebejer gewannen Schutz, Rechtssicherheit und Zugang zu Ämtern. Frauen und Sklaven blieben ausgeschlossen."
+          en: "The plebeians won protection, legal certainty and access to offices. Women and slaves stayed excluded."
