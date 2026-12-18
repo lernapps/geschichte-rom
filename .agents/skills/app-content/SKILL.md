@@ -66,6 +66,12 @@ Zeichnung“. Kein Text im SVG (Beschriftung über `labelled-figure` oder Props)
 aus denselben Daten wie die Karte erzeugt (Küsten: Natural Earth über world-atlas, gemeinfrei/ISC). Jede Karte, jedes
 Schaubild hat seinen Inhalt auch als Text (`nojs`, Sätze unter dem Bild).
 
+Bilder: `woelfin.svg`, `insula.svg`, `muenze-krokodil.svg` (Zeichnungen), `karte-146.svg`, `karte-limes.svg` (Kartenbilder aus den
+Kartendaten). Kartendaten in `src/data/`: `mittelmeer-grundkarte.yaml` (kopiert aus app-templates, Komponentenvorlage G-02),
+`rom-gebiete.yaml`, `rom-orte.yaml` (erzeugt aus Längen und Breiten; Gebiete werden auf das Land beschnitten, spätere
+Gebiete liegen in der Datei weiter hinten und überdecken frühere). Komponenten in `src/components/` sind Kopien der
+Vorlagen aus app-templates (Branch `konzepte/geschichte`, `docs/konzepte/komponenten/`).
+
 ## Sources
 
 Antike Texte nur in eigener Übersetzung oder Nacherzählung, so gekennzeichnet: Livius, Ab urbe condita 1 und 2;

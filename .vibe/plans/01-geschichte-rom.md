@@ -154,8 +154,8 @@ page, which a link. -->
 - [x] Kapitel 1: herrschaftsformen, republik (Schaubild), patrizier-plebejer, familie
 - [x] Kartendaten Rom: Gebiete, Orte, Stände, Kartenbilder
 - [x] Kapitel 2: expansion, krise, caesar-augustus, leben-in-rom
-- [ ] Kapitel 3: romanisierung, limes, christen, erbe, Gegenwartsbezug
-- [ ] Englische Fassung, Glossar, Medienübersicht prüfen
+- [x] Kapitel 3: romanisierung, limes, christen, erbe, Gegenwartsbezug
+- [x] Englische Fassung, Glossar, Medienübersicht prüfen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
