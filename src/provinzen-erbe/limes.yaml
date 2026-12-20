@@ -36,6 +36,19 @@ blocks:
           de: Lateinische Tafel gemeinfrei, deutsche Fassung eigene Nacherzählung
           en: Latin tablet in the public domain, English version own retelling
         licence: CC0-1.0
+      - type: figure
+        image: images/vindolanda-291.jpg
+        alt:
+          de: Foto einer dünnen Holztafel mit Zeilen alter Tintenschrift.
+          en: Photo of a thin wooden tablet with lines of old ink writing.
+        caption:
+          de: "Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag am Hadrianswall in Britannien, nicht am Rhein."
+          en: "Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay on Hadrian's Wall in Britain, not on the Rhine."
+        source:
+          de: "Foto: Fæ, Wikimedia Commons"
+          en: "Photo: Fæ, Wikimedia Commons"
+        author: Fæ
+        licence: CC-BY-SA-3.0
       - type: table
         caption:
           de: "Quellenkärtchen: Die Geburtstagseinladung"
@@ -83,6 +96,19 @@ blocks:
             Der **Limes** war die Grenze des Römischen Reiches, gesichert durch Wachtürme, Kastelle, einen Graben und eine Palisade oder Mauer. Der Obergermanisch-Raetische Limes zog sich vom Rhein bis zur Donau, etwa 550 Kilometer. Die Römer und die **Germanen** jenseits der Grenze kämpften manchmal. Im Jahr 9 verlor der römische Feldherr Varus drei Legionen im Teutoburger Wald gegen Germanen unter Arminius. Meist aber herrschte Alltag: Händler kreuzten die Grenze, Germanen dienten als Soldaten im römischen Heer, und römische Waren kamen weit nach Norden. Karte: Der Limes ist als schmaler Streifen eingezeichnet.
           en: |
             The **limes** was the border of the Roman Empire, secured by watchtowers, forts, a ditch and a palisade or wall. The Upper German–Raetian limes ran from the Rhine to the Danube, about 550 kilometres. The Romans and the **Germanic peoples** beyond the border sometimes fought. In the year 9 the Roman general Varus lost three legions in the Teutoburg Forest against Germanic fighters under Arminius. Most of the time, though, there was everyday life: traders crossed the border, Germanic men served as soldiers in the Roman army, and Roman goods travelled far north. Map: the limes is drawn as a narrow strip.
+      - type: figure
+        image: images/limes-wachturm.jpg
+        alt:
+          de: Foto eines hölzernen Turms auf einer Wiese, mit einem Zaun aus Pfählen daneben.
+          en: Photo of a wooden tower on a meadow with a fence of posts beside it.
+        caption:
+          de: Ein nachgebauter hölzerner Wachturm am Rätischen Limes bei Rainau-Buch (Baden-Württemberg).
+          en: A reconstructed wooden watchtower on the Raetian limes near Rainau-Buch (Baden-Württemberg).
+        source:
+          de: "Foto: Haselburg-müller, Wikimedia Commons"
+          en: "Photo: Haselburg-müller, Wikimedia Commons"
+        author: Haselburg-müller
+        licence: CC-BY-SA-3.0
       - type: vue-component
         component: KarteAnzeige
         props:

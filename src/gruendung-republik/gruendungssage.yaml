@@ -112,17 +112,18 @@ blocks:
           en: |
             **Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator. Today he shows her and her brother Lucius a picture of the she-wolf with the twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
       - type: figure
-        image: images/woelfin.svg
+        image: images/woelfin.jpg
         alt:
-          de: "Zeichnung: Eine Wölfin steht über zwei Kleinkindern, die unter ihr liegen."
-          en: "Drawing: A she-wolf stands over two small children who lie under her."
+          de: "Foto einer Bronzestatue: Eine Wölfin steht mit gesenktem Kopf, unter ihr trinken zwei Kleinkinder."
+          en: "Photo of a bronze statue: a she-wolf stands with lowered head, two small children drink beneath her."
         caption:
-          de: "Zeichnung: Die Wölfin und die Zwillinge, wie die Sage sie erzählt. Das Bild zeigt keine Quelle, sondern erzählt die Sage nach."
-          en: "Drawing: The she-wolf and the twins as the legend tells it. The picture is not a source; it retells the legend."
+          de: Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt, die Zwillinge kamen erst in der Renaissance dazu, um 1471. Das Bild zeigt die Sage, nicht eine Quelle für ihre Wahrheit.
+          en: The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old; the twins were added only in the Renaissance, about 1471. The picture shows the legend, not a source for its truth.
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: CC0-1.0
+          de: "Foto: Merulana, Wikimedia Commons (Lupa Capitolina)"
+          en: "Photo: Merulana, Wikimedia Commons (Lupa Capitolina)"
+        author: Merulana
+        licence: CC-BY-SA-4.0
   - type: section
     id: erklaerung
     title:

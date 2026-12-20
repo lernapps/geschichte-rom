@@ -36,6 +36,19 @@ blocks:
           de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
           en: Latin text in the public domain, English version own translation
         licence: CC0-1.0
+      - type: figure
+        image: images/res-gestae.jpg
+        alt:
+          de: Schwarzweißfoto einer Tempelwand in Ankara, in die lange Zeilen lateinischer Schrift eingemeißelt sind.
+          en: Black-and-white photo of a temple wall in Ankara with long lines of Latin writing carved into it.
+        caption:
+          de: Die Inschrift des Tatenberichts an der Wand des Tempels für Augustus und Roma in Ankara (Foto um 1900 bis 1920). Das Zitat oben ist die Übersetzung eines Abschnitts davon. Die Schrift ist auf dem Foto nur teilweise lesbar.
+          en: The inscription of the Deeds on the wall of the temple of Augustus and Roma in Ankara (photo about 1900 to 1920). The quote above translates one passage of it. The writing is only partly legible on the photo.
+        source:
+          de: "Foto: American Colony, Library of Congress, Wikimedia Commons"
+          en: "Photo: American Colony, Library of Congress, Wikimedia Commons"
+        author: unbekannt (American Colony, Library of Congress)
+        licence: gemeinfrei
       - type: table
         caption:
           de: "Quellenkärtchen: Der Tatenbericht des Augustus"
@@ -72,17 +85,18 @@ blocks:
             - de: "Tradition: absichtlich für die Nachwelt geschrieben"
               en: "Intentional: written on purpose for posterity"
       - type: figure
-        image: images/muenze-krokodil.svg
+        image: images/muenze-augustus.jpg
         alt:
-          de: Zeichnung einer Silbermünze. Ein Krokodil liegt auf der Münze.
-          en: Drawing of a silver coin. A crocodile lies on the coin.
+          de: Foto einer Silbermünze, links Vorderseite mit dem Kopf eines Mannes, rechts Rückseite mit einem Krokodil.
+          en: Photo of a silver coin, on the left the front with a man's head, on the right the back with a crocodile.
         caption:
-          de: Nachzeichnung (Darstellung) eines Denars von etwa 28 v. Chr. Das Original zeigt auf der Vorderseite den Kopf des Octavian und auf der Rückseite ein Krokodil mit der Umschrift AEGVPTO CAPTA („Ägypten erobert“).
-          en: Redrawing (account) of a denarius of about 28 BC. The original shows the head of Octavian on the front and a crocodile on the back with the inscription AEGVPTO CAPTA (“Egypt captured”).
+          de: Denar des Octavian von 28 v. Chr., Vorderseite (links) und Rückseite (rechts). Die Umschrift der Rückseite lautet AEGVPTO CAPTA („Ägypten erobert“).
+          en: Denarius of Octavian of 28 BC, front (left) and back (right). The inscription on the back reads AEGVPTO CAPTA (“Egypt captured”).
         source:
-          de: eigene Nachzeichnung eines römischen Münztyps
-          en: own redrawing of a Roman coin type
-        licence: CC0-1.0
+          de: "Foto: Classical Numismatic Group (CNG), Wikimedia Commons"
+          en: "Photo: Classical Numismatic Group (CNG), Wikimedia Commons"
+        author: Classical Numismatic Group (CNG)
+        licence: CC-BY-SA-2.5
       - type: table
         caption:
           de: "Quellenkärtchen: Die Münze mit dem Krokodil"

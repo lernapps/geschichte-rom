@@ -5,5 +5,5 @@ Kaiserzeit, Römer in den Provinzen und das Erbe Roms. Deutsch und Englisch. Ein
 Kapitel; echte Menschen sprechen nur mit Worten aus Quellen.
 
 - Inhalt: `src/` (YAML), Hinweise zum Weiterbauen: `.agents/skills/app-content/SKILL.md`
-- Lizenz: MIT (Code), Inhalte eigene Zeichnungen und Übersetzungen CC0-1.0; Küstendaten Natural Earth (gemeinfrei)
+- Lizenz: MIT (Code), Inhalte: eigene Übersetzungen CC0-1.0, Fotos mit Nachweis in den Seiten; Küstendaten Natural Earth (gemeinfrei)
 - Prüfen: `npx --no -- lernapps check`

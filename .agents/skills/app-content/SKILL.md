@@ -61,12 +61,12 @@ Jahreszahlen „753 v. Chr.“, „um 100“; Jahrhunderte „16. Jahrhundert“
 
 ## Figures
 
-Eigene SVG in `src/images/`, in den Daten als „Zeichnung“ oder „Nachzeichnung“ benannt, Lizenz CC0-1.0, Quelle „eigene
+Eigene SVG in `src/images/` (nur Schaubilder, Karten, Rekonstruktionen), in den Daten als „Zeichnung“ oder „Nachzeichnung“ benannt, Lizenz CC0-1.0, Quelle „eigene
 Zeichnung“. Kein Text im SVG (Beschriftung über `labelled-figure` oder Props). Die Kartenbilder `karte-*.svg` sind
 aus denselben Daten wie die Karte erzeugt (Küsten: Natural Earth über world-atlas, gemeinfrei/ISC). Jede Karte, jedes
 Schaubild hat seinen Inhalt auch als Text (`nojs`, Sätze unter dem Bild).
 
-Bilder: `woelfin.svg`, `insula.svg`, `muenze-krokodil.svg` (Zeichnungen), `karte-146.svg`, `karte-limes.svg` (Kartenbilder aus den
+Bilder: Originalfotos mit Nachweis (Wikimedia Commons, `figure` mit `author`, `licence`): `woelfin.jpg`, `muenze-augustus.jpg`, `res-gestae.jpg`, `vindolanda-291.jpg`, `porta-nigra.jpg`, `limes-wachturm.jpg`. Berühmte Bilder und Fundstücke nie nachzeichnen (Regel des Epics). Eigene Zeichnung nur für `insula.svg` (Rekonstruktion), `karte-146.svg`, `karte-limes.svg` (Kartenbilder aus den
 Kartendaten). Kartendaten in `src/data/`: `mittelmeer-grundkarte.yaml` (kopiert aus app-templates, Komponentenvorlage G-02),
 `rom-gebiete.yaml`, `rom-orte.yaml` (erzeugt aus Längen und Breiten; Gebiete werden auf das Land beschnitten, spätere
 Gebiete liegen in der Datei weiter hinten und überdecken frühere). Komponenten in `src/components/` sind Kopien der
