@@ -53,7 +53,7 @@ Interactive: Timeline of ancient times: Rome lasts from 753 BC (founding in the 
 
 **Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator. Today he shows her and her brother Lucius a picture of the she-wolf with the twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
 
-Picture: Drawing: A she-wolf stands over two small children who lie under her. Caption: Drawing: The she-wolf and the twins as the legend tells it. The picture is not a source; it retells the legend.
+Picture: Photo of a bronze statue: a she-wolf stands with lowered head, two small children drink beneath her. Caption: The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old; the twins were added only in the Renaissance, about 1471. The picture shows the legend, not a source for its truth.
 
 ### Legend or history?
 

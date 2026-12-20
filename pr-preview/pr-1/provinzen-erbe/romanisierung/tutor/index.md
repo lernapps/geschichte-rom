@@ -57,6 +57,8 @@ Interaktiv: Zeitstrahl der Antike: Die römische Kaiserzeit läuft in diesem Kap
 
 **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer lange als Soldat gedient hatte, bekam oft das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
 
+Bild: Foto eines großen dunklen Stadttores aus Steinquadern mit zwei Türmen und mehreren Stockwerken mit Rundbögen. Bildunterschrift: Die Porta Nigra in Trier, ein römisches Stadttor aus der Zeit um 170. Römische Bauten wie dieses stehen in Deutschland noch heute.
+
 Interaktiv: Karte des Römischen Reiches in zwei Ständen. 14: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins.
 
 - **Romanisierung**: Die Menschen in eroberten Gebieten übernehmen römische Sprache, Bauten, Recht und Lebensweise.

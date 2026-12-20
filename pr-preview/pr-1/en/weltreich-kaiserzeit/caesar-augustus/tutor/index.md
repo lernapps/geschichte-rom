@@ -49,6 +49,8 @@ Explain how Caesar and Augustus set up sole rule and how the republic became an 
 >
 > – Augustus, Deeds of the Divine Augustus (Res Gestae) 34 (own translation, shortened), about AD 14
 
+Picture: Black-and-white photo of a temple wall in Ankara with long lines of Latin writing carved into it. Caption: The inscription of the Deeds on the wall of the temple of Augustus and Roma in Ankara (photo about 1900 to 1920). The quote above translates one passage of it. The writing is only partly legible on the photo.
+
 Source card: the Deeds of Augustus:
 - Question | Answer
 - What? | A text about his deeds, set up on pillars in front of his tomb
@@ -58,7 +60,7 @@ Source card: the Deeds of Augustus:
 - Why? | He wanted to be seen as a just saviour of the republic.
 - Remains (unintentional) or tradition (intentional)? | Intentional: written on purpose for posterity
 
-Picture: Drawing of a silver coin. A crocodile lies on the coin. Caption: Redrawing (account) of a denarius of about 28 BC. The original shows the head of Octavian on the front and a crocodile on the back with the inscription AEGVPTO CAPTA (“Egypt captured”).
+Picture: Photo of a silver coin, on the left the front with a man's head, on the right the back with a crocodile. Caption: Denarius of Octavian of 28 BC, front (left) and back (right). The inscription on the back reads AEGVPTO CAPTA (“Egypt captured”).
 
 Source card: the coin with the crocodile:
 - Question | Answer

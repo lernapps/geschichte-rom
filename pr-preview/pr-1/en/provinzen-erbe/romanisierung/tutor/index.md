@@ -57,6 +57,8 @@ Interactive: Timeline of ancient times: the Roman imperial age runs from AD 14 t
 
 **Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever had served long as a soldier often received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
 
+Picture: Photo of a large dark city gate of stone blocks with two towers and several floors with round arches. Caption: The Porta Nigra in Trier, a Roman city gate from about 170. Roman buildings like this still stand in Germany today.
+
 Interactive: Map of the Roman Empire in two stages. 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine.
 
 - **Romanisation**: People in conquered areas take over Roman language, buildings, law and way of life.

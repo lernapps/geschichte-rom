@@ -49,6 +49,8 @@ Erklären, wie Caesar und Augustus die Alleinherrschaft errichteten und wie aus 
 >
 > – Augustus, Tatenbericht (Res Gestae) 34 (eigene Übersetzung, gekürzt), um 14 n. Chr.
 
+Bild: Schwarzweißfoto einer Tempelwand in Ankara, in die lange Zeilen lateinischer Schrift eingemeißelt sind. Bildunterschrift: Die Inschrift des Tatenberichts an der Wand des Tempels für Augustus und Roma in Ankara (Foto um 1900 bis 1920). Das Zitat oben ist die Übersetzung eines Abschnitts davon. Die Schrift ist auf dem Foto nur teilweise lesbar.
+
 Quellenkärtchen: Der Tatenbericht des Augustus:
 - Frage | Antwort
 - Was? | Ein Text über seine Taten, auf Pfeilern vor seinem Grab aufgestellt
@@ -58,7 +60,7 @@ Quellenkärtchen: Der Tatenbericht des Augustus:
 - Warum? | Er wollte als gerechter Retter der Republik gelten.
 - Überrest oder Tradition? | Tradition: absichtlich für die Nachwelt geschrieben
 
-Bild: Zeichnung einer Silbermünze. Ein Krokodil liegt auf der Münze. Bildunterschrift: Nachzeichnung (Darstellung) eines Denars von etwa 28 v. Chr. Das Original zeigt auf der Vorderseite den Kopf des Octavian und auf der Rückseite ein Krokodil mit der Umschrift AEGVPTO CAPTA („Ägypten erobert“).
+Bild: Foto einer Silbermünze, links Vorderseite mit dem Kopf eines Mannes, rechts Rückseite mit einem Krokodil. Bildunterschrift: Denar des Octavian von 28 v. Chr., Vorderseite (links) und Rückseite (rechts). Die Umschrift der Rückseite lautet AEGVPTO CAPTA („Ägypten erobert“).
 
 Quellenkärtchen: Die Münze mit dem Krokodil:
 - Frage | Antwort

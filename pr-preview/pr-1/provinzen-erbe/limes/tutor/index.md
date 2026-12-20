@@ -49,6 +49,8 @@ Erklären, was der Limes war und wie Römer und Germanen an dieser Grenze zusamm
 >
 > – Claudia Severa, Vindolanda-Tafel 291 (eigene Nacherzählung), um 100
 
+Bild: Foto einer dünnen Holztafel mit Zeilen alter Tintenschrift. Bildunterschrift: Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag am Hadrianswall in Britannien, nicht am Rhein.
+
 Quellenkärtchen: Die Geburtstagseinladung:
 - Frage | Antwort
 - Was? | Eine Einladung auf einer dünnen Holztafel, mit Tinte geschrieben
@@ -61,6 +63,8 @@ Quellenkärtchen: Die Geburtstagseinladung:
 ### Eine Grenze, an der Menschen sich begegneten
 
 Der **Limes** war die Grenze des Römischen Reiches, gesichert durch Wachtürme, Kastelle, einen Graben und eine Palisade oder Mauer. Der Obergermanisch-Raetische Limes zog sich vom Rhein bis zur Donau, etwa 550 Kilometer. Die Römer und die **Germanen** jenseits der Grenze kämpften manchmal. Im Jahr 9 verlor der römische Feldherr Varus drei Legionen im Teutoburger Wald gegen Germanen unter Arminius. Meist aber herrschte Alltag: Händler kreuzten die Grenze, Germanen dienten als Soldaten im römischen Heer, und römische Waren kamen weit nach Norden. Karte: Der Limes ist als schmaler Streifen eingezeichnet.
+
+Bild: Foto eines hölzernen Turms auf einer Wiese, mit einem Zaun aus Pfählen daneben. Bildunterschrift: Ein nachgebauter hölzerner Wachturm am Rätischen Limes bei Rainau-Buch (Baden-Württemberg).
 
 Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese.
 

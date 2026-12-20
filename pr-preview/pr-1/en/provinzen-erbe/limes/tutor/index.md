@@ -49,6 +49,8 @@ Explain what the limes was and how Romans and Germanic peoples lived and traded 
 >
 > – Claudia Severa, Vindolanda tablet 291 (own retelling), about 100
 
+Picture: Photo of a thin wooden tablet with lines of old ink writing. Caption: Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay on Hadrian's Wall in Britain, not on the Rhine.
+
 Source card: the birthday invitation:
 - Question | Answer
 - What? | An invitation on a thin wooden tablet, written in ink
@@ -61,6 +63,8 @@ Source card: the birthday invitation:
 ### A border where people met
 
 The **limes** was the border of the Roman Empire, secured by watchtowers, forts, a ditch and a palisade or wall. The Upper German–Raetian limes ran from the Rhine to the Danube, about 550 kilometres. The Romans and the **Germanic peoples** beyond the border sometimes fought. In the year 9 the Roman general Varus lost three legions in the Teutoburg Forest against Germanic fighters under Arminius. Most of the time, though, there was everyday life: traders crossed the border, Germanic men served as soldiers in the Roman army, and Roman goods travelled far north. Map: the limes is drawn as a narrow strip.
+
+Picture: Photo of a wooden tower on a meadow with a fence of posts beside it. Caption: A reconstructed wooden watchtower on the Raetian limes near Rainau-Buch (Baden-Württemberg).
 
 Interactive: Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese.
 

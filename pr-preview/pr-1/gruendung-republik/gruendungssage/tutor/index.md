@@ -53,7 +53,7 @@ Interaktiv: Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach d
 
 **Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator. Heute zeigt er ihr und ihrem Bruder Lucius ein Bild der Wölfin mit den Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
 
-Bild: Zeichnung: Eine Wölfin steht über zwei Kleinkindern, die unter ihr liegen. Bildunterschrift: Zeichnung: Die Wölfin und die Zwillinge, wie die Sage sie erzählt. Das Bild zeigt keine Quelle, sondern erzählt die Sage nach.
+Bild: Foto einer Bronzestatue: Eine Wölfin steht mit gesenktem Kopf, unter ihr trinken zwei Kleinkinder. Bildunterschrift: Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt, die Zwillinge kamen erst in der Renaissance dazu, um 1471. Das Bild zeigt die Sage, nicht eine Quelle für ihre Wahrheit.
 
 ### Sage oder Geschichte?
 
