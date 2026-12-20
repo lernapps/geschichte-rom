@@ -3,9 +3,10 @@ title:
   de: Die Expansion Roms
   en: Roman expansion
 description:
-  de: "Beschreiben, wie Rom vom Stadtstaat zum Weltreich wurde, und die Etappen auf einer Karte zeigen."
-  en: "Describe how Rome grew from a city-state to a world empire and show the stages on a map."
-competencies: [expansion-roms]
+  de: Beschreiben, wie Rom vom Stadtstaat zum Weltreich wurde, und die Etappen auf einer Karte zeigen.
+  en: Describe how Rome grew from a city-state to a world empire and show the stages on a map.
+competencies:
+  - expansion-roms
 blocks:
   - type: section
     id: leitfrage
@@ -30,30 +31,71 @@ blocks:
           abschnitt:
             von: -264
             bis: 117
-            name: { de: "Weltreich", en: "World empire" }
+            name:
+              de: Weltreich
+              en: World empire
           frueher:
-            - { name: { de: Ägypten, en: Egypt }, jahr: -3000 }
-            - { name: { de: Griechenland, en: Greece }, jahr: -800 }
+            - name:
+                de: Ägypten
+                en: Egypt
+              jahr: -3000
+            - name:
+                de: Griechenland
+                en: Greece
+              jahr: -800
           ereignisse:
-            - { name: { de: "Karthago wird zerstört", en: "Carthage is destroyed" }, jahr: -146 }
-            - { name: { de: "Caesar wird ermordet", en: "Caesar is murdered" }, jahr: -44 }
-            - { name: { de: "Größte Ausdehnung des Reiches", en: "Greatest extent of the empire" }, jahr: 117 }
+            - name:
+                de: Karthago wird zerstört
+                en: Carthage is destroyed
+              jahr: -146
+            - name:
+                de: Caesar wird ermordet
+                en: Caesar is murdered
+              jahr: -44
+            - name:
+                de: Größte Ausdehnung des Reiches
+                en: Greatest extent of the empire
+              jahr: 117
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
-            kaestchen: { de: "", en: "" }
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: the big timeline"
+            kaestchen:
+              de: ""
+              en: ""
             satz:
               de: "Zeitstrahl: Das Weltreich Rom von 264 v. Chr. bis 117 n. Chr., nach Ägypten und Griechenland."
               en: "Timeline: the Roman world empire from 264 BC to AD 117, after Egypt and Greece."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
         nojs:
           de: "Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
           en: "Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
@@ -84,88 +126,145 @@ blocks:
       - type: vue-component
         component: KarteAnzeige
         props:
-          grundkarte: { data: mittelmeer-grundkarte }
-          gebiete: { data: rom-gebiete }
-          orte: { data: rom-orte }
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: rom-gebiete
+          orte:
+            data: rom-orte
           start: stadt
           staende:
             - id: stadt
-              name: { de: "Um 500 v. Chr.", en: "About 500 BC" }
-              gebiete: [latium]
-              orte: [rom]
-              satz:
-                {
-                  de: "Um 500 v. Chr.: Rom ist eine Stadt mit etwas Land am Tiber.",
-                  en: "About 500 BC: Rome is a city with some land by the Tiber.",
-                }
-              ausschnitt: { west: 7, ost: 19, sued: 37, nord: 46 }
-            - id: italien
-              name: { de: "264 v. Chr.", en: "264 BC" }
-              gebiete: [latium, italien]
-              orte: [rom, tarent]
-              satz:
-                {
-                  de: "264 v. Chr.: Rom beherrscht fast ganz Italien südlich des Po-Tals.",
-                  en: "264 BC: Rome rules almost all of Italy south of the Po valley.",
-                }
-              ausschnitt: { west: 7, ost: 19, sued: 37, nord: 46 }
-            - id: karthago
-              name: { de: "146 v. Chr.", en: "146 BC" }
-              gebiete: [latium, italien, norditalien, sizilien, sardinien, hispanien, africa, makedonien, achaia]
-              orte: [rom, karthago, korinth, syrakus]
-              satz:
-                {
-                  de: "146 v. Chr.: Rom hat Karthago zerstört. Dazu kommen Norditalien, Sizilien, Sardinien, Hispanien, Africa, Makedonien und Griechenland.",
-                  en: "146 BC: Rome has destroyed Carthage. Northern Italy, Sicily, Sardinia, Hispania, Africa, Macedonia and Greece have been added.",
-                }
-              ausschnitt: { west: -10, ost: 30, sued: 30, nord: 48 }
-            - id: caesar
-              name: { de: "44 v. Chr.", en: "44 BC" }
+              name:
+                de: Um 500 v. Chr.
+                en: About 500 BC
               gebiete:
-                [
-                  latium,
-                  italien,
-                  norditalien,
-                  sizilien,
-                  sardinien,
-                  hispanien,
-                  africa,
-                  makedonien,
-                  achaia,
-                  gallien-sued,
-                  gallien,
-                  kleinasien,
-                  syrien,
-                ]
-              orte: [rom, karthago, korinth, alesia, pharsalos, pergamon, numantia]
+                - latium
+              orte:
+                - rom
               satz:
-                {
-                  de: "44 v. Chr.: Dazu kommen Südgallien, Gallien, Kleinasien und Syrien.",
-                  en: "44 BC: Southern Gaul, Gaul, Asia Minor and Syria have been added.",
-                }
-              ausschnitt: { west: -10, ost: 42, sued: 29, nord: 52 }
+                de: "Um 500 v. Chr.: Rom ist eine Stadt mit etwas Land am Tiber."
+                en: "About 500 BC: Rome is a city with some land by the Tiber."
+              ausschnitt:
+                west: 7
+                ost: 19
+                sued: 37
+                nord: 46
+            - id: italien
+              name:
+                de: 264 v. Chr.
+                en: 264 BC
+              gebiete:
+                - latium
+                - italien
+              orte:
+                - rom
+                - tarent
+              satz:
+                de: "264 v. Chr.: Rom beherrscht fast ganz Italien südlich des Po-Tals."
+                en: "264 BC: Rome rules almost all of Italy south of the Po valley."
+              ausschnitt:
+                west: 7
+                ost: 19
+                sued: 37
+                nord: 46
+            - id: karthago
+              name:
+                de: 146 v. Chr.
+                en: 146 BC
+              gebiete:
+                - latium
+                - italien
+                - norditalien
+                - sizilien
+                - sardinien
+                - hispanien
+                - africa
+                - makedonien
+                - achaia
+              orte:
+                - rom
+                - karthago
+                - korinth
+                - syrakus
+              satz:
+                de: "146 v. Chr.: Rom hat Karthago zerstört. Dazu kommen Norditalien, Sizilien, Sardinien, Hispanien, Africa, Makedonien und Griechenland."
+                en: "146 BC: Rome has destroyed Carthage. Northern Italy, Sicily, Sardinia, Hispania, Africa, Macedonia and Greece have been added."
+              ausschnitt:
+                west: -10
+                ost: 30
+                sued: 30
+                nord: 48
+            - id: caesar
+              name:
+                de: 44 v. Chr.
+                en: 44 BC
+              gebiete:
+                - latium
+                - italien
+                - norditalien
+                - sizilien
+                - sardinien
+                - hispanien
+                - africa
+                - makedonien
+                - achaia
+                - gallien-sued
+                - gallien
+                - kleinasien
+                - syrien
+              orte:
+                - rom
+                - karthago
+                - korinth
+                - alesia
+                - pharsalos
+                - pergamon
+                - numantia
+              satz:
+                de: "44 v. Chr.: Dazu kommen Südgallien, Gallien, Kleinasien und Syrien."
+                en: "44 BC: Southern Gaul, Gaul, Asia Minor and Syria have been added."
+              ausschnitt:
+                west: -10
+                ost: 42
+                sued: 29
+                nord: 52
           texte:
-            staende: { de: "Stand der Karte", en: "Stage of the map" }
-            gebiete: { de: "Gebiete:", en: "Areas:" }
-            orte: { de: "Orte:", en: "Places:" }
-            neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
             schmal:
-              {
-                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
-                en: "The letters are in the map, the names in the list.",
-              }
-            karte: { de: "Karte des Römischen Reiches.", en: "Map of the Roman Empire." }
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte des Römischen Reiches.
+              en: Map of the Roman Empire.
         nojs:
           de: "Karte des Römischen Reiches in vier Ständen. Um 500 v. Chr.: Rom mit Latium. 264 v. Chr.: ganz Italien südlich des Po-Tals. 146 v. Chr.: dazu Norditalien, Sizilien, Sardinien, Hispanien, Africa um Karthago, Makedonien und Griechenland. 44 v. Chr.: dazu Südgallien, Gallien, Kleinasien und Syrien."
           en: "Map of the Roman Empire in four stages. About 500 BC: Rome with Latium. 264 BC: all of Italy south of the Po valley. 146 BC: also Northern Italy, Sicily, Sardinia, Hispania, Africa around Carthage, Macedonia and Greece. 44 BC: also Southern Gaul, Gaul, Asia Minor and Syria."
       - type: definition
-        term: { de: Punische Kriege, en: Punic Wars }
+        term:
+          de: Punische Kriege
+          en: Punic Wars
         explanation:
           de: Drei Kriege zwischen Rom und Karthago. Die Römer nannten die Karthager „Punier“.
           en: Three wars between Rome and Carthage. The Romans called the Carthaginians “Poeni”.
       - type: definition
-        term: { de: Provinz, en: Province }
+        term:
+          de: Provinz
+          en: Province
         explanation:
           de: Ein erobertes Gebiet außerhalb Italiens, das ein römischer Statthalter verwaltete.
           en: A conquered area outside Italy that a Roman governor ran.
@@ -184,96 +283,122 @@ blocks:
       - type: matching
         id: karte-146
         text:
-          de: "Die Karte zeigt Gebiete, die Rom bis 146 v. Chr. erobert hatte. Ordne jedem Buchstaben das richtige Gebiet zu."
-          en: "The map shows areas that Rome had conquered by 146 BC. Match each letter to the right area."
+          de: Die Karte zeigt Gebiete, die Rom bis 146 v. Chr. erobert hatte. Ordne jedem Buchstaben das richtige Gebiet zu.
+          en: The map shows areas that Rome had conquered by 146 BC. Match each letter to the right area.
         material:
           - type: labelled-figure
             image: images/karte-146.svg
             legend: false
             alt:
-              de: "Karte des westlichen Mittelmeers. A liegt auf der Iberischen Halbinsel, B auf der Insel vor der Stiefelspitze Italiens, C an der Küste Nordafrikas bei Karthago, D im Norden Griechenlands, E im Süden Griechenlands."
-              en: "Map of the western Mediterranean. A lies on the Iberian Peninsula, B on the island off the toe of Italy, C on the coast of North Africa near Carthage, D in northern Greece, E in southern Greece."
+              de: Karte des westlichen Mittelmeers. A liegt auf der Iberischen Halbinsel, B auf der Insel vor der Stiefelspitze Italiens, C an der Küste Nordafrikas bei Karthago, D im Norden Griechenlands, E im Süden Griechenlands.
+              en: Map of the western Mediterranean. A lies on the Iberian Peninsula, B on the island off the toe of Italy, C on the coast of North Africa near Carthage, D in northern Greece, E in southern Greece.
             caption:
-              {
-                de: "Zeichnung: Grundkarte mit Gebieten, nach Fachliteratur gezeichnet",
-                en: "Drawing: base map with areas, drawn after specialist literature",
-              }
+              de: "Zeichnung: Grundkarte mit Gebieten, nach Fachliteratur gezeichnet"
+              en: "Drawing: base map with areas, drawn after specialist literature"
             source:
-              {
-                de: "Küsten: Natural Earth (gemeinfrei), Gebiete eigene Zeichnung",
-                en: "Coasts: Natural Earth (public domain), areas own drawing",
-              }
+              de: "Küsten: Natural Earth (gemeinfrei), Gebiete eigene Zeichnung"
+              en: "Coasts: Natural Earth (public domain), areas own drawing"
             licence: CC0-1.0
             labels:
-              - { marker: A, x: 15.0, y: 52.2, text: { de: Hispanien, en: Hispania } }
-              - { marker: B, x: 60.0, y: 58.9, text: { de: Sizilien, en: Sicily } }
-              - { marker: C, x: 49.7, y: 70.0, text: { de: Africa, en: Africa } }
-              - { marker: D, x: 81.5, y: 37.2, text: { de: Makedonien, en: Macedonia } }
-              - { marker: E, x: 80.5, y: 52.2, text: { de: "Griechenland", en: "Greece" } }
+              - marker: A
+                x: 15.0
+                y: 52.2
+                text:
+                  de: Hispanien
+                  en: Hispania
+              - marker: B
+                x: 60.0
+                y: 58.9
+                text:
+                  de: Sizilien
+                  en: Sicily
+              - marker: C
+                x: 49.7
+                y: 70.0
+                text:
+                  de: Africa
+                  en: Africa
+              - marker: D
+                x: 81.5
+                y: 37.2
+                text:
+                  de: Makedonien
+                  en: Macedonia
+              - marker: E
+                x: 80.5
+                y: 52.2
+                text:
+                  de: Griechenland
+                  en: Greece
         pairsFrom: material
         explanation:
-          de: "Auf der Karte oben stehen alle Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland."
-          en: "On the map above all names are written. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece."
+          de: Auf der Karte oben stehen alle Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland.
+          en: On the map above all names are written. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece.
       - type: ordering
         id: etappen
         text:
-          de: "Bringe die Etappen der römischen Ausdehnung in die richtige Reihenfolge. Die früheste steht oben."
-          en: "Put the stages of Roman expansion in the right order. The earliest comes first."
+          de: Bringe die Etappen der römischen Ausdehnung in die richtige Reihenfolge. Die früheste steht oben.
+          en: Put the stages of Roman expansion in the right order. The earliest comes first.
         items:
-          - { de: "Rom unterwirft Italien.", en: "Rome conquers Italy." }
-          - { de: "Rom besiegt Karthago.", en: "Rome defeats Carthage." }
-          - { de: "Caesar erobert Gallien.", en: "Caesar conquers Gaul." }
-          - { de: "Rom erhält Ägypten.", en: "Rome gains Egypt." }
+          - de: Rom unterwirft Italien.
+            en: Rome conquers Italy.
+          - de: Rom besiegt Karthago.
+            en: Rome defeats Carthage.
+          - de: Caesar erobert Gallien.
+            en: Caesar conquers Gaul.
+          - de: Rom erhält Ägypten.
+            en: Rome gains Egypt.
         explanation:
-          de: "Italien war bis 264 v. Chr. erobert, Karthago fiel 146 v. Chr., Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu."
-          en: "Italy was conquered by 264 BC, Carthage fell in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC."
+          de: Italien war bis 264 v. Chr. erobert, Karthago fiel 146 v. Chr., Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu.
+          en: Italy was conquered by 264 BC, Carthage fell in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC.
       - type: number
         id: punische-dauer
         text:
-          de: "Der erste Krieg gegen Karthago begann 264 v. Chr. Karthago wurde 146 v. Chr. zerstört. Wie viele Jahre liegen dazwischen?"
-          en: "The first war against Carthage began in 264 BC. Carthage was destroyed in 146 BC. How many years lie between?"
+          de: Der erste Krieg gegen Karthago begann 264 v. Chr. Karthago wurde 146 v. Chr. zerstört. Wie viele Jahre liegen dazwischen?
+          en: The first war against Carthage began in 264 BC. Carthage was destroyed in 146 BC. How many years lie between?
         answer: 118
         tolerance: 0
-        unit: { de: Jahre, en: years }
+        unit:
+          de: Jahre
+          en: years
         hint:
-          {
-            de: "Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.",
-            en: "Both years are before Christ. Subtract the smaller number from the larger.",
-          }
+          de: Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.
+          en: Both years are before Christ. Subtract the smaller number from the larger.
         mistakes:
           - answer: 410
             message:
-              {
-                de: "Das ist die Summe. Gesucht ist der Abstand.",
-                en: "That is the sum. You need the gap between them.",
-              }
+              de: Das ist die Summe. Gesucht ist der Abstand.
+              en: That is the sum. You need the gap between them.
         explanation:
-          de: "264 − 146 = 118. Die Kämpfe mit Karthago dauerten also mehr als ein Jahrhundert."
-          en: "264 − 146 = 118. So the struggles with Carthage lasted more than a century."
-      - type: single-choice
-        id: expansion-folge
+          de: 264 − 146 = 118. Die Kämpfe mit Karthago dauerten also mehr als ein Jahrhundert.
+          en: 264 − 146 = 118. So the struggles with Carthage lasted more than a century.
+      - id: expansion-folge
+        type: single-choice
         text:
-          de: "Was geschah oft mit Menschen in besiegten Städten, zum Beispiel in Korinth?"
-          en: "What often happened to people in defeated cities, for example in Corinth?"
+          de: Was geschah oft mit Menschen in besiegten Städten, zum Beispiel in Korinth?
+          en: What often happened to people in defeated cities, for example in Corinth?
         options:
-          - text: { de: "Viele wurden als Sklaven verkauft.", en: "Many were sold as slaves." }
+          - text:
+              de: Viele wurden versklavt und auf Märkten verkauft
+              en: Many were enslaved and sold on markets
             correct: true
             info:
-              {
-                de: "Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.",
-                en: "Prisoners of war became an important part of the slave market.",
-              }
-          - text: { de: "Alle erhielten sofort das Bürgerrecht.", en: "All received citizenship at once." }
+              de: Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.
+              en: Prisoners of war became an important part of the slave market.
+          - text:
+              de: Sie erhielten das Wahlrecht und durften in Rom abstimmen
+              en: They received the vote and could vote in Rome
             correct: false
             info:
-              {
-                de: "Das Bürgerrecht kam meist erst viel später und nur für wenige.",
-                en: "Citizenship usually came much later and only for a few.",
-              }
+              de: Das Bürgerrecht kam meist erst viel später und nur für wenige.
+              en: Citizenship usually came much later and only for a few.
           - text:
-              { de: "Sie durften ihre Stadt nach Wunsch regieren.", en: "They could govern their city as they wished." }
+              de: Sie behielten ihre Stadt und mussten nur Steuern zahlen
+              en: They kept their city and had to pay only taxes
             correct: false
-            info: { de: "Korinth wurde sogar zerstört.", en: "Corinth was even destroyed." }
+            info:
+              de: Korinth wurde sogar zerstört.
+              en: Corinth was even destroyed.
         explanation:
-          de: "Eroberung brachte Rom Beute, Land und Arbeitskräfte. Für Besiegte bedeutete es oft Verlust und Sklaverei."
-          en: "Conquest brought Rome loot, land and labour. For the defeated it often meant loss and slavery."
+          de: Eroberung brachte Rom Beute, Land und Arbeitskräfte. Für Besiegte bedeutete es oft Verlust und Sklaverei.
+          en: Conquest brought Rome loot, land and labour. For the defeated it often meant loss and slavery.

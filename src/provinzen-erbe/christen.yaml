@@ -3,9 +3,10 @@ title:
   de: Christen im Römischen Reich
   en: Christians in the Roman Empire
 description:
-  de: "Beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde."
-  en: "Describe how Christians in the Roman Empire were first persecuted and Christianity then became the state religion."
-competencies: [christen-im-roemischen-reich]
+  de: Beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.
+  en: Describe how Christians in the Roman Empire were first persecuted and Christianity then became the state religion.
+competencies:
+  - christen-im-roemischen-reich
 blocks:
   - type: section
     id: einstieg
@@ -21,44 +22,55 @@ blocks:
             **Bithynia, about the year 112.** Pliny, a Roman governor, does not know how to deal with Christians. He writes to Emperor Trajan. Marcus Marcius (invented) hears of it and wonders who these people are who do not pray to the Roman gods.
       - type: quote
         text:
-          de: "Ich habe sie gefragt, ob sie Christen seien. Wer es zugab, den fragte ich ein zweites und drittes Mal und drohte mit der Strafe. Wer dabei blieb, ließ ich abführen."
-          en: "I asked them whether they were Christians. Whoever admitted it, I asked a second and third time and threatened with punishment. Whoever persisted, I had led away."
+          de: Ich habe sie gefragt, ob sie Christen seien. Wer es zugab, den fragte ich ein zweites und drittes Mal und drohte mit der Strafe. Wer dabei blieb, ließ ich abführen.
+          en: I asked them whether they were Christians. Whoever admitted it, I asked a second and third time and threatened with punishment. Whoever persisted, I had led away.
         origin:
           author: Plinius der Jüngere
-          work: { de: "Briefe 10,96 (eigene Übersetzung, gekürzt)", en: "Letters 10,96 (own translation, shortened)" }
-          year: { de: "um 112", en: "about 112" }
+          work:
+            de: Briefe 10,96 (eigene Übersetzung, gekürzt)
+            en: Letters 10,96 (own translation, shortened)
+          year:
+            de: um 112
+            en: about 112
         source:
-          {
-            de: "Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung",
-            en: "Latin text in the public domain, English version own translation",
-          }
+          de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
+          en: Latin text in the public domain, English version own translation
         licence: CC0-1.0
       - type: table
-        caption: { de: "Quellenkärtchen: Der Brief des Plinius", en: "Source card: Pliny's letter" }
-        header: [{ de: Frage, en: Question }, { de: Antwort, en: Answer }]
+        caption:
+          de: "Quellenkärtchen: Der Brief des Plinius"
+          en: "Source card: Pliny's letter"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
         rowHeaders: true
         rows:
-          - - { de: "Was?", en: "What?" }
-            - { de: "Ein Brief eines Statthalters an den Kaiser", en: "A letter from a governor to the emperor" }
-          - - { de: "Wer?", en: "Who?" }
-            - {
-                de: "Plinius der Jüngere, römischer Statthalter (echt)",
-                en: "Pliny the Younger, Roman governor (real)",
-              }
-          - - { de: "Wann?", en: "When?" }
-            - { de: "um 112", en: "about 112" }
-          - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für Kaiser Trajan", en: "For Emperor Trajan" }
-          - - { de: "Warum?", en: "Why?" }
-            - {
-                de: "Er brauchte eine Anweisung, wie er vorgehen sollte.",
-                en: "He needed instructions on how to proceed.",
-              }
-          - - { de: "Überrest oder Tradition?", en: "Remains (unintentional) or tradition (intentional)?" }
-            - {
-                de: "Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen.",
-                en: "Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians.",
-              }
+          - - de: Was?
+              en: What?
+            - de: Ein Brief eines Statthalters an den Kaiser
+              en: A letter from a governor to the emperor
+          - - de: Wer?
+              en: Who?
+            - de: Plinius der Jüngere, römischer Statthalter (echt)
+              en: Pliny the Younger, Roman governor (real)
+          - - de: Wann?
+              en: When?
+            - de: um 112
+              en: about 112
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Kaiser Trajan
+              en: For Emperor Trajan
+          - - de: Warum?
+              en: Why?
+            - de: Er brauchte eine Anweisung, wie er vorgehen sollte.
+              en: He needed instructions on how to proceed.
+          - - de: Überrest oder Tradition?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen."
+              en: "Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians."
   - type: section
     id: erklaerung
     title:
@@ -76,7 +88,9 @@ blocks:
 
             In 313 Emperor Constantine gave the Christians freedom of religion. He supported them. In 380 Emperor Theodosius made Christianity the **state religion**. The empire was now officially Christian.
       - type: definition
-        term: { de: Staatsreligion, en: State religion }
+        term:
+          de: Staatsreligion
+          en: State religion
         explanation:
           de: Die Religion, die ein Staat offiziell vorschreibt und fördert.
           en: The religion that a state officially prescribes and supports.
@@ -89,136 +103,170 @@ blocks:
       - type: ordering
         id: christen-folge
         text:
-          de: "Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben."
-          en: "Put the events in the right order. The earliest comes first."
+          de: Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben.
+          en: Put the events in the right order. The earliest comes first.
         items:
-          - {
-              de: "Nero gibt den Christen die Schuld am Brand Roms.",
-              en: "Nero blames the Christians for the fire of Rome.",
-            }
-          - { de: "Plinius fragt Kaiser Trajan um Rat.", en: "Pliny asks Emperor Trajan for advice." }
-          - { de: "Diokletian lässt die Christen verfolgen.", en: "Diocletian has the Christians persecuted." }
-          - {
-              de: "Konstantin gewährt den Christen Religionsfreiheit.",
-              en: "Constantine grants the Christians freedom of religion.",
-            }
-          - {
-              de: "Theodosius macht das Christentum zur Staatsreligion.",
-              en: "Theodosius makes Christianity the state religion.",
-            }
+          - de: Nero gibt den Christen die Schuld am Brand Roms.
+            en: Nero blames the Christians for the fire of Rome.
+          - de: Plinius fragt Kaiser Trajan um Rat.
+            en: Pliny asks Emperor Trajan for advice.
+          - de: Diokletian lässt die Christen verfolgen.
+            en: Diocletian has the Christians persecuted.
+          - de: Konstantin gewährt den Christen Religionsfreiheit.
+            en: Constantine grants the Christians freedom of religion.
+          - de: Theodosius macht das Christentum zur Staatsreligion.
+            en: Theodosius makes Christianity the state religion.
         explanation:
-          de: "Nero 64, Plinius um 112, Diokletian um 303, Konstantin 313, Theodosius 380."
-          en: "Nero 64, Pliny about 112, Diocletian about 303, Constantine 313, Theodosius 380."
-      - type: single-choice
-        id: plinius-vorgehen
+          de: Nero 64, Plinius um 112, Diokletian um 303, Konstantin 313, Theodosius 380.
+          en: Nero 64, Pliny about 112, Diocletian about 303, Constantine 313, Theodosius 380.
+      - id: plinius-vorgehen
+        type: single-choice
         text:
-          de: "Was zeigt der Brief des Plinius über das Vorgehen gegen Christen?"
-          en: "What does Pliny's letter show about how Christians were treated?"
+          de: Plinius fragt den Kaiser, wie er mit Christen umgehen soll. Was zeigt das über die Lage der Christen?
+          en: Pliny asks the emperor how to treat Christians. What does that show about the Christians' situation?
         options:
           - text:
-              {
-                de: "Wer bei seinem Glauben blieb, wurde bestraft.",
-                en: "Whoever stayed with their faith was punished.",
-              }
+              de: Es gab keine feste Regel, und Statthalter entschieden im Einzelfall
+              en: There was no fixed rule, and governors decided case by case
             correct: true
-            info: { de: "Plinius ließ Standhafte abführen.", en: "Pliny had those who persisted led away." }
-          - text: { de: "Christen waren in Rom beliebt und frei.", en: "Christians were popular and free in Rome." }
-            correct: false
-            info: { de: "Der Brief zeigt Verhöre und Strafen.", en: "The letter shows questioning and punishment." }
+            info:
+              de: Wer bei seinem Glauben blieb, konnte bestraft werden.
+              en: Whoever kept to their faith could be punished.
           - text:
-              {
-                de: "Der Kaiser verbot jede Frage nach dem Glauben.",
-                en: "The emperor forbade any question about faith.",
-              }
+              de: Das Christentum war erlaubt und stand unter dem Schutz des Kaisers
+              en: Christianity was allowed and under the emperor's protection
             correct: false
-            info: { de: "Plinius fragte gerade nach dem Glauben.", en: "Pliny asked precisely about faith." }
+            info:
+              de: Plinius ließ Christen verhören und abführen.
+              en: Pliny had Christians questioned and led away.
+          - text:
+              de: Der Kaiser hatte befohlen, alle Christen sofort zu verhaften
+              en: The emperor had ordered all Christians to be arrested at once
+            correct: false
+            info:
+              de: Plinius musste erst nachfragen, es gab keinen solchen Befehl.
+              en: Pliny had to ask first; there was no such order.
         explanation:
-          de: "Das Bekenntnis zum Christentum konnte bestraft werden. Der Brief zeigt die Sicht eines römischen Beamten."
-          en: "Admitting to be a Christian could be punished. The letter shows the view of a Roman official."
+          de: Das Bekenntnis zum Christentum konnte bestraft werden. Der Brief zeigt die Sicht eines römischen Beamten.
+          en: Admitting to be a Christian could be punished. The letter shows the view of a Roman official.
       - type: matching
         id: kaiser-massnahme
         text:
-          de: "Ordne jedem Kaiser seine Maßnahme zu."
-          en: "Match each emperor to his measure."
+          de: Ordne jedem Kaiser seine Maßnahme zu.
+          en: Match each emperor to his measure.
         pairs:
-          - left: { de: Nero, en: Nero }
+          - left:
+              de: Nero
+              en: Nero
             right:
-              {
-                de: "machte die Christen für den Brand Roms verantwortlich",
-                en: "made the Christians responsible for the fire of Rome",
-              }
-          - left: { de: Diokletian, en: Diocletian }
+              de: machte die Christen für den Brand Roms verantwortlich
+              en: made the Christians responsible for the fire of Rome
+          - left:
+              de: Diokletian
+              en: Diocletian
             right:
-              {
-                de: "ließ die Christen im ganzen Reich verfolgen",
-                en: "had the Christians persecuted throughout the empire",
-              }
-          - left: { de: Konstantin, en: Constantine }
-            right: { de: "gewährte den Christen Religionsfreiheit", en: "granted the Christians freedom of religion" }
-          - left: { de: Theodosius, en: Theodosius }
-            right: { de: "machte das Christentum zur Staatsreligion", en: "made Christianity the state religion" }
+              de: ließ die Christen im ganzen Reich verfolgen
+              en: had the Christians persecuted throughout the empire
+          - left:
+              de: Konstantin
+              en: Constantine
+            right:
+              de: gewährte den Christen Religionsfreiheit
+              en: granted the Christians freedom of religion
+          - left:
+              de: Theodosius
+              en: Theodosius
+            right:
+              de: machte das Christentum zur Staatsreligion
+              en: made Christianity the state religion
         explanation:
-          de: "Aus Verfolgung wurde Duldung und dann Vorrang des Christentums."
-          en: "Persecution became toleration and then precedence for Christianity."
-      - type: multiple-choice
-        id: christen-verdacht
+          de: Aus Verfolgung wurde Duldung und dann Vorrang des Christentums.
+          en: Persecution became toleration and then precedence for Christianity.
+      - id: christen-verdacht
+        type: multiple-choice
         text:
-          de: "Warum misstrauten viele Römer den Christen? Wähle alle passenden Antworten."
-          en: "Why did many Romans distrust Christians? Choose all that fit."
+          de: Warum misstrauten viele Römer den Christen? Wähle alle passenden Antworten.
+          en: Why did many Romans distrust Christians? Choose all that fit.
         options:
           - text:
-              {
-                de: "Sie weigerten sich, den römischen Göttern zu opfern.",
-                en: "They refused to sacrifice to the Roman gods.",
-              }
+              de: Sie weigerten sich, den römischen Göttern zu opfern.
+              en: They refused to sacrifice to the Roman gods.
             correct: true
             info:
-              {
-                de: "Das galt als Gefahr für den Frieden mit den Göttern.",
-                en: "That counted as a danger to peace with the gods.",
-              }
-          - text: { de: "Sie lehnten das Opfer für den Kaiser ab.", en: "They refused the sacrifice for the emperor." }
+              de: Das galt als Gefahr für den Frieden mit den Göttern.
+              en: That counted as a danger to peace with the gods.
+          - text:
+              de: Sie lehnten das Opfer für den Kaiser ab.
+              en: They refused the sacrifice for the emperor.
             correct: true
             info:
-              { de: "Das wirkte wie Ungehorsam gegen den Staat.", en: "It looked like disobedience against the state." }
-          - text: { de: "Über ihre Treffen gab es Gerüchte.", en: "There were rumours about their meetings." }
+              de: Das wirkte wie Ungehorsam gegen den Staat.
+              en: It looked like disobedience against the state.
+          - text:
+              de: Über ihre Treffen gab es Gerüchte.
+              en: There were rumours about their meetings.
             correct: true
             info:
-              {
-                de: "Wer nicht öffentlich feierte, wurde beargwöhnt.",
-                en: "Whoever did not celebrate in public was suspected.",
-              }
-          - text: { de: "Sie wollten Rom erobern.", en: "They wanted to conquer Rome." }
+              de: Wer nicht öffentlich feierte, wurde beargwöhnt.
+              en: Whoever did not celebrate in public was suspected.
+          - text:
+              de: Sie weigerten sich, Steuern zu zahlen.
+              en: They refused to pay taxes.
             correct: false
-            info: { de: "Dafür gibt es keinen Beleg.", en: "There is no evidence for that." }
+            info:
+              de: Dafür gibt es keinen Beleg. Es ging um Opfer und Gehorsam.
+              en: There is no evidence for that. It was about sacrifice and obedience.
         explanation:
-          de: "Es ging um Religion und Gehorsam, nicht um einen Plan, Rom anzugreifen."
-          en: "It was about religion and obedience, not about a plan to attack Rome."
+          de: Es ging um Religion und Gehorsam, nicht um Steuern.
+          en: It was about religion and obedience, not about taxes.
       - type: number
         id: christen-jahre
         text:
-          de: "Konstantin gewährte den Christen 313 Religionsfreiheit. Theodosius machte das Christentum 380 zur Staatsreligion. Wie viele Jahre liegen dazwischen?"
-          en: "Constantine granted the Christians freedom of religion in 313. Theodosius made Christianity the state religion in 380. How many years lie between?"
+          de: Konstantin gewährte den Christen 313 Religionsfreiheit. Theodosius machte das Christentum 380 zur Staatsreligion. Wie viele Jahre liegen dazwischen?
+          en: Constantine granted the Christians freedom of religion in 313. Theodosius made Christianity the state religion in 380. How many years lie between?
         answer: 67
         tolerance: 0
-        unit: { de: Jahre, en: years }
-        hint: { de: "Zieh die kleinere Zahl von der größeren ab.", en: "Subtract the smaller number from the larger." }
+        unit:
+          de: Jahre
+          en: years
+        hint:
+          de: Zieh die kleinere Zahl von der größeren ab.
+          en: Subtract the smaller number from the larger.
         mistakes:
           - answer: 693
             message:
-              {
-                de: "Das ist die Summe. Gesucht ist der Abstand.",
-                en: "That is the sum. You need the gap between them.",
-              }
+              de: Das ist die Summe. Gesucht ist der Abstand.
+              en: That is the sum. You need the gap between them.
         explanation:
-          de: "380 − 313 = 67. Der Weg von der Duldung zur Staatsreligion dauerte also Jahrzehnte."
-          en: "380 − 313 = 67. The way from toleration to state religion took decades."
-      - type: true-false
-        id: christen-313
+          de: 380 − 313 = 67. Der Weg von der Duldung zur Staatsreligion dauerte also Jahrzehnte.
+          en: 380 − 313 = 67. The way from toleration to state religion took decades.
+      - id: christen-313
+        type: single-choice
         text:
-          de: "Im Jahr 313 wurde das Christentum Staatsreligion."
-          en: "In 313 Christianity became the state religion."
-        answer: false
+          de: Welcher Satz beschreibt den Unterschied zwischen den Jahren 313 und 380 richtig?
+          en: Which sentence describes the difference between the years 313 and 380 correctly?
+        options:
+          - text:
+              de: 313 durften Christen frei glauben, 380 wurde das Christentum Staatsreligion
+              en: In 313 Christians could believe freely, in 380 Christianity became the state religion
+            correct: true
+            info:
+              de: Aus Duldung wurde offizielle Vorrangstellung.
+              en: Toleration became an official privileged position.
+          - text:
+              de: 313 wurde das Christentum Staatsreligion, 380 erhielt es Religionsfreiheit
+              en: In 313 Christianity became the state religion, in 380 it received freedom of religion
+            correct: false
+            info:
+              de: Die Reihenfolge ist vertauscht.
+              en: The order is reversed.
+          - text:
+              de: 313 begann die letzte große Verfolgung, 380 endete sie durch Theodosius
+              en: In 313 the last great persecution began, in 380 Theodosius ended it
+            correct: false
+            info:
+              de: Die große Verfolgung begann um 303 unter Diokletian.
+              en: The great persecution began about 303 under Diocletian.
         explanation:
-          de: "313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde es erst 380 unter Theodosius."
-          en: "In 313 Constantine granted freedom of religion. It became the state religion only in 380 under Theodosius."
+          de: 313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde es erst 380 unter Theodosius.
+          en: In 313 Constantine granted freedom of religion. It became the state religion only in 380 under Theodosius.

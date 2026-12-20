@@ -3,9 +3,10 @@ title:
   de: Die römische Familie
   en: The Roman family
 description:
-  de: "Beschreiben, wie eine römische Familie aufgebaut war und welche Rolle Vater, Mutter, Kinder und Sklaven hatten."
-  en: "Describe how a Roman family was built and what role father, mother, children and slaves had."
-competencies: [roemische-familie]
+  de: Beschreiben, wie eine römische Familie aufgebaut war und welche Rolle Vater, Mutter, Kinder und Sklaven hatten.
+  en: Describe how a Roman family was built and what role father, mother, children and slaves had.
+competencies:
+  - roemische-familie
 blocks:
   - type: section
     id: einstieg
@@ -48,12 +49,16 @@ blocks:
           en: |
             The Roman **familia** included not only parents and children but also the slaves of the house. The father was called **pater familias**, “father of the family”. He had power over everyone: over children, grandchildren and slaves. This power ended only with his death. The mother ran the household. But women could not vote or hold office. Sons learned to work later in the senate, in court or in the army. Daughters were married early. Slaves had no rights but were sometimes set free.
       - type: definition
-        term: { de: familia, en: familia }
+        term:
+          de: familia
+          en: familia
         explanation:
           de: Der römische Haushalt mit Eltern, Kindern und Sklaven.
           en: The Roman household with parents, children and slaves.
       - type: definition
-        term: { de: pater familias, en: pater familias }
+        term:
+          de: pater familias
+          en: pater familias
         explanation:
           de: Der Vater, der die Macht über alle Menschen seines Hauses hatte.
           en: The father, who had power over all the people of his house.
@@ -66,60 +71,96 @@ blocks:
       - type: matching
         id: person-rolle
         text:
-          de: "Ordne jede Person aus dem Haus der Marcier ihrer Rolle zu."
-          en: "Match each person of the Marcii household to their role."
+          de: Ordne jede Person aus dem Haus der Marcier ihrer Rolle zu.
+          en: Match each person of the Marcii household to their role.
         pairs:
-          - left: { de: Gaius, en: Gaius }
+          - left:
+              de: Gaius
+              en: Gaius
             right:
-              {
-                de: "pater familias mit Macht über alle im Haus",
-                en: "pater familias with power over everyone in the house",
-              }
-          - left: { de: Fabia, en: Fabia }
-            right: { de: "führt den Haushalt, darf aber nicht wählen", en: "runs the household but may not vote" }
-          - left: { de: Lucius, en: Lucius }
-            right: { de: "lernt Reden für ein späteres Amt", en: "learns speaking for a later office" }
-          - left: { de: Philon, en: Philon }
-            right: { de: "gehört zur familia, hat aber keine Rechte", en: "belongs to the familia but has no rights" }
+              de: pater familias mit Macht über alle im Haus
+              en: pater familias with power over everyone in the house
+          - left:
+              de: Fabia
+              en: Fabia
+            right:
+              de: führt den Haushalt, darf aber nicht wählen
+              en: runs the household but may not vote
+          - left:
+              de: Lucius
+              en: Lucius
+            right:
+              de: lernt Reden für ein späteres Amt
+              en: learns speaking for a later office
+          - left:
+              de: Philon
+              en: Philon
+            right:
+              de: gehört zur familia, hat aber keine Rechte
+              en: belongs to the familia but has no rights
         explanation:
-          de: "Jede Rolle hatte ihren Platz. Die Macht lag beim Vater."
-          en: "Every role had its place. The power lay with the father."
-      - type: single-choice
-        id: wer-familia
+          de: Jede Rolle hatte ihren Platz. Die Macht lag beim Vater.
+          en: Every role had its place. The power lay with the father.
+      - id: wer-familia
+        type: single-choice
         text:
-          de: "Wer gehörte zur römischen familia?"
-          en: "Who belonged to the Roman familia?"
+          de: "Gaius zählt seine familia auf: sich selbst, Fabia, Marcia und Lucius. Wen zählt er nach römischem Verständnis außerdem dazu?"
+          en: "Gaius lists his familia: himself, Fabia, Marcia and Lucius. Whom does he also count, in the Roman sense?"
         options:
           - text:
-              { de: "Eltern, Kinder und die Sklaven des Hauses", en: "Parents, children and the slaves of the house" }
+              de: Auch Philon und die übrigen Sklaven des Hauses
+              en: Also Philon and the other slaves of the house
             correct: true
             info:
-              {
-                de: "So war es. Die Sklaven zählten zum Haus.",
-                en: "That is right. The slaves counted as part of the house.",
-              }
-          - text: { de: "Nur Vater, Mutter und Kinder", en: "Only father, mother and children" }
+              de: "So war es: Alle, die unter der Macht des Vaters im Haus lebten, zählten zur familia."
+              en: "Right: everyone who lived in the house under the father's power belonged to the familia."
+          - text:
+              de: Nur Verwandte, die unter seinem Dach wohnen
+              en: Only relatives who live under his roof
             correct: false
             info:
-              {
-                de: "Das ist unser Wort Familie. In Rom gehörten auch die Sklaven dazu.",
-                en: "That is our idea of a family. In Rome the slaves belonged too.",
-              }
-          - text: { de: "Alle Nachbarn der Straße", en: "All neighbours in the street" }
+              de: Das entspricht unserem Wort Familie. Die römische familia war weiter gefasst.
+              en: That matches our word family. The Roman familia was wider.
+          - text:
+              de: Alle freien Männer, die in seiner Straße wohnen
+              en: All free men who live in his street
             correct: false
-            info: { de: "Nachbarn gehörten nicht zum Haus.", en: "Neighbours did not belong to the house." }
+            info:
+              de: Nachbarn gehörten nicht zum Haus des pater familias.
+              en: Neighbours did not belong to the pater familias's house.
         explanation:
-          de: "Das Wort familia meint den ganzen Haushalt unter der Macht des Vaters."
-          en: "The word familia means the whole household under the father's power."
-      - type: true-false
-        id: macht-vater
+          de: Die familia meint den Haushalt unter der Macht des Vaters, mit Sklaven.
+          en: The familia means the household under the father's power, including slaves.
+      - id: macht-vater
+        type: single-choice
         text:
-          de: "Die Macht des pater familias endete, wenn seine Söhne erwachsen waren."
-          en: "The power of the pater familias ended when his sons were grown up."
-        answer: false
+          de: Lucius ist inzwischen 30, Soldat und verheiratet. Sein Vater Gaius lebt noch. Wer hat in der Familie weiter die Macht über ihn?
+          en: Lucius is now 30, a soldier and married. His father Gaius is still alive. Who still has power over him in the family?
+        options:
+          - text:
+              de: Sein Vater, denn dessen Macht endet erst mit dem Tod
+              en: His father, because his power ends only at his death
+            correct: true
+            info:
+              de: "So war es: Die Macht des pater familias hing nicht vom Alter der Söhne ab."
+              en: "Right: the pater familias's power did not depend on his sons' age."
+          - text:
+              de: Niemand, denn mit 30 Jahren ist er frei und volljährig
+              en: Nobody, because at 30 he is free and of age
+            correct: false
+            info:
+              de: In Rom gab es kein Alter, in dem die Macht des Vaters endete.
+              en: In Rome there was no age at which the father's power ended.
+          - text:
+              de: Seine Frau, denn sie führt inzwischen den Haushalt
+              en: His wife, because she now runs the household
+            correct: false
+            info:
+              de: Frauen führten den Haushalt, hatten aber keine rechtliche Macht über ihren Mann.
+              en: Women ran the household but had no legal power over their husbands.
         explanation:
-          de: "Seine Macht dauerte bis zu seinem Tod, auch über erwachsene Söhne."
-          en: "His power lasted until his death, also over grown-up sons."
+          de: Die Macht des pater familias dauerte bis zu seinem Tod, auch über erwachsene Söhne.
+          en: The pater familias's power lasted until his death, even over grown-up sons.
   - type: section
     id: urteil
     title:
@@ -132,55 +173,77 @@ blocks:
             Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?** Ein gutes Urteil hat eine Antwort, Belege und eine Einschränkung.
           en: |
             At the start was the **key question: Who had a say in Rome, and how did that change?** A good judgement has an answer, evidence and a limit.
-      - type: multiple-choice
-        id: urteil-belege
+      - id: urteil-belege
+        type: multiple-choice
         text:
-          de: "Welche Belege stützen eine Antwort auf die Leitfrage? Wähle alle passenden."
-          en: "Which pieces of evidence support an answer to the key question? Choose all that fit."
+          de: Welche Belege stützen eine Antwort auf die Leitfrage? Wähle alle passenden.
+          en: Which pieces of evidence support an answer to the key question? Choose all that fit.
         options:
-          - text: { de: "Die Volksversammlung wählte die Konsuln.", en: "The assembly elected the consuls." }
-            correct: true
-            info: { de: "Die Bürger hatten also eine Stimme.", en: "So the citizens had a voice." }
           - text:
-              {
-                de: "Die Plebejer erreichten Volkstribunen und das Konsulat.",
-                en: "The plebeians gained tribunes and the consulship.",
-              }
+              de: Die Volksversammlung wählte die Konsuln.
+              en: The assembly elected the consuls.
             correct: true
-            info: { de: "Ihre Mitsprache wuchs.", en: "Their say grew." }
-          - text: { de: "Frauen und Sklaven durften nicht abstimmen.", en: "Women and slaves could not vote." }
+            info:
+              de: Die Bürger hatten also eine Stimme.
+              en: So the citizens had a voice.
+          - text:
+              de: Die Plebejer erreichten Volkstribunen und das Konsulat.
+              en: The plebeians gained tribunes and the consulship.
             correct: true
-            info: { de: "Das zeigt die Grenzen der Mitsprache.", en: "That shows the limits of having a say." }
-          - text: { de: "Ein König entschied alles allein.", en: "A king decided everything alone." }
+            info:
+              de: Ihre Mitsprache wuchs.
+              en: Their say grew.
+          - text:
+              de: Frauen und Sklaven durften nicht abstimmen.
+              en: Women and slaves could not vote.
+            correct: true
+            info:
+              de: Das zeigt die Grenzen der Mitsprache.
+              en: That shows the limits of having a say.
+          - text:
+              de: Die Senatoren ernannten die Konsuln auf Lebenszeit.
+              en: The senators appointed the consuls for life.
             correct: false
             info:
-              {
-                de: "Das galt nur in der Königszeit, nicht in der Republik.",
-                en: "That held only in the time of the kings, not in the republic.",
-              }
+              de: Konsuln wurden gewählt und blieben nur ein Jahr im Amt.
+              en: Consuls were elected and stayed in office only one year.
+          - text:
+              de: Plebejer durften nie ein Amt in der Republik haben.
+              en: Plebeians could never hold office in the republic.
+            correct: false
+            info:
+              de: Sie erkämpften Zugang zu den Ämtern, zuletzt zum Konsulat.
+              en: They won access to offices, at last to the consulship.
         explanation:
-          de: "Belege zeigen, wer mitbestimmen durfte und wer nicht."
-          en: "Evidence shows who could have a say and who could not."
-      - type: single-choice
-        id: urteil-art
+          de: Belege zeigen, wer mitbestimmen durfte und wer nicht.
+          en: Evidence shows who could have a say and who could not.
+      - id: urteil-art
+        type: single-choice
         text:
-          de: "Welches Urteil passt am besten zu den Belegen?"
-          en: "Which judgement fits the evidence best?"
+          de: Welches Urteil passt am besten zu den Belegen?
+          en: Which judgement fits the evidence best?
         options:
           - text:
-              {
-                de: "Zuerst bestimmten vor allem Adlige. Die Plebejer erkämpften mehr Mitsprache, aber Frauen und Sklaven blieben ausgeschlossen.",
-                en: "At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded.",
-              }
+              de: Zuerst bestimmten vor allem Adlige. Die Plebejer erkämpften mehr Mitsprache, aber Frauen und Sklaven blieben ausgeschlossen.
+              en: At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded.
             correct: true
-            info: { de: "Es nennt Veränderung und Grenze.", en: "It names change and limit." }
+            info:
+              de: Es nennt Veränderung und Grenze.
+              en: It names change and limit.
           - text:
-              { de: "Alle Menschen in Rom durften gleich mitbestimmen.", en: "All people in Rome had an equal say." }
+              de: Von Anfang an bestimmten alle Bürger gleich, und die Plebejer mussten nichts erkämpfen, weil niemand ausgeschlossen war.
+              en: From the start all citizens decided equally, and the plebeians had to win nothing because nobody was excluded.
             correct: false
-            info: { de: "Das stimmt nicht: Viele waren ausgeschlossen.", en: "That is wrong: many were excluded." }
-          - text: { de: "In der Republik änderte sich nichts.", en: "Nothing changed in the republic." }
+            info:
+              de: "Das passt nicht: Patrizier hatten lange die Ämter, und viele Menschen waren ausgeschlossen."
+              en: "That does not fit: patricians held the offices for long, and many people were excluded."
+          - text:
+              de: Die Republik blieb durchgehend unverändert, weil die Patrizier ihre Macht nie mit den Plebejern teilen mussten.
+              en: The republic stayed unchanged throughout, because the patricians never had to share power with the plebeians.
             correct: false
-            info: { de: "Die Plebejer gewannen Rechte.", en: "The plebeians gained rights." }
+            info:
+              de: Die Plebejer erreichten Volkstribunen, Gesetze und das Konsulat.
+              en: The plebeians gained tribunes, laws and the consulship.
         explanation:
-          de: "Ein gutes Urteil sagt, was sich änderte, und wer weiter fehlte."
-          en: "A good judgement says what changed and who was still missing."
+          de: Ein gutes Urteil sagt, was sich änderte, und wer weiter fehlte.
+          en: A good judgement says what changed and who was still missing.

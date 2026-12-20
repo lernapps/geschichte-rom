@@ -3,9 +3,10 @@ title:
   de: Herrschaftsformen
   en: Forms of government
 description:
-  de: "Monarchie, Aristokratie und Demokratie unterscheiden und die Zeiten Roms einordnen."
-  en: "Tell monarchy, aristocracy and democracy apart and place the periods of Rome."
-competencies: [herrschaftsformen]
+  de: Monarchie, Aristokratie und Demokratie unterscheiden und die Zeiten Roms einordnen.
+  en: Tell monarchy, aristocracy and democracy apart and place the periods of Rome.
+competencies:
+  - herrschaftsformen
 blocks:
   - type: section
     id: einstieg
@@ -32,34 +33,54 @@ blocks:
           en: |
             You can sort rulers by asking: **Who decides?** A **monarchy** is the rule of one person, for example a king or the pharaoh. An **aristocracy** is the rule of a few, usually noble families. In a **democracy** many decide, namely the citizens themselves.
       - type: table
-        caption: { de: "Wer herrscht? Drei Formen im Vergleich", en: "Who rules? Three forms compared" }
+        caption:
+          de: Wer herrscht? Drei Formen im Vergleich
+          en: Who rules? Three forms compared
         header:
-          - { de: Form, en: Form }
-          - { de: "Wer entscheidet?", en: "Who decides?" }
-          - { de: Beispiel, en: Example }
+          - de: Form
+            en: Form
+          - de: Wer entscheidet?
+            en: Who decides?
+          - de: Beispiel
+            en: Example
         rowHeaders: true
         rows:
-          - - { de: Monarchie, en: Monarchy }
-            - { de: "einer", en: "one person" }
-            - { de: "Pharao in Ägypten", en: "the pharaoh in Egypt" }
-          - - { de: Aristokratie, en: Aristocracy }
-            - { de: "wenige Vornehme", en: "a few nobles" }
-            - { de: "Adelsfamilien in vielen frühen Städten", en: "noble families in many early cities" }
-          - - { de: Demokratie, en: Democracy }
-            - { de: "viele Bürger", en: "many citizens" }
-            - { de: "Athen um 430 v. Chr.", en: "Athens about 430 BC" }
+          - - de: Monarchie
+              en: Monarchy
+            - de: einer
+              en: one person
+            - de: Pharao in Ägypten
+              en: the pharaoh in Egypt
+          - - de: Aristokratie
+              en: Aristocracy
+            - de: wenige Vornehme
+              en: a few nobles
+            - de: Adelsfamilien in vielen frühen Städten
+              en: noble families in many early cities
+          - - de: Demokratie
+              en: Democracy
+            - de: viele Bürger
+              en: many citizens
+            - de: Athen um 430 v. Chr.
+              en: Athens about 430 BC
       - type: definition
-        term: { de: Monarchie, en: Monarchy }
+        term:
+          de: Monarchie
+          en: Monarchy
         explanation:
           de: Herrschaft eines Einzelnen, zum Beispiel eines Königs.
           en: Rule by one person, for example a king.
       - type: definition
-        term: { de: Aristokratie, en: Aristocracy }
+        term:
+          de: Aristokratie
+          en: Aristocracy
         explanation:
           de: Herrschaft von wenigen vornehmen Familien.
           en: Rule by a few noble families.
       - type: definition
-        term: { de: Demokratie, en: Democracy }
+        term:
+          de: Demokratie
+          en: Democracy
         explanation:
           de: Herrschaft der Bürger, die selbst mitentscheiden.
           en: Rule by the citizens, who help decide themselves.
@@ -70,10 +91,12 @@ blocks:
           en: |
             Rome went through several forms. According to tradition, kings ruled first, until 509 BC. Then came the **republic**: the citizens elected officials for a limited time. From 27 BC one person ruled again, the emperor. Athens was a democracy only for some of its people: women, foreigners and slaves could not vote.
       - type: definition
-        term: { de: Republik, en: Republic }
+        term:
+          de: Republik
+          en: Republic
         explanation:
-          de: "Eine Ordnung ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit regierten."
-          en: "An order without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who ruled only for a set time."
+          de: Eine Ordnung ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit regierten.
+          en: An order without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who ruled only for a set time.
   - type: section
     id: uebung
     title:
@@ -83,74 +106,102 @@ blocks:
       - type: matching
         id: form-zuordnen
         text:
-          de: "Ordne jede Beschreibung der passenden Herrschaftsform zu."
-          en: "Match each description to the right form of government."
+          de: Ordne jede Beschreibung der passenden Herrschaftsform zu.
+          en: Match each description to the right form of government.
         pairs:
-          - left: { de: "Der Pharao entscheidet allein.", en: "The pharaoh decides alone." }
-            right: { de: Monarchie, en: Monarchy }
           - left:
-              {
-                de: "Wenige vornehme Familien bestimmen, was geschieht.",
-                en: "A few noble families decide what happens.",
-              }
-            right: { de: Aristokratie, en: Aristocracy }
+              de: Der Pharao entscheidet allein.
+              en: The pharaoh decides alone.
+            right:
+              de: Monarchie
+              en: Monarchy
           - left:
-              {
-                de: "Die Bürger stimmen in einer Versammlung selbst ab.",
-                en: "The citizens vote themselves in an assembly.",
-              }
-            right: { de: Demokratie, en: Democracy }
+              de: Wenige vornehme Familien bestimmen, was geschieht.
+              en: A few noble families decide what happens.
+            right:
+              de: Aristokratie
+              en: Aristocracy
+          - left:
+              de: Die Bürger stimmen in einer Versammlung selbst ab.
+              en: The citizens vote themselves in an assembly.
+            right:
+              de: Demokratie
+              en: Democracy
         explanation:
           de: "Entscheidend ist die Frage: Wer entscheidet, einer, wenige oder viele?"
           en: "What counts is the question: who decides, one, a few or many?"
       - type: ordering
         id: rom-zeiten
         text:
-          de: "Bringe die Zeiten Roms in die richtige Reihenfolge. Die früheste steht oben."
-          en: "Put the periods of Rome in the right order. The earliest comes first."
+          de: Bringe die Zeiten Roms in die richtige Reihenfolge. Die früheste steht oben.
+          en: Put the periods of Rome in the right order. The earliest comes first.
         items:
-          - { de: Königszeit, en: Time of the kings }
-          - { de: Republik, en: Republic }
-          - { de: Kaiserzeit, en: Imperial age }
+          - de: Königszeit
+            en: Time of the kings
+          - de: Republik
+            en: Republic
+          - de: Kaiserzeit
+            en: Imperial age
         explanation:
-          de: "Nach der Überlieferung endete die Königszeit 509 v. Chr. Die Republik dauerte bis 27 v. Chr. Dann begann die Kaiserzeit."
-          en: "According to tradition the time of the kings ended in 509 BC. The republic lasted until 27 BC. Then the imperial age began."
-      - type: single-choice
-        id: athen-demokratie
+          de: Nach der Überlieferung endete die Königszeit 509 v. Chr. Die Republik dauerte bis 27 v. Chr. Dann begann die Kaiserzeit.
+          en: According to tradition the time of the kings ended in 509 BC. The republic lasted until 27 BC. Then the imperial age began.
+      - id: athen-demokratie
+        type: single-choice
         text:
-          de: "Athen um 430 v. Chr. nennt man eine Demokratie. Frauen und Sklaven durften aber nicht abstimmen. Wie passt das zusammen?"
-          en: "Athens about 430 BC is called a democracy. Yet women and slaves could not vote. How does that fit?"
+          de: Athen um 430 v. Chr. nennt man eine Demokratie. Frauen und Sklaven durften aber nicht abstimmen. Wie passt das zusammen?
+          en: Athens about 430 BC is called a democracy. Yet women and slaves could not vote. How does that fit?
         options:
           - text:
-              {
-                de: "Die Bürger entschieden selbst, aber nur ein Teil der Menschen zählte als Bürger.",
-                en: "The citizens decided themselves, but only part of the people counted as citizens.",
-              }
+              de: Die Bürger entschieden selbst, aber nur ein Teil der Menschen war Bürger
+              en: The citizens decided themselves, but only part of the people were citizens
             correct: true
             info:
-              {
-                de: "So war es: Viele entschieden, aber nicht alle Menschen waren Bürger.",
-                en: "That is how it was: many decided, but not everyone was a citizen.",
-              }
-          - text: { de: "Athen war in Wahrheit eine Monarchie.", en: "Athens was really a monarchy." }
+              de: "So war es: Viele entschieden, aber nicht alle Menschen waren Bürger."
+              en: "That is how it was: many decided, but not everyone was a citizen."
+          - text:
+              de: Nur die reichsten Männer durften abstimmen, also war es eigentlich eine Aristokratie
+              en: Only the richest men could vote, so it was really an aristocracy
             correct: false
             info:
-              {
-                de: "In Athen herrschte kein König. Die Bürger stimmten in der Volksversammlung ab.",
-                en: "Athens had no king. The citizens voted in the assembly.",
-              }
-          - text: { de: "Frauen und Sklaven bestimmten heimlich mit.", en: "Women and slaves secretly had a say." }
+              de: Alle Bürger, auch ärmere, stimmten in der Volksversammlung ab.
+              en: All citizens, also poorer ones, voted in the assembly.
+          - text:
+              de: Demokratie heißt, dass alle Einwohner abstimmen, und Athen nutzte das Wort anders
+              en: Democracy means all inhabitants vote, and Athens used the word differently
             correct: false
-            info: { de: "Sie waren von der Abstimmung ausgeschlossen.", en: "They were excluded from voting." }
+            info:
+              de: Demokratie heißt, dass die Bürger entscheiden. Wer Bürger war, legten Regeln fest.
+              en: Democracy means that the citizens decide. Rules said who was a citizen.
         explanation:
-          de: "Demokratie heißt dort: viele Bürger entscheiden. Wer Bürger war, legten Regeln fest, und diese Regeln schlossen viele aus."
+          de: "Demokratie hieß dort: viele Bürger entscheiden. Wer Bürger war, legten Regeln fest, und diese Regeln schlossen viele aus."
           en: "Democracy there meant: many citizens decide. Rules said who was a citizen, and these rules excluded many."
-      - type: true-false
-        id: aristokratie-einer
+      - id: aristokratie-einer
+        type: single-choice
         text:
-          de: "In einer Aristokratie herrscht ein Einzelner."
-          en: "In an aristocracy one person rules."
-        answer: false
+          de: In einer Stadt entscheiden fünf Adelsfamilien alles. Die übrigen Einwohner dürfen nicht mitreden. Welche Herrschaftsform ist das?
+          en: In a city five noble families decide everything. The other inhabitants may not have a say. Which form of government is this?
+        options:
+          - text:
+              de: Aristokratie
+              en: Aristocracy
+            correct: true
+            info:
+              de: Wenige Vornehme herrschen.
+              en: A few nobles rule.
+          - text:
+              de: Monarchie
+              en: Monarchy
+            correct: false
+            info:
+              de: In einer Monarchie herrscht ein Einzelner, nicht mehrere Familien.
+              en: In a monarchy one person rules, not several families.
+          - text:
+              de: Demokratie
+              en: Democracy
+            correct: false
+            info:
+              de: In einer Demokratie entscheiden viele Bürger selbst.
+              en: In a democracy many citizens decide themselves.
         explanation:
-          de: "Das ist eine Monarchie. In einer Aristokratie herrschen wenige vornehme Familien."
-          en: "That is a monarchy. In an aristocracy a few noble families rule."
+          de: "Die Zahl derer, die entscheiden, bestimmt die Form: einer, wenige oder viele."
+          en: "The number of those who decide gives the form: one, a few or many."
