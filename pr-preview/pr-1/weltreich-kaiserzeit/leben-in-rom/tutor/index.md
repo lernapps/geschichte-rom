@@ -101,10 +101,10 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Juvenal schreibt, das Volk wünsche sich nur „Brot und Spiele“. Was meint er damit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Volk gibt sich mit Essen und Unterhaltung zufrieden und kümmert sich nicht mehr um Politik. – Das ist Spott über die Menschen in der Kaiserzeit.
-  - ✗ Das Volk verlangt, dass es Bäckereien gibt. – Es geht um Geschenke von oben, nicht um Bäckereien.
-  - ✗ Das Volk will in den Krieg ziehen. – Juvenal sagt das Gegenteil: Es hält sich zurück.
-- Lösung: Das Volk gibt sich mit Essen und Unterhaltung zufrieden und kümmert sich nicht mehr um Politik.
+  - ✓ Das Volk lässt sich mit Essen und Unterhaltung ruhig halten und redet nicht mehr mit – Das ist Spott über die Menschen in der Kaiserzeit.
+  - ✗ Das Volk fordert vom Kaiser Bäckereien und Theater, um zu protestieren – Es geht um Geschenke von oben, nicht um Proteste.
+  - ✗ Das Volk hält Essen und Spiele für wichtiger als jeden Krieg und lobt den Kaiser – Juvenal spottet. Er lobt nicht.
+- Lösung: Das Volk lässt sich mit Essen und Unterhaltung ruhig halten und redet nicht mehr mit
 - Erklärung: Der Dichter übertreibt, aber er zeigt: Der Kaiser kaufte Zufriedenheit mit Getreide und Spielen.
 - Link: [../?via=tutor#juvenal-brot](../?via=tutor#juvenal-brot)
 
@@ -116,17 +116,21 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
   - ✓ Sich waschen und baden – Wohnungen hatten kaum Bäder.
   - ✓ Sport treiben – Dazu gab es Höfe und Räume.
   - ✓ Freunde treffen und reden – Die Thermen waren ein Treffpunkt.
-  - ✗ Gesetze beschließen – Gesetze beschloss man in Versammlungen, nicht in den Bädern.
+  - ✗ Trinkwasser für den Haushalt holen – Wasser holte man am Brunnen auf der Straße.
 - Lösung: Sich waschen und baden; Sport treiben; Freunde treffen und reden
 - Erklärung: Die Thermen waren Bad, Sportplatz und Treffpunkt in einem.
 - Link: [../?via=tutor#thermen](../?via=tutor#thermen)
 
 ### Aufgabe wasser-wohnung
 
-- Aufgabe: In den meisten Wohnungen einer Insula floss Wasser aus dem Hahn.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Fließendes Wasser gab es kaum. Die Bewohner holten es am Brunnen auf der Straße.
+- Aufgabe: Woher bekamen die meisten Bewohner einer Insula ihr Wasser?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Vom Brunnen auf der Straße – Fließendes Wasser gab es in den Wohnungen kaum.
+  - ✗ Aus Leitungen im Treppenhaus – Wasserleitungen führten nicht in die Stockwerke.
+  - ✗ Aus dem Hof wie bei reichen Familien – Insulae hatten keinen Hof mit eigenem Wasser.
+- Lösung: Vom Brunnen auf der Straße
+- Erklärung: Wasser holte man auf der Straße. Nur Reiche hatten Wasser im eigenen Haus.
 - Link: [../?via=tutor#wasser-wohnung](../?via=tutor#wasser-wohnung)
 
 ### Aufgabe urteil-weltreich-belege
@@ -137,7 +141,7 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
   - ✓ Rom eroberte Karthago, Griechenland und Gallien. – So wuchs das Reich.
   - ✓ Reiche Römer kauften Land und Sklaven, Bauern verarmten. – Das zeigt, was der Erfolg in Rom auslöste.
   - ✓ Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps. – Aus der Republik wurde ein Kaiserreich.
-  - ✗ Rom blieb eine kleine Stadt am Tiber. – Rom wurde eine Millionenstadt.
+  - ✗ Die Beute der Eroberungen kam gleichmäßig allen Bürgern zugute. – Reiche gewannen viel, arme Bauern verloren.
 - Lösung: Rom eroberte Karthago, Griechenland und Gallien.; Reiche Römer kauften Land und Sklaven, Bauern verarmten.; Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps.
 - Erklärung: Belege zeigen das Wachsen des Reiches und die Folgen für die Stadt.
 - Link: [../?via=tutor#urteil-weltreich-belege](../?via=tutor#urteil-weltreich-belege)
@@ -148,8 +152,8 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Eroberungen machten Rom reich und groß, brachten aber Streit, Bürgerkrieg und am Ende die Herrschaft eines Einzelnen. – Es nennt Gewinn und Preis.
-  - ✗ Die Eroberungen waren für alle in Rom nur gut. – Arme Bauern und Sklaven litten.
-  - ✗ Die Eroberungen änderten Rom nicht. – Sie veränderten Politik, Heer und Alltag.
+  - ✗ Die Eroberungen waren für alle in Rom ein Gewinn, denn sie brachten Reichtum und Frieden für jeden Bürger. – Arme Bauern und Sklaven litten.
+  - ✗ Die Eroberungen veränderten nur die Grenzen, in Rom selbst blieben Politik und Heer unverändert. – Sie veränderten Politik, Heer und Alltag.
 - Lösung: Die Eroberungen machten Rom reich und groß, brachten aber Streit, Bürgerkrieg und am Ende die Herrschaft eines Einzelnen.
 - Erklärung: Ein gutes Urteil wägt ab: Was gewann Rom, und was kostete es?
 - Link: [../?via=tutor#urteil-weltreich](../?via=tutor#urteil-weltreich)

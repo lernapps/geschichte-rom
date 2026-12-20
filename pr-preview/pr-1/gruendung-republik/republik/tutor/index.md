@@ -92,13 +92,13 @@ Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwe
 
 ### Aufgabe polybios-senat
 
-- Aufgabe: Polybios schreibt: „Blickt man auf den Senat, erscheint die Ordnung aristokratisch.“ Warum?
+- Aufgabe: Polybios nennt die Ordnung Roms „gemischt“: Konsuln wirken königlich, der Senat aristokratisch, das Volk demokratisch. Was meint er damit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Senat sitzen wenige erfahrene, meist vornehme Männer. – Aristokratie heißt Herrschaft von wenigen Vornehmen.
-  - ✗ Im Senat entscheidet ein König allein. – Das wäre eine Monarchie. Der Senat hatte keinen König.
-  - ✗ Im Senat stimmen alle Einwohner Roms ab. – Das wäre eine Demokratie. Im Senat saßen nur etwa 600 Männer.
-- Lösung: Im Senat sitzen wenige erfahrene, meist vornehme Männer.
+  - ✓ Die Macht ist auf einen, wenige und viele verteilt, keiner herrscht allein – So gleichen sich die Teile aus. Darin sah Polybios die Stärke Roms.
+  - ✗ Rom wechselte jedes Jahr zwischen König, Adel und Volksherrschaft – Die Teile bestanden nebeneinander, sie lösten einander nicht ab.
+  - ✗ Die Konsuln waren Könige, der Senat bestand aus Adligen, das Volk wählte nichts – Das Volk wählte die Beamten, und Konsuln waren keine Könige.
+- Lösung: Die Macht ist auf einen, wenige und viele verteilt, keiner herrscht allein
 - Erklärung: Polybios sieht in der Republik alle drei Formen gemischt: Konsuln, Senat und Volk.
 - Link: [../?via=tutor#polybios-senat](../?via=tutor#polybios-senat)
 
@@ -112,8 +112,12 @@ Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwe
 
 ### Aufgabe konsul-lebenslang
 
-- Aufgabe: Die Konsuln blieben ein Leben lang im Amt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Konsuln wurden für ein Jahr gewählt. Nur die Senatoren blieben auf Lebenszeit im Rat.
+- Aufgabe: Warum gab es immer zwei Konsuln, die nur ein Jahr im Amt blieben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Damit keiner zu mächtig wurde und Rom nicht wieder einen König bekam – Die Römer hatten ihre Könige vertrieben und wollten Alleinherrschaft verhindern.
+  - ✗ Damit zwei Heere zugleich in zwei Kriegen kämpfen konnten – Das war eine Folge, aber nicht der Grund für die Doppelspitze.
+  - ✗ Damit die Plebejer einen eigenen Konsul neben dem der Patrizier hatten – Das kam erst später durch Gesetze der Ständekämpfe.
+- Lösung: Damit keiner zu mächtig wurde und Rom nicht wieder einen König bekam
+- Erklärung: Zwei Konsuln und ein Jahr im Amt sollten verhindern, dass einer dauerhaft allein herrschte.
 - Link: [../?via=tutor#konsul-lebenslang](../?via=tutor#konsul-lebenslang)

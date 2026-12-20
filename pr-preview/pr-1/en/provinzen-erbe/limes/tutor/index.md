@@ -92,27 +92,22 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 
 ### Exercise limes-brief
 
-- Task: Marcus writes that a trader brought furs and amber and received wine and salt. What does that show?
+- Task: Which statement about how Marcus and Hrodo see the limes is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Trade also took place at the border. – The border divided but also connected.
-  - ✗ Romans and Germanic peoples were always at war. – The trader was received and exchanged goods.
-  - ✗ The limes was an open road without control. – Watchtowers and forts controlled the crossing.
-- Solution: Trade also took place at the border.
-- Explanation: On the limes war and trade mixed. The letter is invented, but the goods are shown by finds.
+  - ✓ Marcus sees protection and control, Hrodo sees mainly chances for trade – Both meet on the limes but for different reasons.
+  - ✗ Both see the limes mainly as an obstacle for their business – Marcus is an officer and wants to secure the border.
+  - ✗ Marcus sees chances for trade, Hrodo sees protection and control – The roles are swapped: the officer controls, the trader sells.
+- Solution: Marcus sees protection and control, Hrodo sees mainly chances for trade
+- Explanation: Whoever lives on the border sees it differently by role: as protection, control or market.
 - Link: [../?via=tutor#limes-brief](../?via=tutor#limes-brief)
 
 ### Exercise limes-waren
 
-- Task: What was traded across the limes? Choose all correct answers.
-- Answer format: choose all right answers
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Wine from the south – Roman wine was desired by Germanic peoples.
-  - ✓ Furs – Furs came from the north.
-  - ✓ Amber – Amber from the Baltic Sea was desired by Romans.
-  - ✗ Potatoes – Potatoes came to Europe from America only much later.
-- Solution: Wine from the south; Furs; Amber
-- Explanation: People traded what the other side lacked. There were no potatoes in Europe yet.
+- Task: Match each good to its origin and its way across the limes.
+- Answer format: match each item on the left with one on the right
+- Solution: Wine – came from the Roman provinces and was desired by Germanic peoples; Furs – came from the north and were sold to Romans; Amber – came from the Baltic Sea and was desired by Romans
+- Explanation: People traded what the other side lacked: Roman goods went north, northern goods went south.
 - Link: [../?via=tutor#limes-waren](../?via=tutor#limes-waren)
 
 ### Exercise limes-laenge
@@ -125,8 +120,12 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 
 ### Exercise limes-nur-kampf
 
-- Task: There was only fighting between Romans and Germanic peoples on the limes.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: There was also trade, daily life and soldiers from Germanic peoples in the Roman army.
+- Task: Hrodo brings Roman coins to his Germanic village. What does that show about the border?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The border divided but also linked both sides through trade – Coins and goods crossed the limes.
+  - ✗ Hrodo was a Roman soldier and returned home – Hrodo is a Germanic trader.
+  - ✗ The Germanic village belonged to the Roman Empire – The village lay beyond the border.
+- Solution: The border divided but also linked both sides through trade
+- Explanation: On the limes fighting, trade and daily life mixed.
 - Link: [../?via=tutor#limes-nur-kampf](../?via=tutor#limes-nur-kampf)

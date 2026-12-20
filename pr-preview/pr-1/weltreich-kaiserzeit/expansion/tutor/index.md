@@ -107,9 +107,9 @@ Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren u
 - Aufgabe: Was geschah oft mit Menschen in besiegten Städten, zum Beispiel in Korinth?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele wurden als Sklaven verkauft. – Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.
-  - ✗ Alle erhielten sofort das Bürgerrecht. – Das Bürgerrecht kam meist erst viel später und nur für wenige.
-  - ✗ Sie durften ihre Stadt nach Wunsch regieren. – Korinth wurde sogar zerstört.
-- Lösung: Viele wurden als Sklaven verkauft.
+  - ✓ Viele wurden versklavt und auf Märkten verkauft – Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.
+  - ✗ Sie erhielten das Wahlrecht und durften in Rom abstimmen – Das Bürgerrecht kam meist erst viel später und nur für wenige.
+  - ✗ Sie behielten ihre Stadt und mussten nur Steuern zahlen – Korinth wurde sogar zerstört.
+- Lösung: Viele wurden versklavt und auf Märkten verkauft
 - Erklärung: Eroberung brachte Rom Beute, Land und Arbeitskräfte. Für Besiegte bedeutete es oft Verlust und Sklaverei.
 - Link: [../?via=tutor#expansion-folge](../?via=tutor#expansion-folge)

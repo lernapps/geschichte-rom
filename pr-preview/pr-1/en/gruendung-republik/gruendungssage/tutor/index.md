@@ -92,23 +92,26 @@ Livy's book is still valuable: it shows how the Romans in the time of Augustus w
 
 ### Exercise livius-dabei
 
-- Task: Titus Livius (Livy) experienced the founding of Rome himself and wrote it down.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Livy wrote about 700 years after the year 753 BC. He passed on what people told. That is called tradition.
+- Task: Livy tells of Romulus and Remus although he was not there. What is his account still valuable for, for historians?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It shows how the Romans about 27 BC wanted to see their origin – As tradition it says much about its own time.
+  - ✗ It reports statements by witnesses who lived in 753 BC – Livy wrote about 700 years later and names no witnesses of that time.
+  - ✗ It proves through finds that Romulus founded the city – There are finds only for huts on the Palatine, not for Romulus.
+- Solution: It shows how the Romans about 27 BC wanted to see their origin
+- Explanation: A tradition often shows the self-image of its time, even when it is not a safe account of the past.
 - Link: [../?via=tutor#livius-dabei](../?via=tutor#livius-dabei)
 
 ### Exercise sage-aussage
 
-- Task: Which statement belongs in a legend and not in a history?
+- Task: A classmate says: “Romulus founded Rome, because Livy writes so.” What is missing from this reasoning?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A she-wolf nurses two abandoned children. – That is a wonder of the kind legends tell. It cannot be proven.
-  - ✗ Huts stood on the Palatine in the 8th century BC. – Archaeologists dug this up. It is a find, not a wonder.
-  - ✗ Livy wrote his work after 27 BC. – That is a fact about the source and can be checked.
-  - ✗ Rome lies on the river Tiber. – You can see that on any map.
-- Solution: A she-wolf nurses two abandoned children.
-- Explanation: Wonders, gods and heroes mark a legend. What you can check belongs more in a history.
+  - ✓ Livy wrote about 700 years later and was not there – Without contemporaries and finds the legend is no safe proof.
+  - ✗ Livy wrote in Greek, and that did not count in Rome – Livy wrote in Latin, the language of Rome.
+  - ✗ Livy was an archaeologist and had not yet dug anything up – Livy was a writer. There was no archaeology then.
+- Solution: Livy wrote about 700 years later and was not there
+- Explanation: Whoever wants to prove a statement asks when and why the source was made.
 - Link: [../?via=tutor#sage-aussage](../?via=tutor#sage-aussage)
 
 ### Exercise livius-abstand
@@ -132,13 +135,13 @@ Livy's book is still valuable: it shows how the Romans in the time of Augustus w
 
 ### Exercise sage-zweifel
 
-- Task: What suggests that the founding legend is not a safe history? Choose all that fit.
+- Task: Which considerations show that the founding legend is not a safe history? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A she-wolf raises children. – Wonders like this are known from legends.
-  - ✓ Livy wrote about 700 years later. – He was not there and knew only what people told.
-  - ✓ The war god Mars is said to be the father of the twins. – Gods as parents belong to legends.
-  - ✗ There are remains of old huts on the Palatine. – This find shows that people lived there early. It does not speak against the legend, but it does not prove any twins either.
-- Solution: A she-wolf raises children.; Livy wrote about 700 years later.; The war god Mars is said to be the father of the twins.
-- Explanation: Wonders, gods and a long gap in time are warning signs. Finds, on the other hand, are remains.
+  - ✓ Livy wrote about 700 years after 753 BC. – He was not there and knew only what people told.
+  - ✓ Livy wanted to show what made Rome great. – Whoever writes like that chooses and interprets.
+  - ✓ Livy passes on what people told. – That is tradition, not remains.
+  - ✗ Huts were found on the Palatine, so the legend is true. – The huts show only that people lived there early. There is no proof of twins or a she-wolf.
+- Solution: Livy wrote about 700 years after 753 BC.; Livy wanted to show what made Rome great.; Livy passes on what people told.
+- Explanation: The long gap and the writer's purpose are warning signs. Finds prove only what they themselves show.
 - Link: [../?via=tutor#sage-zweifel](../?via=tutor#sage-zweifel)

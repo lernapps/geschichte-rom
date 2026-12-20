@@ -97,19 +97,23 @@ Quellenkärtchen: Tacitus über Britannien:
 - Aufgabe: Wie bewertet Tacitus, dass die Briten Bäder und Gastmähler übernahmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung. – Tacitus sieht die Kehrseite der Romanisierung.
-  - ✗ Er lobt, dass die Briten endlich zivilisiert wurden. – Er spottet vielmehr über die „Bildung“.
-  - ✗ Er schreibt, die Briten lehnten alles Römische ab. – Er schreibt, sie übernahmen es allmählich.
-- Lösung: Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung.
+  - ✓ Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung – Tacitus sieht die Kehrseite der Romanisierung.
+  - ✗ Er lobt, dass die Briten durch Bäder und Gastmähler endlich zivilisiert wurden – Er spottet vielmehr über die „Bildung“.
+  - ✗ Er schreibt, die Briten hätten alles Römische von Anfang an bekämpft und abgelehnt – Er schreibt, sie übernahmen es allmählich.
+- Lösung: Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung
 - Erklärung: Romanisierung hatte zwei Seiten: Neues für die Menschen vor Ort, aber auch Unterwerfung.
 - Link: [../?via=tutor#tacitus-sicht](../?via=tutor#tacitus-sicht)
 
 ### Aufgabe alle-roemer
 
-- Aufgabe: Sobald Rom ein Gebiet erobert hatte, wurden alle Menschen dort sofort römische Bürger.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Bürgerrecht kam Schritt für Schritt, oft durch Dienst im Heer. Erst ab 212 hatten es fast alle freien Menschen im Reich.
+- Aufgabe: Ein junger Mann aus Gallien will römischer Bürger werden. Welcher Weg war damals üblich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er diente viele Jahre im römischen Heer und erhielt danach oft das Bürgerrecht – Das Bürgerrecht kam Schritt für Schritt, oft durch Dienst im Heer.
+  - ✗ Er erhielt es sofort, weil Rom sein Land erobert hatte – Die Eroberung machte niemanden automatisch zum Bürger.
+  - ✗ Er zog nach Rom und kaufte dort ein hohes Staatsamt – Ämter waren nicht der übliche Weg zum Bürgerrecht.
+- Lösung: Er diente viele Jahre im römischen Heer und erhielt danach oft das Bürgerrecht
+- Erklärung: Erst ab 212 hatten fast alle freien Menschen im Reich das Bürgerrecht. Davor kam es schrittweise.
 - Link: [../?via=tutor#alle-roemer](../?via=tutor#alle-roemer)
 
 ### Aufgabe roemische-staedte

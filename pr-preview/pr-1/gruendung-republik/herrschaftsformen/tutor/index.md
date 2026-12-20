@@ -96,17 +96,21 @@ Rom durchlief mehrere Formen. Nach der Überlieferung herrschten zuerst Könige,
 - Aufgabe: Athen um 430 v. Chr. nennt man eine Demokratie. Frauen und Sklaven durften aber nicht abstimmen. Wie passt das zusammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bürger entschieden selbst, aber nur ein Teil der Menschen zählte als Bürger. – So war es: Viele entschieden, aber nicht alle Menschen waren Bürger.
-  - ✗ Athen war in Wahrheit eine Monarchie. – In Athen herrschte kein König. Die Bürger stimmten in der Volksversammlung ab.
-  - ✗ Frauen und Sklaven bestimmten heimlich mit. – Sie waren von der Abstimmung ausgeschlossen.
-- Lösung: Die Bürger entschieden selbst, aber nur ein Teil der Menschen zählte als Bürger.
-- Erklärung: Demokratie heißt dort: viele Bürger entscheiden. Wer Bürger war, legten Regeln fest, und diese Regeln schlossen viele aus.
+  - ✓ Die Bürger entschieden selbst, aber nur ein Teil der Menschen war Bürger – So war es: Viele entschieden, aber nicht alle Menschen waren Bürger.
+  - ✗ Nur die reichsten Männer durften abstimmen, also war es eigentlich eine Aristokratie – Alle Bürger, auch ärmere, stimmten in der Volksversammlung ab.
+  - ✗ Demokratie heißt, dass alle Einwohner abstimmen, und Athen nutzte das Wort anders – Demokratie heißt, dass die Bürger entscheiden. Wer Bürger war, legten Regeln fest.
+- Lösung: Die Bürger entschieden selbst, aber nur ein Teil der Menschen war Bürger
+- Erklärung: Demokratie hieß dort: viele Bürger entscheiden. Wer Bürger war, legten Regeln fest, und diese Regeln schlossen viele aus.
 - Link: [../?via=tutor#athen-demokratie](../?via=tutor#athen-demokratie)
 
 ### Aufgabe aristokratie-einer
 
-- Aufgabe: In einer Aristokratie herrscht ein Einzelner.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das ist eine Monarchie. In einer Aristokratie herrschen wenige vornehme Familien.
+- Aufgabe: In einer Stadt entscheiden fünf Adelsfamilien alles. Die übrigen Einwohner dürfen nicht mitreden. Welche Herrschaftsform ist das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aristokratie – Wenige Vornehme herrschen.
+  - ✗ Monarchie – In einer Monarchie herrscht ein Einzelner, nicht mehrere Familien.
+  - ✗ Demokratie – In einer Demokratie entscheiden viele Bürger selbst.
+- Lösung: Aristokratie
+- Erklärung: Die Zahl derer, die entscheiden, bestimmt die Form: einer, wenige oder viele.
 - Link: [../?via=tutor#aristokratie-einer](../?via=tutor#aristokratie-einer)

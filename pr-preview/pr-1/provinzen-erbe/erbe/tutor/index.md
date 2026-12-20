@@ -81,13 +81,13 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 
 ### Aufgabe erbe-ort
 
-- Aufgabe: Welcher Ortsname geht auf ein römisches Wort zurück?
+- Aufgabe: Das lateinische Wort „colonia“ bedeutete „Siedlung römischer Bürger“. Welcher heutige Ortsname geht darauf zurück?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Köln (Colonia) – Colonia bedeutet Siedlung römischer Bürger.
-  - ✗ Berlin – Berlin entstand erst im Mittelalter.
-  - ✗ Hamburg – Hamburg liegt nördlich des Limes und hat einen anderen Ursprung.
-- Lösung: Köln (Colonia)
+  - ✓ Köln – Köln hieß bei den Römern Colonia.
+  - ✗ Kiel – Kiel liegt weit nördlich des Limes und hat einen anderen Ursprung.
+  - ✗ Karlsruhe – Karlsruhe wurde 1715 neu gegründet und nach Markgraf Karl Wilhelm benannt.
+- Lösung: Köln
 - Erklärung: Orte am Rhein und an der Donau waren römisch. Ihre Namen klingen oft noch lateinisch.
 - Link: [../?via=tutor#erbe-ort](../?via=tutor#erbe-ort)
 
@@ -99,17 +99,21 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
   - ✓ Wörter wie Straße und Mauer – Sie kommen aus dem Lateinischen.
   - ✓ Die Monatsnamen Juli und August – Sie erinnern an Caesar und Augustus.
   - ✓ Ideen des römischen Rechts – Sie leben in vielen Gesetzen weiter.
-  - ✗ Die Volksversammlung von Athen in ihrer alten Form – Das ist ein Erbe der Griechen, und heute gibt es Wahlen für alle Erwachsenen.
+  - ✗ Die Demokratie als Herrschaft der Bürger – Die Idee stammt aus Athen. Rom war eine Republik mit Senat und Konsuln.
 - Lösung: Wörter wie Straße und Mauer; Die Monatsnamen Juli und August; Ideen des römischen Rechts
 - Erklärung: Das Erbe der Römer steckt in Sprache, Namen, Recht und Bauten.
 - Link: [../?via=tutor#erbe-gebiete](../?via=tutor#erbe-gebiete)
 
 ### Aufgabe erbe-demokratie
 
-- Aufgabe: Die Demokratie, in der Bürger selbst entscheiden, haben wir von den Römern.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Idee der Demokratie stammt aus Athen. Von Rom haben wir eher Begriffe wie Republik und Senat und viel Recht.
+- Aufgabe: Woher stammt die Idee, dass Bürger selbst in einer Versammlung entscheiden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aus Athen, wo die Bürger in der Volksversammlung abstimmten – Von dort kommt auch das Wort Demokratie.
+  - ✗ Aus Rom, wo die Plebejer den Senat ablösten – Der Senat blieb in Rom bestehen. Rom war eine Republik mit Senat und Konsuln.
+  - ✗ Aus Ägypten, wo der Pharao das Volk um Rat fragte – Der Pharao herrschte als Einzelner. Ägypten war eine Monarchie.
+- Lösung: Aus Athen, wo die Bürger in der Volksversammlung abstimmten
+- Erklärung: Die Demokratie stammt aus Athen. Von Rom haben wir Begriffe wie Republik und Senat und viel Recht.
 - Link: [../?via=tutor#erbe-demokratie](../?via=tutor#erbe-demokratie)
 
 ### Aufgabe urteil-erbe-belege
@@ -120,7 +124,7 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
   - ✓ Römische Städte wie Köln und Trier gibt es noch. – Das zeigt dauerhafte Spuren.
   - ✓ Latein wurde Sprache der Verwaltung, viele Wörter blieben. – So veränderte Rom die Sprache.
   - ✓ Tacitus sah in der römischen Bildung auch Unterwerfung. – Die Veränderung hatte zwei Seiten.
-  - ✗ Die Provinzen blieben völlig unverändert. – Straßen, Städte und Sprache veränderten sich.
+  - ✗ Mit dem Ende des Westreichs 476 verschwand alles Römische. – Wörter, Orte und Recht bestanden weiter.
 - Lösung: Römische Städte wie Köln und Trier gibt es noch.; Latein wurde Sprache der Verwaltung, viele Wörter blieben.; Tacitus sah in der römischen Bildung auch Unterwerfung.
 - Erklärung: Belege zeigen Veränderung und Dauer.
 - Link: [../?via=tutor#urteil-erbe-belege](../?via=tutor#urteil-erbe-belege)
@@ -131,8 +135,8 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Rom veränderte Sprache, Städte und Recht in den Provinzen, brachte aber auch Unterwerfung. Vieles davon besteht bis heute. – Es nennt Wirkung, Kehrseite und Dauer.
-  - ✗ Rom veränderte die Provinzen nur zu ihrem Vorteil. – Das übersieht die Unterwerfung.
-  - ✗ Von Rom ist nichts geblieben. – Wörter, Orte und Recht bestehen noch.
+  - ✗ Rom veränderte die Provinzen nur zu ihrem Vorteil, denn alle Menschen dort wurden gleich behandelt und profitierten. – Das übersieht die Unterwerfung, die Tacitus beschreibt.
+  - ✗ Rom änderte nur das Aussehen der Städte, Sprache und Recht blieben in den Provinzen wie vorher. – Latein und römisches Recht prägten die Provinzen.
 - Lösung: Rom veränderte Sprache, Städte und Recht in den Provinzen, brachte aber auch Unterwerfung. Vieles davon besteht bis heute.
 - Erklärung: Ein gutes Urteil zeigt, was Rom veränderte, wen das traf und was bleibt. Wie das Reich zerfiel und was daraus wurde, erfährst du in anderen Explainern.
 - Link: [../?via=tutor#urteil-erbe](../?via=tutor#urteil-erbe)

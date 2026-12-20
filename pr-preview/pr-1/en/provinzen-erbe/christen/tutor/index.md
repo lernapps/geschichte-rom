@@ -90,13 +90,13 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 
 ### Exercise plinius-vorgehen
 
-- Task: What does Pliny's letter show about how Christians were treated?
+- Task: Pliny asks the emperor how to treat Christians. What does that show about the Christians' situation?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever stayed with their faith was punished. – Pliny had those who persisted led away.
-  - ✗ Christians were popular and free in Rome. – The letter shows questioning and punishment.
-  - ✗ The emperor forbade any question about faith. – Pliny asked precisely about faith.
-- Solution: Whoever stayed with their faith was punished.
+  - ✓ There was no fixed rule, and governors decided case by case – Whoever kept to their faith could be punished.
+  - ✗ Christianity was allowed and under the emperor's protection – Pliny had Christians questioned and led away.
+  - ✗ The emperor had ordered all Christians to be arrested at once – Pliny had to ask first; there was no such order.
+- Solution: There was no fixed rule, and governors decided case by case
 - Explanation: Admitting to be a Christian could be punished. The letter shows the view of a Roman official.
 - Link: [../?via=tutor#plinius-vorgehen](../?via=tutor#plinius-vorgehen)
 
@@ -116,9 +116,9 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
   - ✓ They refused to sacrifice to the Roman gods. – That counted as a danger to peace with the gods.
   - ✓ They refused the sacrifice for the emperor. – It looked like disobedience against the state.
   - ✓ There were rumours about their meetings. – Whoever did not celebrate in public was suspected.
-  - ✗ They wanted to conquer Rome. – There is no evidence for that.
+  - ✗ They refused to pay taxes. – There is no evidence for that. It was about sacrifice and obedience.
 - Solution: They refused to sacrifice to the Roman gods.; They refused the sacrifice for the emperor.; There were rumours about their meetings.
-- Explanation: It was about religion and obedience, not about a plan to attack Rome.
+- Explanation: It was about religion and obedience, not about taxes.
 - Link: [../?via=tutor#christen-verdacht](../?via=tutor#christen-verdacht)
 
 ### Exercise christen-jahre
@@ -134,8 +134,12 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 
 ### Exercise christen-313
 
-- Task: In 313 Christianity became the state religion.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
+- Task: Which sentence describes the difference between the years 313 and 380 correctly?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ In 313 Christians could believe freely, in 380 Christianity became the state religion – Toleration became an official privileged position.
+  - ✗ In 313 Christianity became the state religion, in 380 it received freedom of religion – The order is reversed.
+  - ✗ In 313 the last great persecution began, in 380 Theodosius ended it – The great persecution began about 303 under Diocletian.
+- Solution: In 313 Christians could believe freely, in 380 Christianity became the state religion
 - Explanation: In 313 Constantine granted freedom of religion. It became the state religion only in 380 under Theodosius.
 - Link: [../?via=tutor#christen-313](../?via=tutor#christen-313)

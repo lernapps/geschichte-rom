@@ -92,23 +92,26 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 
 ### Aufgabe livius-dabei
 
-- Aufgabe: Titus Livius erlebte die Gründung Roms selbst und schrieb sie auf.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Livius schrieb etwa 700 Jahre nach dem Jahr 753 v. Chr. Er gab weiter, was man sich erzählte. Das nennt man Tradition.
+- Aufgabe: Livius erzählt von Romulus und Remus, obwohl er nicht dabei war. Wofür ist sein Bericht für Historiker trotzdem wertvoll?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten – Als Tradition sagt er viel über seine eigene Zeit.
+  - ✗ Er gibt Aussagen von Zeugen wieder, die 753 v. Chr. lebten – Livius schrieb rund 700 Jahre später und nennt keine Zeugen seiner Zeit.
+  - ✗ Er beweist durch Funde, dass Romulus die Stadt gegründet hat – Funde gibt es nur für Hütten auf dem Palatin, nicht für Romulus.
+- Lösung: Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten
+- Erklärung: Eine Tradition zeigt oft das Selbstbild ihrer Zeit, auch wenn sie als Bericht über die Vergangenheit nicht sicher ist.
 - Link: [../?via=tutor#livius-dabei](../?via=tutor#livius-dabei)
 
 ### Aufgabe sage-aussage
 
-- Aufgabe: Welche Aussage gehört in eine Sage und nicht in einen Geschichtsbericht?
+- Aufgabe: Ein Mitschüler sagt: „Romulus hat Rom gegründet, denn Livius schreibt es.“ Was fehlt in dieser Begründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Wölfin säugt zwei ausgesetzte Kinder. – Das ist ein Wunder, wie es in Sagen vorkommt. Belegen lässt es sich nicht.
-  - ✗ Auf dem Palatin standen im 8. Jahrhundert v. Chr. Hütten. – Das haben Archäologen ausgegraben. Es ist ein Fund, kein Wunder.
-  - ✗ Livius schrieb sein Werk nach 27 v. Chr. – Das ist eine Angabe zur Quelle und lässt sich prüfen.
-  - ✗ Rom liegt am Fluss Tiber. – Das kann man auf jeder Karte sehen.
-- Lösung: Eine Wölfin säugt zwei ausgesetzte Kinder.
-- Erklärung: Wunder, Götter und Helden sind Merkmale einer Sage. Was man prüfen kann, gehört eher in einen Geschichtsbericht.
+  - ✓ Livius schrieb rund 700 Jahre später und war nicht dabei – Ohne Zeitgenossen und Funde ist die Sage kein sicherer Beleg.
+  - ✗ Livius schrieb auf Griechisch, und das galt in Rom nicht – Livius schrieb auf Latein, der Sprache Roms.
+  - ✗ Livius war Archäologe und hatte noch nichts ausgegraben – Livius war Schriftsteller. Archäologie gab es damals nicht.
+- Lösung: Livius schrieb rund 700 Jahre später und war nicht dabei
+- Erklärung: Wer eine Aussage belegen will, fragt, wann und warum die Quelle entstand.
 - Link: [../?via=tutor#sage-aussage](../?via=tutor#sage-aussage)
 
 ### Aufgabe livius-abstand
@@ -132,13 +135,13 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 
 ### Aufgabe sage-zweifel
 
-- Aufgabe: Was spricht dafür, dass die Gründungssage kein sicherer Geschichtsbericht ist? Wähle alle passenden Antworten.
+- Aufgabe: Welche Überlegungen zeigen, dass die Gründungssage kein sicherer Geschichtsbericht ist? Wähle alle passenden Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Wölfin zieht Kinder groß. – Wunder wie dieses kennt man aus Sagen.
-  - ✓ Livius schrieb rund 700 Jahre später. – Er war nicht dabei und kannte nur, was man erzählte.
-  - ✓ Der Kriegsgott Mars soll der Vater der Zwillinge sein. – Götter als Eltern gehören zu Sagen.
-  - ✗ Auf dem Palatin gibt es Reste alter Hütten. – Dieser Fund zeigt, dass dort früh Menschen lebten. Er spricht nicht gegen die Sage, belegt aber auch keine Zwillinge.
-- Lösung: Eine Wölfin zieht Kinder groß.; Livius schrieb rund 700 Jahre später.; Der Kriegsgott Mars soll der Vater der Zwillinge sein.
-- Erklärung: Wunder, Götter und ein großer Abstand zur Zeit sind Warnzeichen. Funde dagegen sind Überreste.
+  - ✓ Livius schrieb rund 700 Jahre nach 753 v. Chr. – Er war nicht dabei und kannte nur, was man erzählte.
+  - ✓ Livius wollte zeigen, was Rom groß gemacht hat. – Wer so schreibt, wählt aus und deutet.
+  - ✓ Livius erzählt weiter, was man sich erzählte. – Das ist Tradition, kein Überrest.
+  - ✗ Auf dem Palatin fand man Hütten, also stimmt die Sage. – Die Hütten zeigen nur, dass dort früh Menschen lebten. Für Zwillinge und Wölfin gibt es keinen Beleg.
+- Lösung: Livius schrieb rund 700 Jahre nach 753 v. Chr.; Livius wollte zeigen, was Rom groß gemacht hat.; Livius erzählt weiter, was man sich erzählte.
+- Erklärung: Der große Zeitabstand und die Absicht des Schreibers sind Warnzeichen. Funde belegen nur, was sie selbst zeigen.
 - Link: [../?via=tutor#sage-zweifel](../?via=tutor#sage-zweifel)

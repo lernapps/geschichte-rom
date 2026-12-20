@@ -98,10 +98,10 @@ Interactive: Diagram of the principate: The princeps commands and pays the army.
 - Task: What did Augustus want to show with the coin that has a crocodile on it? The crocodile stands for Egypt.
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He had defeated Egypt, and everyone who paid with the coin was meant to see it. – Coins passed through many hands. So the message spread.
-  - ✗ He bred crocodiles for Rome. – The animal is a sign for the land of Egypt.
-  - ✗ He wanted to trade with Egypt. – The inscription says: Egypt was captured.
-- Solution: He had defeated Egypt, and everyone who paid with the coin was meant to see it.
+  - ✓ He celebrated the victory over Egypt, which now stood under Roman rule – Coins passed through many hands. So the message spread.
+  - ✗ He advertised trade with Egypt, Rome's important grain country – The inscription says: Egypt was captured.
+  - ✗ He recalled Caesar's alliance with Egypt and its queen – Octavian defeated Antonius and Cleopatra. The picture celebrates this victory.
+- Solution: He celebrated the victory over Egypt, which now stood under Roman rule
 - Explanation: Coins were also advertising for the ruler: they show how he wanted to be seen.
 - Link: [../?via=tutor#muenze-zweck](../?via=tutor#muenze-zweck)
 
@@ -110,10 +110,10 @@ Interactive: Diagram of the principate: The princeps commands and pays the army.
 - Task: Augustus writes that he had no more official power than the others. Why should you not simply believe this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wrote about himself and wanted to look good. Army and money were in his hand. – Whoever writes about himself chooses what to say. The diagram shows who led the army.
-  - ✗ The text was written only 1000 years later. – It was made in Augustus's lifetime.
-  - ✗ Augustus could not write. – He was educated. The problem is his purpose.
-- Solution: He wrote about himself and wanted to look good. Army and money were in his hand.
+  - ✓ He wrote about himself and wanted to look good, and army and money were in his hand – Whoever writes about himself chooses what to say. The diagram shows who led the army.
+  - ✗ The text was made long after his death and comes from his political opponents – It was made in Augustus's lifetime, at his order.
+  - ✗ Augustus wrote only about the army, but nothing about the senate and people of his time – He names precisely senate and people, to whom he claims to have returned power.
+- Solution: He wrote about himself and wanted to look good, and army and money were in his hand
 - Explanation: A source tells us something even when it is not quite true: it shows how the writer wanted to be seen.
 - Link: [../?via=tutor#augustus-bericht](../?via=tutor#augustus-bericht)
 
@@ -146,8 +146,12 @@ Interactive: Diagram of the principate: The princeps commands and pays the army.
 
 ### Exercise augustus-koenig
 
-- Task: Augustus called himself king.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: He called himself princeps, “first citizen”. The word king was hated in Rome.
+- Task: Why did Augustus not call himself king but “first citizen”?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The word king was hated in Rome, and he wanted to count as a citizen among citizens – So he let senate and offices continue and yet ruled alone.
+  - ✗ The senate had forbidden him the title of king, and he obeyed – The senate gave him honorary titles. He himself chose the form of his rule.
+  - ✗ A king would have had less power than a princeps – His power was in fact greater than that of an early king.
+- Solution: The word king was hated in Rome, and he wanted to count as a citizen among citizens
+- Explanation: Augustus hid his sole rule behind the forms of the republic.
 - Link: [../?via=tutor#augustus-koenig](../?via=tutor#augustus-koenig)

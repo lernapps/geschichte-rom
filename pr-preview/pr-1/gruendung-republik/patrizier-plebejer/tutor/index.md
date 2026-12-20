@@ -92,10 +92,10 @@ Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **
 - Aufgabe: Wie setzten die Plebejer nach der Überlieferung ihre Forderungen durch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie verweigerten gemeinsam Arbeit und Dienst im Heer. – Ohne sie stand Rom still. Das machte Druck auf die Patrizier.
-  - ✗ Sie stürzten den König und riefen die Republik aus. – Die Königszeit endete schon vorher. Der Streit der Plebejer fand in der Republik statt.
-  - ✗ Die Patrizier schenkten ihnen alle Rechte. – Die Rechte kamen Schritt für Schritt und nach Druck.
-- Lösung: Sie verweigerten gemeinsam Arbeit und Dienst im Heer.
+  - ✓ Sie verweigerten gemeinsam Arbeit und Dienst im Heer – Ohne sie stand Rom still. Das machte Druck auf die Patrizier.
+  - ✗ Sie boten den Patriziern Geld, damit diese Ämter abgaben – Die Quellen erzählen von einem Auszug, nicht von Kauf.
+  - ✗ Sie wählten eigene Konsuln und ignorierten den Senat – Zuerst erhielten sie Volkstribune. Das Konsulat kam viel später.
+- Lösung: Sie verweigerten gemeinsam Arbeit und Dienst im Heer
 - Erklärung: Die Plebejer waren für Rom wichtig, besonders als Soldaten. Darum konnten sie mit ihrem Streik etwas erreichen.
 - Link: [../?via=tutor#plebejer-druck](../?via=tutor#plebejer-druck)
 
@@ -105,9 +105,9 @@ Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eigene Volkstribunen mit Veto – Sie schützten die Plebejer und stoppten Beschlüsse.
-  - ✓ Aufgeschriebene Gesetze, die alle lesen konnten – So konnten Richter das Recht nicht mehr nach Belieben beugen.
+  - ✓ Aufgeschriebene Gesetze für alle – So konnten Richter das Recht nicht mehr nach Belieben beugen.
   - ✓ Zugang zum Amt des Konsuls – Später durfte ein Konsul Plebejer sein.
-  - ✗ Wahlrecht für Frauen – Frauen durften in Rom nicht wählen, auch nicht in der Republik.
-- Lösung: Eigene Volkstribunen mit Veto; Aufgeschriebene Gesetze, die alle lesen konnten; Zugang zum Amt des Konsuls
-- Erklärung: Die Plebejer gewannen Schutz, Rechtssicherheit und Zugang zu Ämtern. Frauen und Sklaven blieben ausgeschlossen.
+  - ✗ Das Recht, den Senat aufzulösen – Der Senat blieb bestehen. Die Plebejer gewannen Schutz und Ämter, nicht seine Auflösung.
+- Lösung: Eigene Volkstribunen mit Veto; Aufgeschriebene Gesetze für alle; Zugang zum Amt des Konsuls
+- Erklärung: Die Plebejer gewannen Schutz, Rechtssicherheit und Zugang zu Ämtern.
 - Link: [../?via=tutor#plebejer-rechte](../?via=tutor#plebejer-rechte)

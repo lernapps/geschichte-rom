@@ -99,10 +99,10 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
 - Aufgabe: Warum war ein Berufsheer für die Republik gefährlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Soldaten hingen vom Feldherrn ab, der ihnen Sold und Land versprach, und folgten ihm auch gegen den Staat. – Die Treue ging vom Staat auf den Feldherrn über.
-  - ✗ Berufssoldaten kämpften schlechter als Bauern. – Sie waren gut ausgebildet. Das Problem war ihre Treue.
-  - ✗ Es gab kein Geld mehr für Waffen. – Die Eroberungen brachten viel Beute.
-- Lösung: Die Soldaten hingen vom Feldherrn ab, der ihnen Sold und Land versprach, und folgten ihm auch gegen den Staat.
+  - ✓ Die Soldaten folgten dem Feldherrn, der ihnen Sold und Land versprach, auch gegen den Staat – Die Treue ging vom Staat auf den Feldherrn über.
+  - ✗ Berufssoldaten waren schlechter ausgebildet als Bauern und verloren Schlachten – Sie waren gut ausgebildet. Das Problem war ihre Treue.
+  - ✗ Berufssoldaten verlangten so hohen Sold, dass der Staat bankrott ging – Die Eroberungen brachten viel Beute. Das Geld war nicht das Problem.
+- Lösung: Die Soldaten folgten dem Feldherrn, der ihnen Sold und Land versprach, auch gegen den Staat
 - Erklärung: Wer Soldaten bezahlte und versorgte, hatte ihre Gefolgschaft. Das schwächte die Republik.
 - Link: [../?via=tutor#berufsheer-gefahr](../?via=tutor#berufsheer-gefahr)
 
@@ -114,15 +114,19 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
   - ✓ Große Güter, die von Sklaven bewirtschaftet wurden – Freie Bauern verloren ihre Arbeit und ihr Land.
   - ✓ Soldaten, die ihrem Feldherrn folgten – Daraus entstanden Bürgerkriege.
   - ✓ Streit um die Verteilung von Land – Daran stritten sich Gracchen und ihre Gegner.
-  - ✗ Der Verlust aller eroberten Gebiete – Rom behielt seine Gebiete. Die Krise entstand gerade aus dem Erfolg.
+  - ✗ Ein Mangel an Sklaven, weil Rom kaum noch Kriege führte – Rom führte viele Kriege, und es gab mehr Sklaven als je zuvor.
 - Lösung: Große Güter, die von Sklaven bewirtschaftet wurden; Soldaten, die ihrem Feldherrn folgten; Streit um die Verteilung von Land
 - Erklärung: Die Krise wuchs aus den Folgen des Erfolgs: Reichtum, Sklaverei und mächtige Feldherren.
 - Link: [../?via=tutor#krise-ursachen](../?via=tutor#krise-ursachen)
 
 ### Aufgabe gracchen-ende
 
-- Aufgabe: Tiberius Gracchus und sein Bruder Gaius starben gewaltsam im Streit mit ihren Gegnern.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Beide kamen im Streit um ihre Reformen ums Leben. Politik wurde in Rom gefährlicher.
+- Aufgabe: Warum wurden Tiberius und Gaius Gracchus zu Gegnern vieler Senatoren?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie wollten Staatsland an arme Bürger verteilen, das reiche Römer nutzten – Reiche Landbesitzer verloren dadurch Land und Macht.
+  - ✗ Sie wollten den Senat abschaffen und selbst Könige werden – Es gibt keinen Beleg für Königspläne. Es ging um Land.
+  - ✗ Sie forderten, dass Rom keine Kriege mehr führen darf – Ihre Reformen betrafen das Land, nicht die Kriege.
+- Lösung: Sie wollten Staatsland an arme Bürger verteilen, das reiche Römer nutzten
+- Erklärung: Die Gracchen griffen die Interessen reicher Landbesitzer an. Darum starben sie im Streit.
 - Link: [../?via=tutor#gracchen-ende](../?via=tutor#gracchen-ende)

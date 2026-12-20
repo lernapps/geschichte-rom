@@ -92,13 +92,13 @@ The two **consuls** led the state for one year and led the army. There were two 
 
 ### Exercise polybios-senat
 
-- Task: Polybius writes: “If you look at the senate, the order seems aristocratic.” Why?
+- Task: Polybius calls Rome's order “mixed”: consuls seem royal, the senate aristocratic, the people democratic. What does he mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The senate has a few experienced, mostly noble men. – Aristocracy means rule by a few nobles.
-  - ✗ In the senate a king decides alone. – That would be a monarchy. The senate had no king.
-  - ✗ In the senate all inhabitants of Rome vote. – That would be a democracy. The senate had only about 600 men.
-- Solution: The senate has a few experienced, mostly noble men.
+  - ✓ Power is shared among one, a few and many, so nobody rules alone – So the parts balance each other. Polybius saw Rome's strength in this.
+  - ✗ Every year Rome switched between king, nobility and rule by the people – The parts existed side by side; they did not replace each other.
+  - ✗ The consuls were kings, the senate consisted of nobles, the people elected nothing – The people elected the officials, and consuls were not kings.
+- Solution: Power is shared among one, a few and many, so nobody rules alone
 - Explanation: Polybius sees all three forms mixed in the republic: consuls, senate and people.
 - Link: [../?via=tutor#polybios-senat](../?via=tutor#polybios-senat)
 
@@ -112,8 +112,12 @@ The two **consuls** led the state for one year and led the army. There were two 
 
 ### Exercise konsul-lebenslang
 
-- Task: The consuls stayed in office for life.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Consuls were elected for one year. Only the senators stayed in the council for life.
+- Task: Why were there always two consuls who stayed in office only one year?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ So that nobody became too powerful and Rome did not get a king again – The Romans had driven out their kings and wanted to prevent sole rule.
+  - ✗ So that two armies could fight two wars at once – That was a result, but not the reason for the double head.
+  - ✗ So that the plebeians had a consul of their own beside the patricians' – That came only later through laws of the struggle of the orders.
+- Solution: So that nobody became too powerful and Rome did not get a king again
+- Explanation: Two consuls and one year in office were meant to prevent one man from ruling alone for good.
 - Link: [../?via=tutor#konsul-lebenslang](../?via=tutor#konsul-lebenslang)

@@ -92,27 +92,22 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 
 ### Aufgabe limes-brief
 
-- Aufgabe: Marcus schreibt, ein Händler habe Felle und Bernstein gebracht und Wein und Salz bekommen. Was zeigt das?
+- Aufgabe: Welche Aussage über die Sicht von Marcus und Hrodo auf den Limes stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ An der Grenze wurde auch Handel getrieben. – Die Grenze trennte, aber verband auch.
-  - ✗ Römer und Germanen lagen immer im Krieg. – Der Händler wurde empfangen und tauschte Waren.
-  - ✗ Der Limes war eine offene Straße ohne Kontrolle. – Wachtürme und Kastelle kontrollierten den Übergang.
-- Lösung: An der Grenze wurde auch Handel getrieben.
-- Erklärung: Am Limes mischten sich Krieg und Handel. Der Brief ist erfunden, aber die Waren sind durch Funde belegt.
+  - ✓ Marcus sieht Schutz und Kontrolle, Hrodo sieht vor allem Handelschancen – Beide treffen sich am Limes, aber aus verschiedenen Gründen.
+  - ✗ Beide sehen den Limes vor allem als Hindernis für ihre Geschäfte – Marcus ist Offizier und will die Grenze sichern.
+  - ✗ Marcus sieht Handelschancen, Hrodo sieht Schutz und Kontrolle – Die Rollen sind vertauscht: Der Offizier kontrolliert, der Händler verkauft.
+- Lösung: Marcus sieht Schutz und Kontrolle, Hrodo sieht vor allem Handelschancen
+- Erklärung: Wer an der Grenze lebt, sieht sie je nach Rolle anders: als Schutz, Kontrolle oder Markt.
 - Link: [../?via=tutor#limes-brief](../?via=tutor#limes-brief)
 
 ### Aufgabe limes-waren
 
-- Aufgabe: Was wurde über den Limes gehandelt? Wähle alle richtigen Antworten.
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wein aus dem Süden – Römischer Wein war bei Germanen begehrt.
-  - ✓ Felle – Felle kamen aus dem Norden.
-  - ✓ Bernstein – Bernstein von der Ostsee war bei Römern begehrt.
-  - ✗ Kartoffeln – Kartoffeln kamen erst viel später aus Amerika nach Europa.
-- Lösung: Wein aus dem Süden; Felle; Bernstein
-- Erklärung: Gehandelt wurde, was der andere nicht hatte. Kartoffeln gab es in Europa noch nicht.
+- Aufgabe: Ordne jede Ware ihrer Herkunft und ihrem Weg über den Limes zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Wein – kam aus den römischen Provinzen und war bei Germanen begehrt; Felle – kamen aus dem Norden und wurden an Römer verkauft; Bernstein – kam von der Ostsee und war bei Römern begehrt
+- Erklärung: Gehandelt wurde, was der andere nicht hatte: Römisches ging nach Norden, Nördliches nach Süden.
 - Link: [../?via=tutor#limes-waren](../?via=tutor#limes-waren)
 
 ### Aufgabe limes-laenge
@@ -125,8 +120,12 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 
 ### Aufgabe limes-nur-kampf
 
-- Aufgabe: Am Limes gab es nur Kämpfe zwischen Römern und Germanen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Es gab auch Handel, Alltag und Soldaten aus germanischen Völkern im römischen Heer.
+- Aufgabe: Hrodo bringt römische Münzen in sein germanisches Dorf. Was zeigt das über die Grenze?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Grenze trennte, verband aber beide Seiten durch Handel – Münzen und Waren überquerten den Limes.
+  - ✗ Hrodo war römischer Soldat und kehrte nach Hause zurück – Hrodo ist ein germanischer Händler.
+  - ✗ Das germanische Dorf gehörte zum Römischen Reich – Das Dorf lag jenseits der Grenze.
+- Lösung: Die Grenze trennte, verband aber beide Seiten durch Handel
+- Erklärung: Am Limes mischten sich Kampf, Handel und Alltag.
 - Link: [../?via=tutor#limes-nur-kampf](../?via=tutor#limes-nur-kampf)

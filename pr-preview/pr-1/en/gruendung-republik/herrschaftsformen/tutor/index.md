@@ -96,17 +96,21 @@ Rome went through several forms. According to tradition, kings ruled first, unti
 - Task: Athens about 430 BC is called a democracy. Yet women and slaves could not vote. How does that fit?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The citizens decided themselves, but only part of the people counted as citizens. – That is how it was: many decided, but not everyone was a citizen.
-  - ✗ Athens was really a monarchy. – Athens had no king. The citizens voted in the assembly.
-  - ✗ Women and slaves secretly had a say. – They were excluded from voting.
-- Solution: The citizens decided themselves, but only part of the people counted as citizens.
+  - ✓ The citizens decided themselves, but only part of the people were citizens – That is how it was: many decided, but not everyone was a citizen.
+  - ✗ Only the richest men could vote, so it was really an aristocracy – All citizens, also poorer ones, voted in the assembly.
+  - ✗ Democracy means all inhabitants vote, and Athens used the word differently – Democracy means that the citizens decide. Rules said who was a citizen.
+- Solution: The citizens decided themselves, but only part of the people were citizens
 - Explanation: Democracy there meant: many citizens decide. Rules said who was a citizen, and these rules excluded many.
 - Link: [../?via=tutor#athen-demokratie](../?via=tutor#athen-demokratie)
 
 ### Exercise aristokratie-einer
 
-- Task: In an aristocracy one person rules.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: That is a monarchy. In an aristocracy a few noble families rule.
+- Task: In a city five noble families decide everything. The other inhabitants may not have a say. Which form of government is this?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Aristocracy – A few nobles rule.
+  - ✗ Monarchy – In a monarchy one person rules, not several families.
+  - ✗ Democracy – In a democracy many citizens decide themselves.
+- Solution: Aristocracy
+- Explanation: The number of those who decide gives the form: one, a few or many.
 - Link: [../?via=tutor#aristokratie-einer](../?via=tutor#aristokratie-einer)

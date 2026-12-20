@@ -98,10 +98,10 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 - Aufgabe: Was wollte Augustus mit der Münze zeigen, auf der ein Krokodil liegt? Das Krokodil steht für Ägypten.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hatte Ägypten besiegt, und alle, die mit der Münze zahlten, sollten das sehen. – Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.
-  - ✗ Er züchtete Krokodile für Rom. – Das Tier ist ein Zeichen für das Land Ägypten.
-  - ✗ Er wollte mit Ägypten Handel treiben. – Die Umschrift sagt: Ägypten wurde erobert.
-- Lösung: Er hatte Ägypten besiegt, und alle, die mit der Münze zahlten, sollten das sehen.
+  - ✓ Er feierte den Sieg über Ägypten, das nun unter römischer Herrschaft stand – Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.
+  - ✗ Er warb für den Handel mit Ägypten, dem wichtigen Getreideland Roms – Die Umschrift sagt: Ägypten wurde erobert.
+  - ✗ Er erinnerte an Caesars Bündnis mit Ägypten und seiner Königin – Octavian besiegte Antonius und Kleopatra. Das Bild feiert diesen Sieg.
+- Lösung: Er feierte den Sieg über Ägypten, das nun unter römischer Herrschaft stand
 - Erklärung: Münzen waren auch Werbung für den Herrscher: Sie zeigen, wie er gesehen werden wollte.
 - Link: [../?via=tutor#muenze-zweck](../?via=tutor#muenze-zweck)
 
@@ -110,10 +110,10 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 - Aufgabe: Augustus schreibt, er habe nicht mehr Amtsgewalt gehabt als die anderen. Warum darf man das nicht einfach glauben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er schrieb über sich selbst und wollte gut dastehen. Heer und Geld lagen in seiner Hand. – Wer über sich selbst schreibt, wählt aus. Das Schaubild zeigt, wer das Heer führte.
-  - ✗ Der Text wurde erst 1000 Jahre später geschrieben. – Er entstand zu Lebzeiten des Augustus.
-  - ✗ Augustus konnte nicht schreiben. – Er war gebildet. Das Problem ist seine Absicht.
-- Lösung: Er schrieb über sich selbst und wollte gut dastehen. Heer und Geld lagen in seiner Hand.
+  - ✓ Er schrieb über sich selbst und wollte gut dastehen, und Heer und Geld lagen in seiner Hand – Wer über sich selbst schreibt, wählt aus. Das Schaubild zeigt, wer das Heer führte.
+  - ✗ Der Text entstand erst lange nach seinem Tod und stammt von seinen politischen Gegnern – Er entstand zu Lebzeiten des Augustus, in seinem Auftrag.
+  - ✗ Augustus schrieb nur über das Heer, aber nichts über Senat und Volk seiner Zeit – Er nennt gerade Senat und Volk, denen er die Macht zurückgegeben haben will.
+- Lösung: Er schrieb über sich selbst und wollte gut dastehen, und Heer und Geld lagen in seiner Hand
 - Erklärung: Eine Quelle sagt auch dann etwas, wenn sie nicht ganz stimmt: Sie zeigt, wie der Schreiber gesehen werden wollte.
 - Link: [../?via=tutor#augustus-bericht](../?via=tutor#augustus-bericht)
 
@@ -146,8 +146,12 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 
 ### Aufgabe augustus-koenig
 
-- Aufgabe: Augustus nannte sich König.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Er nannte sich Princeps, „erster Bürger“. Das Wort König war in Rom verhasst.
+- Aufgabe: Warum nannte sich Augustus nicht König, sondern „erster Bürger“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das Wort König war in Rom verhasst, und er wollte als Bürger unter Bürgern gelten – So ließ er Senat und Ämter bestehen und herrschte doch allein.
+  - ✗ Der Senat hatte ihm den Königstitel verboten, und er gehorchte – Der Senat gab ihm Ehrentitel. Er selbst wählte die Form seiner Herrschaft.
+  - ✗ Ein König hätte weniger Macht gehabt als ein Princeps – Seine Macht war faktisch größer als die eines Königs der Frühzeit.
+- Lösung: Das Wort König war in Rom verhasst, und er wollte als Bürger unter Bürgern gelten
+- Erklärung: Augustus verbarg seine Alleinherrschaft hinter den Formen der Republik.
 - Link: [../?via=tutor#augustus-koenig](../?via=tutor#augustus-koenig)

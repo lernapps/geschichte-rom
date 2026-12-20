@@ -87,22 +87,26 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 
 ### Exercise wer-familia
 
-- Task: Who belonged to the Roman familia?
+- Task: Gaius lists his familia: himself, Fabia, Marcia and Lucius. Whom does he also count, in the Roman sense?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Parents, children and the slaves of the house – That is right. The slaves counted as part of the house.
-  - ✗ Only father, mother and children – That is our idea of a family. In Rome the slaves belonged too.
-  - ✗ All neighbours in the street – Neighbours did not belong to the house.
-- Solution: Parents, children and the slaves of the house
-- Explanation: The word familia means the whole household under the father's power.
+  - ✓ Also Philon and the other slaves of the house – Right: everyone who lived in the house under the father's power belonged to the familia.
+  - ✗ Only relatives who live under his roof – That matches our word family. The Roman familia was wider.
+  - ✗ All free men who live in his street – Neighbours did not belong to the pater familias's house.
+- Solution: Also Philon and the other slaves of the house
+- Explanation: The familia means the household under the father's power, including slaves.
 - Link: [../?via=tutor#wer-familia](../?via=tutor#wer-familia)
 
 ### Exercise macht-vater
 
-- Task: The power of the pater familias ended when his sons were grown up.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: His power lasted until his death, also over grown-up sons.
+- Task: Lucius is now 30, a soldier and married. His father Gaius is still alive. Who still has power over him in the family?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ His father, because his power ends only at his death – Right: the pater familias's power did not depend on his sons' age.
+  - ✗ Nobody, because at 30 he is free and of age – In Rome there was no age at which the father's power ended.
+  - ✗ His wife, because she now runs the household – Women ran the household but had no legal power over their husbands.
+- Solution: His father, because his power ends only at his death
+- Explanation: The pater familias's power lasted until his death, even over grown-up sons.
 - Link: [../?via=tutor#macht-vater](../?via=tutor#macht-vater)
 
 ### Exercise urteil-belege
@@ -113,7 +117,8 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
   - ✓ The assembly elected the consuls. – So the citizens had a voice.
   - ✓ The plebeians gained tribunes and the consulship. – Their say grew.
   - ✓ Women and slaves could not vote. – That shows the limits of having a say.
-  - ✗ A king decided everything alone. – That held only in the time of the kings, not in the republic.
+  - ✗ The senators appointed the consuls for life. – Consuls were elected and stayed in office only one year.
+  - ✗ Plebeians could never hold office in the republic. – They won access to offices, at last to the consulship.
 - Solution: The assembly elected the consuls.; The plebeians gained tribunes and the consulship.; Women and slaves could not vote.
 - Explanation: Evidence shows who could have a say and who could not.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -124,8 +129,8 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded. – It names change and limit.
-  - ✗ All people in Rome had an equal say. – That is wrong: many were excluded.
-  - ✗ Nothing changed in the republic. – The plebeians gained rights.
+  - ✗ From the start all citizens decided equally, and the plebeians had to win nothing because nobody was excluded. – That does not fit: patricians held the offices for long, and many people were excluded.
+  - ✗ The republic stayed unchanged throughout, because the patricians never had to share power with the plebeians. – The plebeians gained tribunes, laws and the consulship.
 - Solution: At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded.
 - Explanation: A good judgement says what changed and who was still missing.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

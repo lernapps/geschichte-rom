@@ -81,13 +81,13 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 
 ### Exercise erbe-ort
 
-- Task: Which place name goes back to a Roman word?
+- Task: The Latin word “colonia” meant “settlement of Roman citizens”. Which present-day place name goes back to it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Cologne (Colonia) – Colonia means a settlement of Roman citizens.
-  - ✗ Berlin – Berlin arose only in the Middle Ages.
-  - ✗ Hamburg – Hamburg lies north of the limes and has a different origin.
-- Solution: Cologne (Colonia)
+  - ✓ Cologne – The Romans called Cologne Colonia.
+  - ✗ Kiel – Kiel lies far north of the limes and has another origin.
+  - ✗ Karlsruhe – Karlsruhe was newly founded in 1715 and named after Margrave Karl Wilhelm.
+- Solution: Cologne
 - Explanation: Places on the Rhine and the Danube were Roman. Their names often still sound Latin.
 - Link: [../?via=tutor#erbe-ort](../?via=tutor#erbe-ort)
 
@@ -99,17 +99,21 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
   - ✓ Words like street and wall – They come from Latin.
   - ✓ The month names July and August – They recall Caesar and Augustus.
   - ✓ Ideas of Roman law – They live on in many laws.
-  - ✗ The Athenian assembly in its old form – That is a legacy of the Greeks, and today all adults vote.
+  - ✗ Democracy as rule by the citizens – The idea comes from Athens. Rome was a republic with senate and consuls.
 - Solution: Words like street and wall; The month names July and August; Ideas of Roman law
 - Explanation: The Romans' legacy is in language, names, law and buildings.
 - Link: [../?via=tutor#erbe-gebiete](../?via=tutor#erbe-gebiete)
 
 ### Exercise erbe-demokratie
 
-- Task: We have democracy, in which citizens decide themselves, from the Romans.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: The idea of democracy comes from Athens. From Rome we have more terms like republic and senate, and much law.
+- Task: Where does the idea come from that citizens decide themselves in an assembly?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ From Athens, where the citizens voted in the assembly – The word democracy comes from there too.
+  - ✗ From Rome, where the plebeians replaced the senate – The senate remained in Rome. Rome was a republic with senate and consuls.
+  - ✗ From Egypt, where the pharaoh asked the people for advice – The pharaoh ruled as one person. Egypt was a monarchy.
+- Solution: From Athens, where the citizens voted in the assembly
+- Explanation: Democracy comes from Athens. From Rome we have terms like republic and senate and much law.
 - Link: [../?via=tutor#erbe-demokratie](../?via=tutor#erbe-demokratie)
 
 ### Exercise urteil-erbe-belege
@@ -120,7 +124,7 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
   - ✓ Roman cities like Cologne and Trier still exist. – That shows lasting traces.
   - ✓ Latin became the language of administration and many words stayed. – So Rome changed language.
   - ✓ Tacitus saw subjection in Roman education as well. – The change had two sides.
-  - ✗ The provinces stayed completely unchanged. – Roads, towns and language changed.
+  - ✗ With the end of the Western empire in 476 everything Roman vanished. – Words, places and law lasted.
 - Solution: Roman cities like Cologne and Trier still exist.; Latin became the language of administration and many words stayed.; Tacitus saw subjection in Roman education as well.
 - Explanation: Evidence shows change and duration.
 - Link: [../?via=tutor#urteil-erbe-belege](../?via=tutor#urteil-erbe-belege)
@@ -131,8 +135,8 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Rome changed language, cities and law in the provinces but also brought subjection. Much of it remains today. – It names effect, other side and lasting result.
-  - ✗ Rome changed the provinces only to their advantage. – That overlooks the subjection.
-  - ✗ Nothing remains of Rome. – Words, places and law still exist.
+  - ✗ Rome changed the provinces only to their advantage, because all people there were treated equally and benefited. – That overlooks the subjection that Tacitus describes.
+  - ✗ Rome changed only how cities looked; language and law stayed as before in the provinces. – Latin and Roman law shaped the provinces.
 - Solution: Rome changed language, cities and law in the provinces but also brought subjection. Much of it remains today.
 - Explanation: A good judgement shows what Rome changed, who it affected and what remains. How the empire fell and what came of it you learn in other explainers.
 - Link: [../?via=tutor#urteil-erbe](../?via=tutor#urteil-erbe)

@@ -97,19 +97,23 @@ Source card: Tacitus on Britain:
 - Task: How does Tacitus judge that the Britons took over baths and dinners?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He says the Britons took it for education, but it belonged to their subjection. – Tacitus sees the other side of romanisation.
-  - ✗ He praises that the Britons were at last civilised. – On the contrary, he mocks the “education”.
-  - ✗ He writes that the Britons refused everything Roman. – He writes that they took it over gradually.
-- Solution: He says the Britons took it for education, but it belonged to their subjection.
+  - ✓ He says the Britons took it for education, but it belonged to their subjection – Tacitus sees the other side of romanisation.
+  - ✗ He praises that the Britons were at last civilised by baths and dinners – On the contrary, he mocks the “education”.
+  - ✗ He writes that the Britons fought and refused everything Roman from the start – He writes that they took it over gradually.
+- Solution: He says the Britons took it for education, but it belonged to their subjection
 - Explanation: Romanisation had two sides: new things for the local people, but also subjection.
 - Link: [../?via=tutor#tacitus-sicht](../?via=tutor#tacitus-sicht)
 
 ### Exercise alle-roemer
 
-- Task: As soon as Rome had conquered an area, all people there became Roman citizens at once.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Citizenship came step by step, often through army service. Only from 212 did almost all free people in the empire have it.
+- Task: A young man from Gaul wants to become a Roman citizen. Which way was usual then?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He served many years in the Roman army and often received citizenship afterwards – Citizenship came step by step, often through army service.
+  - ✗ He received it at once, because Rome had conquered his land – Conquest did not make anyone a citizen automatically.
+  - ✗ He moved to Rome and bought a high state office there – Offices were not the usual way to citizenship.
+- Solution: He served many years in the Roman army and often received citizenship afterwards
+- Explanation: Only from 212 did almost all free people in the empire have citizenship. Before, it came step by step.
 - Link: [../?via=tutor#alle-roemer](../?via=tutor#alle-roemer)
 
 ### Exercise roemische-staedte

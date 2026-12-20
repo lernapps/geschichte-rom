@@ -92,10 +92,10 @@ With such actions the plebeians gained more and more: they elected **tribunes of
 - Task: How, according to tradition, did the plebeians push through their demands?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Together they refused to work and to serve in the army. – Without them Rome stood still. That put pressure on the patricians.
-  - ✗ They overthrew the king and declared the republic. – The time of the kings had ended before. The plebeians' struggle took place in the republic.
-  - ✗ The patricians gave them all rights as a gift. – The rights came step by step and after pressure.
-- Solution: Together they refused to work and to serve in the army.
+  - ✓ Together they refused to work and to serve in the army – Without them Rome stood still. That put pressure on the patricians.
+  - ✗ They offered the patricians money so that they would give up offices – The sources tell of a walk-out, not of buying.
+  - ✗ They elected consuls of their own and ignored the senate – First they received tribunes. The consulship came much later.
+- Solution: Together they refused to work and to serve in the army
 - Explanation: The plebeians mattered for Rome, especially as soldiers. That is why their strike could achieve something.
 - Link: [../?via=tutor#plebejer-druck](../?via=tutor#plebejer-druck)
 
@@ -105,9 +105,9 @@ With such actions the plebeians gained more and more: they elected **tribunes of
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Tribunes of their own with a veto – They protected the plebeians and stopped decisions.
-  - ✓ Written laws that everyone could read – So judges could no longer bend the law at will.
+  - ✓ Written laws for everyone – So judges could no longer bend the law at will.
   - ✓ Access to the office of consul – Later one consul could be a plebeian.
-  - ✗ The vote for women – Women could not vote in Rome, not even in the republic.
-- Solution: Tribunes of their own with a veto; Written laws that everyone could read; Access to the office of consul
-- Explanation: The plebeians won protection, legal certainty and access to offices. Women and slaves stayed excluded.
+  - ✗ The right to dissolve the senate – The senate remained. The plebeians won protection and offices, not its dissolution.
+- Solution: Tribunes of their own with a veto; Written laws for everyone; Access to the office of consul
+- Explanation: The plebeians won protection, legal certainty and access to offices.
 - Link: [../?via=tutor#plebejer-rechte](../?via=tutor#plebejer-rechte)

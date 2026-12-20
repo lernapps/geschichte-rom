@@ -90,13 +90,13 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 
 ### Aufgabe plinius-vorgehen
 
-- Aufgabe: Was zeigt der Brief des Plinius über das Vorgehen gegen Christen?
+- Aufgabe: Plinius fragt den Kaiser, wie er mit Christen umgehen soll. Was zeigt das über die Lage der Christen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer bei seinem Glauben blieb, wurde bestraft. – Plinius ließ Standhafte abführen.
-  - ✗ Christen waren in Rom beliebt und frei. – Der Brief zeigt Verhöre und Strafen.
-  - ✗ Der Kaiser verbot jede Frage nach dem Glauben. – Plinius fragte gerade nach dem Glauben.
-- Lösung: Wer bei seinem Glauben blieb, wurde bestraft.
+  - ✓ Es gab keine feste Regel, und Statthalter entschieden im Einzelfall – Wer bei seinem Glauben blieb, konnte bestraft werden.
+  - ✗ Das Christentum war erlaubt und stand unter dem Schutz des Kaisers – Plinius ließ Christen verhören und abführen.
+  - ✗ Der Kaiser hatte befohlen, alle Christen sofort zu verhaften – Plinius musste erst nachfragen, es gab keinen solchen Befehl.
+- Lösung: Es gab keine feste Regel, und Statthalter entschieden im Einzelfall
 - Erklärung: Das Bekenntnis zum Christentum konnte bestraft werden. Der Brief zeigt die Sicht eines römischen Beamten.
 - Link: [../?via=tutor#plinius-vorgehen](../?via=tutor#plinius-vorgehen)
 
@@ -116,9 +116,9 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
   - ✓ Sie weigerten sich, den römischen Göttern zu opfern. – Das galt als Gefahr für den Frieden mit den Göttern.
   - ✓ Sie lehnten das Opfer für den Kaiser ab. – Das wirkte wie Ungehorsam gegen den Staat.
   - ✓ Über ihre Treffen gab es Gerüchte. – Wer nicht öffentlich feierte, wurde beargwöhnt.
-  - ✗ Sie wollten Rom erobern. – Dafür gibt es keinen Beleg.
+  - ✗ Sie weigerten sich, Steuern zu zahlen. – Dafür gibt es keinen Beleg. Es ging um Opfer und Gehorsam.
 - Lösung: Sie weigerten sich, den römischen Göttern zu opfern.; Sie lehnten das Opfer für den Kaiser ab.; Über ihre Treffen gab es Gerüchte.
-- Erklärung: Es ging um Religion und Gehorsam, nicht um einen Plan, Rom anzugreifen.
+- Erklärung: Es ging um Religion und Gehorsam, nicht um Steuern.
 - Link: [../?via=tutor#christen-verdacht](../?via=tutor#christen-verdacht)
 
 ### Aufgabe christen-jahre
@@ -134,8 +134,12 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 
 ### Aufgabe christen-313
 
-- Aufgabe: Im Jahr 313 wurde das Christentum Staatsreligion.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
+- Aufgabe: Welcher Satz beschreibt den Unterschied zwischen den Jahren 313 und 380 richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ 313 durften Christen frei glauben, 380 wurde das Christentum Staatsreligion – Aus Duldung wurde offizielle Vorrangstellung.
+  - ✗ 313 wurde das Christentum Staatsreligion, 380 erhielt es Religionsfreiheit – Die Reihenfolge ist vertauscht.
+  - ✗ 313 begann die letzte große Verfolgung, 380 endete sie durch Theodosius – Die große Verfolgung begann um 303 unter Diokletian.
+- Lösung: 313 durften Christen frei glauben, 380 wurde das Christentum Staatsreligion
 - Erklärung: 313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde es erst 380 unter Theodosius.
 - Link: [../?via=tutor#christen-313](../?via=tutor#christen-313)

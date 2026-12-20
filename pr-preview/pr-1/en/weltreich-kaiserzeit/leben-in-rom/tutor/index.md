@@ -101,10 +101,10 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Task: Juvenal writes that the people wish only for “bread and games”. What does he mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people are content with food and entertainment and no longer care about politics. – That is mockery of the people of the imperial age.
-  - ✗ The people demand that there be bakeries. – It is about gifts from above, not about bakeries.
-  - ✗ The people want to go to war. – Juvenal says the opposite: they hold back.
-- Solution: The people are content with food and entertainment and no longer care about politics.
+  - ✓ The people can be kept quiet with food and entertainment and no longer have a say – That is mockery of the people of the imperial age.
+  - ✗ The people demand bakeries and theatres from the emperor in protest – It is about gifts from above, not about protests.
+  - ✗ The people think food and games more important than any war and praise the emperor – Juvenal mocks. He does not praise.
+- Solution: The people can be kept quiet with food and entertainment and no longer have a say
 - Explanation: The poet exaggerates, but he shows: the emperor bought contentment with grain and games.
 - Link: [../?via=tutor#juvenal-brot](../?via=tutor#juvenal-brot)
 
@@ -116,17 +116,21 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
   - ✓ To wash and bathe – Flats had hardly any baths.
   - ✓ To do sport – There were courtyards and rooms for it.
   - ✓ To meet friends and talk – The baths were a meeting place.
-  - ✗ To pass laws – Laws were passed in assemblies, not in the baths.
+  - ✗ To fetch drinking water for the household – Water was fetched at the fountain in the street.
 - Solution: To wash and bathe; To do sport; To meet friends and talk
 - Explanation: The baths were bathhouse, sports ground and meeting place in one.
 - Link: [../?via=tutor#thermen](../?via=tutor#thermen)
 
 ### Exercise wasser-wohnung
 
-- Task: In most flats of an insula water ran from a tap.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: There was hardly any running water. The residents fetched it from the fountain in the street.
+- Task: Where did most residents of an insula get their water?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ From the fountain in the street – There was hardly any running water in the flats.
+  - ✗ From pipes in the stairwell – Water pipes did not lead to the floors.
+  - ✗ From the courtyard as with rich families – Insulae had no courtyard with water of their own.
+- Solution: From the fountain in the street
+- Explanation: Water was fetched in the street. Only the rich had water in their own house.
 - Link: [../?via=tutor#wasser-wohnung](../?via=tutor#wasser-wohnung)
 
 ### Exercise urteil-weltreich-belege
@@ -137,7 +141,7 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
   - ✓ Rome conquered Carthage, Greece and Gaul. – That is how the empire grew.
   - ✓ Rich Romans bought land and slaves, farmers grew poor. – That shows what success set off in Rome.
   - ✓ Professional armies followed their generals, and Augustus became princeps. – The republic became an empire.
-  - ✗ Rome stayed a small city on the Tiber. – Rome became a city of about a million.
+  - ✗ The loot of the conquests benefited all citizens equally. – The rich gained much, poor farmers lost.
 - Solution: Rome conquered Carthage, Greece and Gaul.; Rich Romans bought land and slaves, farmers grew poor.; Professional armies followed their generals, and Augustus became princeps.
 - Explanation: Evidence shows the growth of the empire and its results for the city.
 - Link: [../?via=tutor#urteil-weltreich-belege](../?via=tutor#urteil-weltreich-belege)
@@ -148,8 +152,8 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The conquests made Rome rich and large but brought quarrels, civil war and in the end rule by one man. – It names gain and price.
-  - ✗ The conquests were only good for everyone in Rome. – Poor farmers and slaves suffered.
-  - ✗ The conquests did not change Rome. – They changed politics, army and everyday life.
+  - ✗ The conquests were a gain for everyone in Rome, because they brought wealth and peace to every citizen. – Poor farmers and slaves suffered.
+  - ✗ The conquests changed only the borders; in Rome itself politics and army stayed unchanged. – They changed politics, army and everyday life.
 - Solution: The conquests made Rome rich and large but brought quarrels, civil war and in the end rule by one man.
 - Explanation: A good judgement weighs up: what did Rome gain, and what did it cost?
 - Link: [../?via=tutor#urteil-weltreich](../?via=tutor#urteil-weltreich)

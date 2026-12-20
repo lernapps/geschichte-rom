@@ -99,10 +99,10 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
 - Task: Why was a professional army dangerous for the republic?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The soldiers depended on their general, who promised them pay and land, and followed him even against the state. – Loyalty passed from the state to the general.
-  - ✗ Professional soldiers fought worse than farmers. – They were well trained. The problem was their loyalty.
-  - ✗ There was no more money for weapons. – The conquests brought a great deal of loot.
-- Solution: The soldiers depended on their general, who promised them pay and land, and followed him even against the state.
+  - ✓ The soldiers followed the general who promised them pay and land, even against the state – Loyalty passed from the state to the general.
+  - ✗ Professional soldiers were less trained than farmers and lost battles – They were well trained. The problem was their loyalty.
+  - ✗ Professional soldiers demanded so much pay that the state went bankrupt – The conquests brought much loot. Money was not the problem.
+- Solution: The soldiers followed the general who promised them pay and land, even against the state
 - Explanation: Whoever paid and provided for soldiers had their loyalty. That weakened the republic.
 - Link: [../?via=tutor#berufsheer-gefahr](../?via=tutor#berufsheer-gefahr)
 
@@ -114,15 +114,19 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
   - ✓ Huge estates farmed by slaves – Free farmers lost their work and land.
   - ✓ Soldiers who followed their general – Civil wars arose from that.
   - ✓ Quarrel over the sharing of land – The Gracchi and their opponents fought over it.
-  - ✗ The loss of all conquered areas – Rome kept its areas. The crisis arose from success.
+  - ✗ A lack of slaves, because Rome hardly fought wars any more – Rome fought many wars, and there were more slaves than ever.
 - Solution: Huge estates farmed by slaves; Soldiers who followed their general; Quarrel over the sharing of land
 - Explanation: The crisis grew from the results of success: wealth, slavery and powerful generals.
 - Link: [../?via=tutor#krise-ursachen](../?via=tutor#krise-ursachen)
 
 ### Exercise gracchen-ende
 
-- Task: Tiberius Gracchus and his brother Gaius died violently in the quarrel with their opponents.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Both died in the quarrel over their reforms. Politics in Rome became more dangerous.
+- Task: Why did Tiberius and Gaius Gracchus become opponents of many senators?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ They wanted to give state land to poor citizens, land that rich Romans used – Rich landowners would lose land and power.
+  - ✗ They wanted to abolish the senate and become kings themselves – There is no evidence of plans for kingship. It was about land.
+  - ✗ They demanded that Rome no longer be allowed to wage wars – Their reforms were about land, not about wars.
+- Solution: They wanted to give state land to poor citizens, land that rich Romans used
+- Explanation: The Gracchi attacked the interests of rich landowners. That is why they died in the quarrel.
 - Link: [../?via=tutor#gracchen-ende](../?via=tutor#gracchen-ende)

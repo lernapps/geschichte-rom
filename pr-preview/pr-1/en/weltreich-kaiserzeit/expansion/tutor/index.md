@@ -107,9 +107,9 @@ Why did Rome conquer so much? It was about loot and land, about honour for gener
 - Task: What often happened to people in defeated cities, for example in Corinth?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many were sold as slaves. – Prisoners of war became an important part of the slave market.
-  - ✗ All received citizenship at once. – Citizenship usually came much later and only for a few.
-  - ✗ They could govern their city as they wished. – Corinth was even destroyed.
-- Solution: Many were sold as slaves.
+  - ✓ Many were enslaved and sold on markets – Prisoners of war became an important part of the slave market.
+  - ✗ They received the vote and could vote in Rome – Citizenship usually came much later and only for a few.
+  - ✗ They kept their city and had to pay only taxes – Corinth was even destroyed.
+- Solution: Many were enslaved and sold on markets
 - Explanation: Conquest brought Rome loot, land and labour. For the defeated it often meant loss and slavery.
 - Link: [../?via=tutor#expansion-folge](../?via=tutor#expansion-folge)
