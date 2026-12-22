@@ -64,11 +64,13 @@ Quellenkärtchen: Polybios über Roms Ordnung:
 - Wann? | um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)
 - Für wen? | Für griechische Leser
 - Warum? | Er wollte seinen Lesern erklären, warum Rom so erfolgreich wurde.
-- Überrest oder Tradition? | Tradition: absichtlich für Leser geschrieben
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: absichtlich für Leser geschrieben
 
 ### Wer was in der Republik tat
 
-Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Unter dem Bild stehen die Pfeile als Sätze. Dort kommt auch der **Diktator** vor, ein Amt für Notzeiten. Zur Zeit von Gaius nutzte man dieses Amt in der alten Form nicht mehr. Deshalb ist der Pfeil zum Diktator durchgestrichen.
+Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Jeder Kasten ist eine Gruppe, ein Amt oder eine Versammlung. Farbe und Rand zeigen die Art. Die Pfeile stehen darunter als Sätze, auf breiten Bildschirmen auch zwischen den Kästen. Anklicken musst du nichts.
+
+Durchgestrichen ist, was es nicht mehr gab. Das betrifft den **Diktator**, ein Amt für Notzeiten: Zur Zeit von Gaius nutzte man es in der alten Form nicht mehr.
 
 Interaktiv: Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 600 Männern auf Lebenszeit berät die Konsuln. Früher ernannten die Konsuln in einer Notlage einen Diktator für höchstens sechs Monate. Seit etwa 200 v. Chr. geschah das nicht mehr.
 

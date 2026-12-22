@@ -60,7 +60,7 @@ Source card: speech of Tiberius Gracchus in Plutarch:
 - When? | Speech 133 BC, text about AD 100
 - For whom? | For readers in the Roman Empire
 - Why? | Plutarch wanted to show famous men as models or warnings.
-- Remains (unintentional) or tradition (intentional)? | Tradition (intentional): Plutarch wrote about 230 years later. The words may not be exactly those of the speech.
+- Remains (unintentional) or tradition (intentional)? | Tradition: Plutarch wrote about 230 years later. The words may not be exactly those of the speech.
 
 ### How victories became conflict
 

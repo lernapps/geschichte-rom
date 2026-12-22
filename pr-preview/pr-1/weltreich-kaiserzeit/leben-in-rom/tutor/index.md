@@ -76,7 +76,7 @@ Quellenkärtchen: Juvenal über Brot und Spiele:
 - Wann? | um 110 bis 130 n. Chr.
 - Für wen? | Für gebildete Leser in Rom
 - Warum? | Er spottet, weil das Volk sich mit Geschenken zufriedengibt und nicht mehr mitbestimmen will. Dabei übertreibt er.
-- Überrest oder Tradition? | Tradition: absichtlich für Leser geschrieben
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: absichtlich für Leser geschrieben
 
 ### Übung
 
@@ -102,7 +102,7 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 
 - Aufgabe: Die Zeichnung zeigt eine Insula. Was findet man an welcher Stelle? Ordne jeder Marke das Richtige zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: A – Läden; B – größere Wohnungen; C – kleine, heiße Zimmer; D – Wasserstelle
+- Lösung: 1 – Läden; 2 – größere Wohnungen; 3 – kleine, heiße Zimmer; 4 – Brunnen
 - Erklärung: Unten lagen Läden, darüber größere Wohnungen und ganz oben kleine, heiße Zimmer. Wasser holte man am Brunnen auf der Straße.
 - Link: [../?via=tutor#insula-teile](../?via=tutor#insula-teile)
 

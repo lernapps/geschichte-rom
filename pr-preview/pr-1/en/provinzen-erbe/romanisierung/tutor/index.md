@@ -49,7 +49,7 @@ Explain how the Romans shaped life in the provinces, including in present-day Ge
 
 When is this chapter set? The timeline shows it: in the imperial age. This is the name of the time when emperors ruled the Roman Empire. It began in 27 BC with Augustus. In the west it ended in AD 476.
 
-Interactive: Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
+Interactive: Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended.
 
 ### Marcus on the border
 
@@ -67,9 +67,9 @@ What can still be seen of the Roman towns today?
 
 Picture: Photo of a large dark city gate of stone blocks with two towers and several floors with round arches. Caption: The Porta Nigra in Trier, a Roman city gate from about 170. Roman buildings like this still stand in Germany today.
 
-How far did the Roman Empire reach, and where were Cologne and Trier? The map shows two points in time. Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes was built later east of the Rhine, between the Rhine and the Danube.
+How far did the Roman Empire reach, and where were Cologne and Trier? Compare the two points in time on the map: what is added in 117? Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes, a guarded border, was built later east of the Rhine, between the Rhine and the Danube.
 
-Interactive: Map of the Roman Empire in two stages. 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine.
+Interactive: Map of the Roman Empire in two stages. AD 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. AD 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine.
 
 - **Romanisation**: People in conquered areas take over Roman language, buildings, law and way of life.
 
@@ -88,7 +88,7 @@ Source card: Tacitus on Britain:
 - When? | about 98
 - For whom? | For Roman readers
 - Why? | He wants to praise Agricola. In doing so he also criticises Roman rule.
-- Remains (unintentional) or tradition (intentional)? | Intentional: written on purpose. We hear only the Roman here, not the Britons.
+- Remains (unintentional) or tradition (intentional)? | Tradition: written on purpose. We hear only the Roman here, not the Britons.
 
 ### Practice
 

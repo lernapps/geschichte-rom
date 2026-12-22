@@ -49,7 +49,9 @@ Tell the legend of Romulus and Remus and explain why it is not a safe history.
 
 The whole chapter is about this question. But first there is another one: When did Rome exist at all?
 
-The timeline answers it. Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
+The timeline answers it. At the top you see the great periods of history. The dark bar below shows when Rome existed. The close-up enlarges this time, and the list “Marked” explains its numbers. There is nothing to click.
+
+Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
 
 Interactive: Timeline of ancient times: Rome lasts from 753 BC (founding in the legend) to AD 476 (end of the Western Roman Empire). Marked are the start of the Republic in 509 BC and the end of the Western Roman Empire in AD 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
 
@@ -75,7 +77,7 @@ The Roman writer Titus Livius, in English called Livy, tells how a shepherd foun
 >
 > – Titus Livius, Ab urbe condita 1,4,6 (own translation), about 27 BC
 
-How safe is what Livy writes? The source card helps you to check.
+How safe is what Livy writes? The source card helps you to check. It is a table: questions about the source on the left, answers on the right.
 
 The last line asks what kind of source it is. **Remains** were left over by chance. A **tradition** was written down on purpose so that others learn about it.
 
@@ -87,6 +89,8 @@ Source card: Livy on the founding of Rome:
 - For whom? | For educated Romans who could read.
 - Why? | He wanted to record what the Romans had achieved and show what made Rome great.
 - Remains (unintentional) or tradition (intentional)? | Tradition: Livy wrote down on purpose what people told. He was not there.
+
+Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
 
 Livy lived about 700 years after 753 BC. So he could not have seen himself what he tells. In his book the twins are even sons of the war god Mars.
 

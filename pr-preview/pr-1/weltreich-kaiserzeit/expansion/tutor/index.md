@@ -49,7 +49,7 @@ Beschreiben, wie aus der Stadt Rom ein Weltreich wurde, und die Etappen auf eine
 
 Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: Es beginnt mit dem Kampf gegen Karthago und endet, als das Reich am größten war.
 
-Interaktiv: Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
+Interaktiv: Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr.
 
 ### Philons Großvater
 
@@ -57,17 +57,19 @@ Interaktiv: Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel vo
 
 ### Die Karte wächst
 
-Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es fast ganz Italien.
+Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum, **Latium**. Bis 264 v. Chr. unterwarf es fast ganz Italien südlich des Po-Tals.
 
-Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) dazu.
+Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) und auch **Norditalien** dazu.
 
 146 v. Chr. zerstörte Rom Karthago, weil viele Römer fürchteten, die Stadt könnte wieder stark werden. Aus dem Land um Karthago wurde die Provinz **Africa** (heute vor allem Tunesien).
 
 Im selben Jahr nahm Rom Makedonien und Griechenland. Griechische Städte hatten sich gegen Rom gestellt. Um sie zu bestrafen und andere abzuschrecken, zerstörten die Römer die Stadt Korinth.
 
-Später folgten Gallien (etwa das heutige Frankreich) und Länder im Osten, zum Beispiel **Kleinasien** (heute vor allem die Türkei). 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
+Später folgten **Südgallien** und dann durch Caesar das übrige **Gallien** (etwa das heutige Frankreich). Im Osten kamen **Kleinasien** (heute vor allem die Türkei) und **Syrien** dazu. 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
 
-Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Schalte die Stände um: Was neu ist, hat einen dicken Rand. Unter der Karte steht, was sich ändert.
+Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
+
+Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Jedes Gebiet hat eine Farbe mit Muster, die Liste darunter nennt die Namen. Punkte sind Orte. Auf schmalen Bildschirmen stehen in der Karte Buchstaben, die auch in der Liste stehen. Mit den Knöpfen über der Karte wechselst du den Zeitpunkt: Was neu ist, hat einen dicken Rand. Unter der Karte steht ein Satz dazu.
 
 Interaktiv: Karte des Römischen Reiches in vier Ständen. Um 500 v. Chr.: Rom mit Latium. 264 v. Chr.: ganz Italien südlich des Po-Tals. 146 v. Chr.: dazu Norditalien, Sizilien, Sardinien, Hispanien, Africa um Karthago, Makedonien und Griechenland. 44 v. Chr.: dazu Südgallien, Gallien, Kleinasien und Syrien.
 

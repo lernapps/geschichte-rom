@@ -76,7 +76,7 @@ Source card: Juvenal on bread and games:
 - When? | about AD 110 to 130
 - For whom? | For educated readers in Rome
 - Why? | He mocks because the people are content with gifts and no longer want a say. In doing so he exaggerates.
-- Remains (unintentional) or tradition (intentional)? | Tradition (intentional): written on purpose for readers
+- Remains (unintentional) or tradition (intentional)? | Tradition: written on purpose for readers
 
 ### Practice
 
@@ -102,7 +102,7 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 
 - Task: The drawing shows an insula. What is found where? Match each marker to the right thing.
 - Answer format: match each item on the left with one on the right
-- Solution: A – Shops; B – larger flats; C – small, hot rooms; D – water source
+- Solution: 1 – Shops; 2 – larger flats; 3 – small, hot rooms; 4 – fountain
 - Explanation: Shops lay at the bottom, larger flats above them and small, hot rooms right at the top. Water was fetched at the fountain in the street.
 - Link: [../?via=tutor#insula-teile](../?via=tutor#insula-teile)
 

@@ -68,7 +68,9 @@ Source card: Polybius on Rome's order:
 
 ### Who did what in the republic
 
-Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Below the picture, the arrows are written as sentences. There you also find the **dictator**, an office for emergencies. In the time of Gaius this office was no longer used in its old form. That is why the arrow to the dictator is crossed out.
+Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Each box is a group, an office or an assembly. Colour and border show which. The arrows are written as sentences below, on wide screens they also run between the boxes. There is nothing to click.
+
+Crossed out is what no longer happened. This concerns the **dictator**, an office for emergencies: in the time of Gaius it was no longer used in its old form.
 
 Interactive: Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 600 men for life advises the consuls. In the past the consuls appointed a dictator for six months at most in an emergency. From about 200 BC this no longer happened.
 

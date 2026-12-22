@@ -66,7 +66,7 @@ Quellenkärtchen: Der Tatenbericht des Augustus:
 - Wann? | um 14 n. Chr., kurz vor seinem Tod
 - Für wen? | Für alle Römer, die ihn lesen sollten
 - Warum? | Die Römer sollten ihn für den gerechten Retter der Republik halten.
-- Überrest oder Tradition? | Tradition: absichtlich für die Nachwelt geschrieben
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: absichtlich für die Nachwelt geschrieben
 
 Auch auf Münzen zeigte sich Augustus, als er noch Octavian hieß. Was sollten die Menschen dort sehen?
 
@@ -81,7 +81,7 @@ Quellenkärtchen: Die Münze mit dem Krokodil:
 - Wann? | 28 v. Chr.
 - Für wen? | Für alle, die damit bezahlten
 - Warum? | Octavian wollte seinen Sieg über Ägypten feiern.
-- Überrest oder Tradition? | Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt.
 
 ### Vom Diktator zum Princeps
 
@@ -93,9 +93,11 @@ Quellenkärtchen: Die Münze mit dem Krokodil:
 
 Viele Römer nahmen das hin, denn sie waren die Bürgerkriege leid. Unter Augustus erlebten sie eine lange Zeit des Friedens, die „Pax Augusta“.
 
-Wer hatte nun welche Aufgabe, und wer hatte die Macht? Das zeigt das Schaubild. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
+Wer hatte nun welche Aufgabe, und wer hatte die Macht? Suche im Schaubild, wer das Heer befehligt. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
 
-Am Pfeil von den Bürgern zu den Beamten steht „14 n. Chr.“. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
+Ein Satz ist durchgestrichen. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
+
+Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
 
 Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Heer. Der Senat berät den Princeps und wählt die Beamten. Die Bürger wählten die Beamten früher selbst, seit 14 n. Chr. nicht mehr.
 

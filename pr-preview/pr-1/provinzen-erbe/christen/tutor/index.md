@@ -62,7 +62,7 @@ Quellenkärtchen: Der Brief des Plinius:
 - Wann? | um 112
 - Für wen? | Für Kaiser Trajan
 - Warum? | Er war unsicher und wollte wissen, wie er vorgehen sollte.
-- Überrest oder Tradition? | Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen.
 
 ### Von der Verfolgung zur Staatsreligion
 
@@ -79,6 +79,8 @@ Quellenkärtchen: Der Brief des Plinius:
 **Warum es trotzdem mehr wurden:** Jeder konnte Christ werden, auch Frauen und Sklaven. Die Christen halfen Armen und Kranken. Und ihr Glaube gab Hoffnung auf ein Leben nach dem Tod.
 
 **Die Wende:** 313 gewährte Kaiser Konstantin den Christen Religionsfreiheit: Sie durften nun offen ihren Glauben leben. Konstantin unterstützte sie auch. Er hoffte, ihr Gott werde ihm Siege schenken und seine Herrschaft sichern. 380 machte Kaiser Theodosius das Christentum zur **Staatsreligion**. Er war selbst Christ. Ein gemeinsamer Glaube sollte außerdem das Reich zusammenhalten und Streit beenden.
+
+**Abstand:** Wie viele Jahre zwischen zwei Ereignissen nach Christus liegen, rechnest du so: spätere Jahreszahl minus frühere.
 
 - **Staatsreligion**: Die Religion, die ein Staat zu seiner eigenen erklärt und fördert. Die Menschen sollen ihr folgen.
 

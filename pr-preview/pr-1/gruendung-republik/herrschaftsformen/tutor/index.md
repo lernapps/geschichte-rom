@@ -71,7 +71,7 @@ Rom wurde nacheinander auf verschiedene Arten regiert. Nach der Überlieferung, 
 
 509 v. Chr. vertrieben die Römer den letzten König. Dann begann die **Republik**: Die Bürger wählten Beamte, die den Staat nur für eine bestimmte Zeit führten. Die Republik sollte verhindern, dass einer allein herrscht. Trotzdem gewann später ein Mann so viel Macht: Seit 27 v. Chr. herrschte wieder ein Einzelner, der Kaiser.
 
-Man könnte denken: In einer Demokratie bestimmen alle mit. Athen zeigt, dass das nicht stimmen muss. Auch dort durften Frauen, Fremde und Sklaven nicht abstimmen.
+Man könnte denken: In einer Demokratie bestimmen alle mit. Athen zeigt, dass das nicht stimmen muss. Dort stimmten auch arme Bürger ab. Frauen, Fremde und Sklaven aber durften nicht abstimmen.
 
 - **Republik**: Ein Staat ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit im Amt waren.
 

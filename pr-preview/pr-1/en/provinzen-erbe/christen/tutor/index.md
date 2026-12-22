@@ -62,7 +62,7 @@ Source card: Pliny's letter:
 - When? | about 112
 - For whom? | For Emperor Trajan
 - Why? | He was unsure and wanted to know how to proceed.
-- Remains (unintentional) or tradition (intentional)? | Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians.
+- Remains (unintentional) or tradition (intentional)? | Remains: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians.
 
 ### From persecution to state religion
 
@@ -79,6 +79,8 @@ Source card: Pliny's letter:
 **Why there were still more and more:** Anyone could become a Christian, women and slaves too. The Christians helped the poor and the sick. And their faith gave hope of a life after death.
 
 **The turning point:** In 313 Emperor Constantine granted the Christians freedom of religion: they could now live their faith openly. Constantine also supported them. He hoped that their God would give him victories and secure his rule. In 380 Emperor Theodosius made Christianity the **state religion**. He was a Christian himself. A shared faith was also meant to hold the empire together and end quarrels.
+
+**The gap:** to find how many years lie between two events AD, subtract the earlier year from the later one.
 
 - **State religion**: The religion that a state declares to be its own and supports. People are expected to follow it.
 

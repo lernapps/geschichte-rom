@@ -49,7 +49,7 @@ Erklären, wie die Römer das Leben in den Provinzen prägten, auch im heutigen 
 
 Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: in der Kaiserzeit. So heißt die Zeit, in der Kaiser das Römische Reich regierten. Sie begann 27 v. Chr. mit Augustus. Im Westen endete sie 476 n. Chr.
 
-Interaktiv: Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
+Interaktiv: Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich.
 
 ### Marcus an der Grenze
 
@@ -67,9 +67,9 @@ Was ist von den römischen Städten heute noch zu sehen?
 
 Bild: Foto eines großen dunklen Stadttores aus Steinquadern mit zwei Türmen und mehreren Stockwerken mit Rundbögen. Bildunterschrift: Die Porta Nigra in Trier, ein römisches Stadttor aus der Zeit um 170. Römische Bauten wie dieses stehen in Deutschland noch heute.
 
-Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Die Karte zeigt zwei Zeitpunkte. Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes entstand später rechts des Rheins, zwischen Rhein und Donau.
+Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Vergleiche auf der Karte die beiden Zeitpunkte: Was kommt 117 dazu? Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes, eine bewachte Grenze, entstand später rechts des Rheins, zwischen Rhein und Donau.
 
-Interaktiv: Karte des Römischen Reiches in zwei Ständen. 14: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins.
+Interaktiv: Karte des Römischen Reiches in zwei Ständen. 14 n. Chr.: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117 n. Chr.: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins.
 
 - **Romanisierung**: Die Menschen in eroberten Gebieten übernehmen römische Sprache, Bauten, Recht und Lebensweise.
 
@@ -88,7 +88,7 @@ Quellenkärtchen: Tacitus über Britannien:
 - Wann? | um 98
 - Für wen? | Für römische Leser
 - Warum? | Er will Agricola loben. Dabei kritisiert er auch die römische Herrschaft.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Britannier.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Britannier.
 
 ### Übung
 

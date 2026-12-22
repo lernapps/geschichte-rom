@@ -49,7 +49,9 @@ Die Sage von Romulus und Remus erzählen und erklären, warum sie kein sicherer 
 
 Um diese Frage geht es im ganzen Kapitel. Am Anfang steht eine andere: Wann gab es Rom überhaupt?
 
-Der Zeitstrahl beantwortet das. Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
+Der Zeitstrahl beantwortet das. Oben siehst du die großen Zeiten der Geschichte. Der dunkle Balken darunter zeigt, wann es Rom gab. Der Ausschnitt vergrößert diese Zeit, und die Liste „Eingetragen“ erklärt seine Nummern. Anklicken musst du nichts.
+
+Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
 
 Interaktiv: Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 n. Chr. (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
 
@@ -75,7 +77,7 @@ Der römische Schriftsteller Titus Livius erzählt, wie ein Hirte die Kinder fan
 >
 > – Titus Livius, Ab urbe condita 1,4,6 (eigene Übersetzung), um 27 v. Chr.
 
-Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen.
+Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen. Es ist eine Tabelle: links Fragen an die Quelle, rechts die Antworten.
 
 Die letzte Zeile fragt nach der Art der Quelle. Ein **Überrest** ist zufällig übrig geblieben. Eine **Tradition** wurde absichtlich aufgeschrieben, damit andere davon erfahren.
 
@@ -86,7 +88,9 @@ Quellenkärtchen: Livius über die Gründung Roms:
 - Wann? | Er schrieb ab etwa 27 v. Chr.
 - Für wen? | Für gebildete Römer, die lesen konnten.
 - Warum? | Er wollte festhalten, was die Römer geleistet hatten, und zeigen, was Rom groß machte.
-- Überrest oder Tradition? | Tradition: Livius hat absichtlich aufgeschrieben, was man sich erzählte. Er war nicht dabei.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: Livius hat absichtlich aufgeschrieben, was man sich erzählte. Er war nicht dabei.
+
+Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
 
 Livius lebte rund 700 Jahre nach 753 v. Chr. Er konnte also nicht selbst erlebt haben, was er erzählt. Bei ihm sind die Zwillinge sogar Söhne des Kriegsgottes Mars.
 

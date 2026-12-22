@@ -64,7 +64,7 @@ Source card: the birthday invitation:
 - When? | about 100
 - For whom? | Only for Lepidina, wife of the commander of Vindolanda
 - Why? | She wanted her friend to come to her birthday.
-- Remains (unintentional) or tradition (intentional)? | Unintentional: an everyday letter not meant for posterity. It survived in the damp soil.
+- Remains (unintentional) or tradition (intentional)? | Remains: an everyday letter not meant for posterity. It survived in the damp soil.
 
 ### A border where people met
 
@@ -78,9 +78,9 @@ How did the Romans guard the border? The photo shows a reconstructed tower.
 
 Picture: Photo of a wooden tower on a meadow with a fence of posts beside it. Caption: A reconstructed wooden watchtower on the Raetian limes near Rainau-Buch (Baden-Württemberg).
 
-Where did the limes run? On the map it is drawn as a narrow strip. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes.
+Where did the limes run? Find the narrow strip “Limes” on the map. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes. West of the Rhine lies Gaul, roughly today's France. South of the Danube, besides Raetia, lie Noricum and Pannonia, two more provinces.
 
-Interactive: Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese.
+Interactive: Map of the limes about AD 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Trier, Regensburg and Kalkriese.
 
 - **Limes**: The guarded border of the Roman Empire with watchtowers and forts.
 

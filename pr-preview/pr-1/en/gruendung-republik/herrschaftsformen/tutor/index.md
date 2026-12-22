@@ -71,7 +71,7 @@ Rome was ruled in different ways, one after the other. According to tradition, t
 
 In 509 BC the Romans drove out the last king. Then the **republic** began: the citizens elected officials who led the state only for a set time. The republic was meant to prevent one man from ruling alone. Yet later one man gained that much power: from 27 BC one person ruled again, the emperor.
 
-You might think that in a democracy everyone has a say. Athens shows that this need not be true. There, too, women, foreigners and slaves could not vote.
+You might think that in a democracy everyone has a say. Athens shows that this need not be true. There even poor citizens voted. But women, foreigners and slaves could not vote.
 
 - **Republic**: A state without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who were in office only for a set time.
 

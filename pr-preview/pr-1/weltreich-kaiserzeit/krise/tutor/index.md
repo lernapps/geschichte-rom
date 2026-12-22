@@ -60,7 +60,7 @@ Quellenkärtchen: Rede des Tiberius Gracchus bei Plutarch:
 - Wann? | Rede 133 v. Chr., Text um 100 n. Chr.
 - Für wen? | Für Leser im Römischen Reich
 - Warum? | Plutarch wollte berühmte Männer als Vorbilder oder Warnung zeigen.
-- Überrest oder Tradition? | Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede.
 
 ### Wie aus Siegen Streit wurde
 

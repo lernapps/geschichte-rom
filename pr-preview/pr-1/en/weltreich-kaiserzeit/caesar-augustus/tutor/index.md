@@ -66,7 +66,7 @@ Source card: the Deeds of Augustus:
 - When? | about AD 14, shortly before his death
 - For whom? | For all Romans who were meant to read it
 - Why? | The Romans were meant to see him as the just saviour of the republic.
-- Remains (unintentional) or tradition (intentional)? | Tradition (intentional): written on purpose for later generations
+- Remains (unintentional) or tradition (intentional)? | Tradition: written on purpose for later generations
 
 Augustus also presented himself on coins, when he was still called Octavian. What were people meant to see there?
 
@@ -93,9 +93,11 @@ Source card: the coin with the crocodile:
 
 Many Romans accepted this because they were tired of civil wars. Under Augustus they lived through a long time of peace, the “Pax Augusta”.
 
-Who now had which task, and who held the power? The diagram shows it. Officials were, for example, the consuls, the highest officials.
+Who now had which task, and who held the power? Find in the diagram who commands the army. Officials were, for example, the consuls, the highest officials.
 
-The arrow from the citizens to the officials says “AD 14”. This means: at first the citizens still elected the officials themselves. After Augustus died in AD 14, the senate elected them.
+One sentence is crossed out. This means: at first the citizens still elected the officials themselves. After Augustus died in AD 14, the senate elected them.
+
+Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
 
 Interactive: Diagram of the principate: The princeps commands and pays the army. The senate advises the princeps and elects the officials. The citizens used to elect the officials themselves, but no longer since AD 14.
 

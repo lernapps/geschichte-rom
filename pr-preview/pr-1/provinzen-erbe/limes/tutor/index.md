@@ -64,7 +64,7 @@ Quellenkärtchen: Die Geburtstagseinladung:
 - Wann? | um 100
 - Für wen? | Nur für Lepidina, die Frau des Kommandanten von Vindolanda
 - Warum? | Sie wollte, dass ihre Freundin zum Geburtstag kommt.
-- Überrest oder Tradition? | Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten.
+- Überrest (zufällig) oder Tradition (absichtlich)? | Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten.
 
 ### Eine Grenze, an der Menschen sich begegneten
 
@@ -78,9 +78,9 @@ Wie bewachten die Römer die Grenze? Das Foto zeigt einen nachgebauten Turm.
 
 Bild: Foto eines hölzernen Turms auf einer Wiese, mit einem Zaun aus Pfählen daneben. Bildunterschrift: Ein nachgebauter hölzerner Wachturm am Rätischen Limes bei Rainau-Buch (Baden-Württemberg).
 
-Wo verlief der Limes? Auf der Karte ist er als schmaler Streifen eingezeichnet. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes.
+Wo verlief der Limes? Suche auf der Karte den schmalen Streifen „Limes“. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes. Westlich des Rheins liegt Gallien, etwa das heutige Frankreich. Südlich der Donau liegen neben Raetien auch Noricum und Pannonien, zwei weitere Provinzen.
 
-Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese.
+Interaktiv: Karte des Limes um 150 n. Chr.: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Trier, Regensburg und Kalkriese.
 
 - **Limes**: Die bewachte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
 

@@ -49,7 +49,7 @@ Describe how Rome grew from a city-state to a world empire and show the stages o
 
 When does this chapter take place? The timeline shows it: it begins with the fight against Carthage and ends when the empire was at its largest.
 
-Interactive: Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
+Interactive: Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117.
 
 ### Philon's grandfather
 
@@ -57,17 +57,19 @@ Interactive: Timeline of ancient times: in this chapter the Roman world empire r
 
 ### The map grows
 
-At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered almost all of Italy.
+At first Rome ruled only its city on the Tiber and the land around it, **Latium**. By 264 BC it had conquered almost all of Italy south of the Po valley.
 
-Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) were added.
+Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) and also **Northern Italy** were added.
 
 In 146 BC Rome destroyed Carthage because many Romans feared that the city could become strong again. The land around Carthage became the province of **Africa** (today mainly Tunisia).
 
 In the same year Rome took Macedonia and Greece. Greek cities had turned against Rome. To punish them and to warn others, the Romans destroyed the city of Corinth.
 
-Later followed Gaul (roughly today's France) and lands in the East, for example **Asia Minor** (today mainly Turkey). In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
+Later followed **Southern Gaul** and then, through Caesar, the rest of **Gaul** (roughly today's France). In the East **Asia Minor** (today mainly Turkey) and **Syria** were added. In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
 
-Where were these areas, and when were they added? The map shows it. Switch between the stages: what is new has a thick border. Under the map it says what changes.
+Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
+
+Where were these areas, and when were they added? The map shows it. Each area has a colour with a pattern, the list below gives the names. Dots are places. On narrow screens the map shows letters, which the list shows too. Use the buttons above the map to change the point in time: what is new has a thick border. Under the map a sentence says more.
 
 Interactive: Map of the Roman Empire in four stages. About 500 BC: Rome with Latium. 264 BC: all of Italy south of the Po valley. 146 BC: also Northern Italy, Sicily, Sardinia, Hispania, Africa around Carthage, Macedonia and Greece. 44 BC: also Southern Gaul, Gaul, Asia Minor and Syria.
 
