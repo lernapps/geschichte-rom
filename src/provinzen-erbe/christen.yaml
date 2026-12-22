@@ -1,0 +1,334 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Christen im Römischen Reich
+  en: Christians in the Roman Empire
+description:
+  de: Beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.
+  en: Describe how Christians in the Roman Empire were first persecuted and Christianity then became the state religion.
+competencies:
+  - christen-im-roemischen-reich
+scope:
+  de: |
+    Das Christentum, der Glaube an Jesus Christus, entstand in Judäa und verbreitete sich über die Straßen des Reiches. Weil Christen nur an einen Gott glaubten, opferten sie weder den römischen Göttern noch dem Kaiser; viele Römer hielten sie deshalb für verdächtig. Verfolgungen gab es etwa unter Nero nach dem Brand Roms 64 und unter Diokletian um 303; Plinius fragte um 112 Kaiser Trajan, wie er mit Christen verfahren solle. Die Hoffnung auf ein Leben nach dem Tod, die Hilfe für Arme und Kranke und die Offenheit für alle ließen die Gemeinden wachsen. 313 gewährte Konstantin Religionsfreiheit, 380 machte Theodosius das Christentum zur Staatsreligion. Die Seite bewertet keinen Glauben und behandelt weder die Glaubenslehre im Einzelnen noch die spätere Kirchengeschichte.
+  en: |
+    Christianity, the faith in Jesus Christ, began in Judaea and spread along the roads of the empire. Because Christians believed in only one God, they sacrificed neither to the Roman gods nor to the emperor; many Romans therefore found them suspicious. There were persecutions, for example under Nero after the fire of Rome in 64 and under Diocletian about 303; about 112 Pliny asked Emperor Trajan how to deal with Christians. Hope of a life after death, help for the poor and sick and openness to everyone made the communities grow. In 313 Constantine granted freedom of religion, in 380 Theodosius made Christianity the state religion. The page judges no faith and covers neither the teachings in detail nor later church history.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Brief an den Kaiser
+      en: A letter to the emperor
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Bithynien, um das Jahr 112 n. Chr.** Plinius ist Statthalter in Bithynien: Er regiert diese Provinz, ein Gebiet des Römischen Reiches, für den Kaiser. Dort leben Christen. Sie glauben an Jesus Christus. Jesus war ein Jude, der von Gott erzählte und den die Römer hinrichten ließen. Die Christen glauben, dass er Gottes Sohn ist und vom Tod auferstanden ist. Plinius weiß nicht, wie er mit ihnen umgehen soll, und schreibt deshalb an Kaiser Trajan. Marcus Marcius (erfunden) hört davon. Er fragt sich, warum diese Menschen nicht zu den römischen Göttern beten.
+          en: |
+            **Bithynia, about the year AD 112.** Pliny is governor of Bithynia: he runs this province, an area of the Roman Empire, for the emperor. Christians live there. They believe in Jesus Christ. Jesus was a Jew who told people about God and whom the Romans had executed. Christians believe that he is the Son of God and rose from the dead. Pliny does not know how to deal with them, so he writes to Emperor Trajan. Marcus Marcius (invented) hears of it. He wonders why these people do not pray to the Roman gods.
+      - type: text
+        text:
+          de: "Was tat ein Statthalter mit Menschen, die Christen waren? Plinius berichtet es selbst."
+          en: "What did a governor do with people who were Christians? Pliny tells us himself."
+      - type: quote
+        text:
+          de: Ich habe sie gefragt, ob sie Christen seien. Wer es zugab, den fragte ich ein zweites und drittes Mal und drohte mit der Strafe. Wer dabei blieb, ließ ich abführen.
+          en: I asked them whether they were Christians. Whoever admitted it, I asked a second and third time and threatened with punishment. Whoever persisted, I had led away.
+        origin:
+          author: Plinius der Jüngere
+          work:
+            de: Briefe 10,96 (eigene Übersetzung, gekürzt)
+            en: Letters 10,96 (own translation, shortened)
+          year:
+            de: um 112
+            en: about 112
+        source:
+          de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
+          en: Latin text in the public domain, English version own translation
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Was bedeutet das? Die „Strafe“, mit der Plinius drohte, war die Hinrichtung, also der Tod. „Abführen“ heißt hier: Die Menschen wurden weggebracht, um sie hinzurichten."
+          en: "What does this mean? The “punishment” Pliny threatened them with was execution, that is, death. “Led away” here means: the people were taken away to be executed."
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Der Brief des Plinius"
+          en: "Source card: Pliny's letter"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Brief eines Statthalters an den Kaiser
+              en: A letter from a governor to the emperor
+          - - de: Wer?
+              en: Who?
+            - de: Plinius der Jüngere, römischer Statthalter (echt)
+              en: Pliny the Younger, Roman governor (real)
+          - - de: Wann?
+              en: When?
+            - de: um 112
+              en: about 112
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Kaiser Trajan
+              en: For Emperor Trajan
+          - - de: Warum?
+              en: Why?
+            - de: Er war unsicher und wollte wissen, wie er vorgehen sollte.
+              en: He was unsure and wanted to know how to proceed.
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen."
+              en: "Remains: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians."
+  - type: section
+    id: erklaerung
+    title:
+      de: Von der Verfolgung zur Staatsreligion
+      en: From persecution to state religion
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ausbreitung:** Das **Christentum**, der Glaube an Jesus Christus, entstand in der Provinz Judäa. Von dort gelangte es auf den Straßen des Reiches in viele Städte.
+
+            **Die Sicht der Römer:** Die Römer opferten ihren Göttern, brachten ihnen also Gaben. Sie glaubten, dass die Götter dafür das Reich schützen. Auch dem Kaiser sollte man opfern und so zeigen, dass man treu zum Staat stand.
+
+            **Die Sicht der Christen:** Die Christen glaubten nur an einen Gott. Deshalb opferten sie weder den römischen Göttern noch dem Kaiser. Sie blieben auch in Gefahr dabei, weil sie auf ein Leben nach dem Tod bei Gott hofften.
+
+            **Verdacht:** Weil sie nicht opferten, hielten viele Römer die Christen für verdächtig. Über ihre Treffen gab es außerdem Gerüchte.
+
+            **Verfolgung:** Im Jahr 64 brannte Rom. Viele verdächtigten Kaiser Nero, das Feuer gelegt zu haben. Um von sich abzulenken, gab Nero den Christen die Schuld. Um 303 begann unter Kaiser Diokletian die letzte große Verfolgung. Diokletian wollte das Reich stärken. Er meinte, dafür müssten die Menschen die alten Götter verehren.
+
+            **Warum es trotzdem mehr wurden:** Jeder konnte Christ werden, auch Frauen und Sklaven. Die Christen halfen Armen und Kranken. Und ihr Glaube gab Hoffnung auf ein Leben nach dem Tod.
+
+            **Die Wende:** 313 gewährte Kaiser Konstantin den Christen Religionsfreiheit: Sie durften nun offen ihren Glauben leben. Konstantin unterstützte sie auch. Er hoffte, ihr Gott werde ihm Siege schenken und seine Herrschaft sichern. 380 machte Kaiser Theodosius das Christentum zur **Staatsreligion**. Er war selbst Christ. Ein gemeinsamer Glaube sollte außerdem das Reich zusammenhalten und Streit beenden.
+
+            **Abstand:** Wie viele Jahre zwischen zwei Ereignissen nach Christus liegen, rechnest du so: spätere Jahreszahl minus frühere.
+          en: |
+            **Spread:** **Christianity**, the faith in Jesus Christ, began in the province of Judaea. From there it travelled along the roads of the empire to many cities.
+
+            **The Roman view:** The Romans sacrificed to their gods, that is, they offered them gifts. They believed that in return the gods protected the empire. People were also to sacrifice to the emperor and so show that they were loyal to the state.
+
+            **The Christian view:** The Christians believed in only one God. So they sacrificed neither to the Roman gods nor to the emperor. They kept to this even in danger, because they hoped for a life with God after death.
+
+            **Suspicion:** Because they did not sacrifice, many Romans thought the Christians suspicious. There were also rumours about their meetings.
+
+            **Persecution:** In AD 64 Rome burned. Many suspected Emperor Nero of having started the fire. To turn suspicion away from himself, Nero blamed the Christians. About 303 the last great persecution began under Emperor Diocletian. Diocletian wanted to strengthen the empire. He thought that for this people had to honour the old gods.
+
+            **Why there were still more and more:** Anyone could become a Christian, women and slaves too. The Christians helped the poor and the sick. And their faith gave hope of a life after death.
+
+            **The turning point:** In 313 Emperor Constantine granted the Christians freedom of religion: they could now live their faith openly. Constantine also supported them. He hoped that their God would give him victories and secure his rule. In 380 Emperor Theodosius made Christianity the **state religion**. He was a Christian himself. A shared faith was also meant to hold the empire together and end quarrels.
+
+            **The gap:** to find how many years lie between two events AD, subtract the earlier year from the later one.
+      - type: definition
+        term:
+          de: Staatsreligion
+          en: State religion
+        explanation:
+          de: Die Religion, die ein Staat zu seiner eigenen erklärt und fördert. Die Menschen sollen ihr folgen.
+          en: The religion that a state declares to be its own and supports. People are expected to follow it.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: christen-folge
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben.
+          en: Put the events in the right order. The earliest comes first.
+        items:
+          - de: Nero gibt den Christen die Schuld am Brand Roms.
+            en: Nero blames the Christians for the fire of Rome.
+          - de: Plinius fragt Kaiser Trajan um Rat.
+            en: Pliny asks Emperor Trajan for advice.
+          - de: Diokletian lässt die Christen verfolgen.
+            en: Diocletian has the Christians persecuted.
+          - de: Konstantin gewährt den Christen Religionsfreiheit.
+            en: Constantine grants the Christians freedom of religion.
+          - de: Theodosius macht das Christentum zur Staatsreligion.
+            en: Theodosius makes Christianity the state religion.
+        explanation:
+          de: Nero 64, Plinius um 112, Diokletian um 303, Konstantin 313, Theodosius 380.
+          en: Nero 64, Pliny about 112, Diocletian about 303, Constantine 313, Theodosius 380.
+      - id: plinius-vorgehen
+        type: single-choice
+        text:
+          de: Der Statthalter Plinius fragt den Kaiser, wie er mit Christen umgehen soll. Was zeigt das über die Lage der Christen?
+          en: The governor Pliny asks the emperor how to treat Christians. What does that show about the Christians' situation?
+        options:
+          - text:
+              de: "Es gab ein Gesetz, das die Christen ausdrücklich schützte"
+              en: "There was a law that expressly protected the Christians"
+            correct: false
+            info:
+              de: "Plinius ließ Christen verhören und abführen."
+              en: "Pliny had Christians questioned and led away."
+          - text:
+              de: "Es gab den Befehl, die Christen sofort zu verhaften"
+              en: "There was an order to arrest the Christians at once"
+            correct: false
+            info:
+              de: "Dann hätte Plinius nicht nachfragen müssen."
+              en: "Then Pliny would not have had to ask."
+          - text:
+              de: "Es gab keine klare Regel, wie Statthalter vorgehen sollten"
+              en: "There was no clear rule for how governors should act"
+            correct: true
+            info:
+              de: "Plinius musste selbst überlegen, was er tat."
+              en: "Pliny had to work out for himself what to do."
+        explanation:
+          de: Wer sich als Christ bekannte, konnte bestraft werden. Der Brief zeigt, wie ein römischer Beamter darüber dachte.
+          en: Whoever admitted to being a Christian could be punished. The letter shows what a Roman official thought about it.
+      - type: matching
+        id: kaiser-massnahme
+        text:
+          de: Was taten die Kaiser? Ordne zu.
+          en: What did the emperors do? Match.
+        pairs:
+          - left:
+              de: Nero
+              en: Nero
+            right:
+              de: machte die Christen für den Brand Roms verantwortlich
+              en: made the Christians responsible for the fire of Rome
+          - left:
+              de: Diokletian
+              en: Diocletian
+            right:
+              de: ließ die Christen im ganzen Reich verfolgen
+              en: had the Christians persecuted throughout the empire
+          - left:
+              de: Konstantin
+              en: Constantine
+            right:
+              de: gewährte den Christen Religionsfreiheit
+              en: granted the Christians freedom of religion
+          - left:
+              de: Theodosius
+              en: Theodosius
+            right:
+              de: machte das Christentum zur Staatsreligion
+              en: made Christianity the state religion
+        explanation:
+          de: Erst wurden die Christen verfolgt, dann durften sie frei glauben, und schließlich wurde ihr Glaube Staatsreligion.
+          en: First the Christians were persecuted, then they could believe freely, and finally their faith became the state religion.
+      - id: christen-verdacht
+        type: multiple-choice
+        text:
+          de: Warum misstrauten viele Römer den Christen? Wähle alle passenden Antworten.
+          en: Why did many Romans distrust Christians? Choose all that fit.
+        options:
+          - text:
+              de: Sie lehnten das Opfer für den Kaiser ab.
+              en: They refused the sacrifice for the emperor.
+            correct: true
+            info:
+              de: Das wirkte wie Ungehorsam gegen den Staat.
+              en: It looked like disobedience against the state.
+          - text:
+              de: Über ihre Treffen gab es Gerüchte.
+              en: There were rumours about their meetings.
+            correct: true
+            info:
+              de: Wer nicht öffentlich feierte, machte andere misstrauisch.
+              en: Whoever did not celebrate in public made others suspicious.
+          - text:
+              de: Sie weigerten sich, Steuern zu zahlen.
+              en: They refused to pay taxes.
+            correct: false
+            info:
+              de: Von einem Streit um Steuern berichtet dieses Kapitel nichts.
+              en: This chapter reports no quarrel about taxes.
+          - text:
+              de: Sie weigerten sich, den römischen Göttern zu opfern.
+              en: They refused to sacrifice to the Roman gods.
+            correct: true
+            info:
+              de: Die Römer fürchteten, dass die Götter dann das Reich nicht mehr schützen.
+              en: The Romans feared that the gods would then stop protecting the empire.
+        explanation:
+          de: Die Römer sorgten sich um ihre Götter und um die Treue zum Staat.
+          en: The Romans were worried about their gods and about loyalty to the state.
+      - type: number
+        id: christen-jahre
+        text:
+          de: Konstantin gewährte den Christen 313 Religionsfreiheit. Theodosius machte das Christentum 380 zur Staatsreligion. Wie viele Jahre liegen dazwischen?
+          en: Constantine granted the Christians freedom of religion in 313. Theodosius made Christianity the state religion in 380. How many years lie between?
+        answer: 67
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        hint:
+          de: Zieh die kleinere Zahl von der größeren ab.
+          en: Subtract the smaller number from the larger.
+        mistakes:
+          - answer: 693
+            message:
+              de: Das ist die Summe. Gesucht ist der Abstand.
+              en: That is the sum. You need the gap between them.
+        explanation:
+          de: 380 − 313 = 67. Von der Religionsfreiheit zur Staatsreligion dauerte es also Jahrzehnte.
+          en: 380 − 313 = 67. So it took decades to get from freedom of religion to state religion.
+      - id: christen-313
+        type: single-choice
+        text:
+          de: Welcher Satz beschreibt den Unterschied zwischen den Jahren 313 und 380 richtig?
+          en: Which sentence describes the difference between the years 313 and 380 correctly?
+        options:
+          - text:
+              de: "313 wurde der Glaube erlaubt, 380 wurde er Staatsreligion"
+              en: "In 313 the faith was allowed, in 380 it became the state religion"
+            correct: true
+            info:
+              de: "Zuerst wurde der Glaube erlaubt, später wurde er zur Religion des Staates."
+              en: "First the faith was allowed, later it became the religion of the state."
+          - text:
+              de: "313 wurde er Staatsreligion, 380 wurde der Glaube erlaubt"
+              en: "In 313 it became the state religion, in 380 the faith was allowed"
+            correct: false
+            info:
+              de: "Überlege, was zuerst kommen muss: ein Glaube für das ganze Reich oder die Erlaubnis."
+              en: "Think about what must come first: one faith for the whole empire or the permission."
+          - text:
+              de: "313 wurde der Glaube verboten, 380 wurde er wieder erlaubt"
+              en: "In 313 the faith was banned, in 380 it was allowed again"
+            correct: false
+            info:
+              de: "Die große Verfolgung begann schon um 303."
+              en: "The great persecution had already begun about 303."
+        explanation:
+          de: 313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde das Christentum erst 380 unter Theodosius.
+          en: In 313 Constantine granted freedom of religion. It became the state religion only in 380 under Theodosius.
+      - type: open-task
+        id: christen-lage
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage der Christen im Römischen Reich vor dem Jahr 313 war und was die Menschen dazu brachte, trotzdem bei ihrem Glauben zu bleiben."
+          en: "Describe in your own words what the situation of the Christians in the Roman Empire was before the year 313 and what led these people to keep to their faith all the same."
+        points:
+          - text:
+              de: Ich sage, dass Christen verdächtigt, verfolgt oder hingerichtet wurden.
+              en: I say that Christians were suspected, persecuted or executed.
+            source: /provinzen-erbe/christen/#erklaerung
+          - text:
+              de: Ich erkläre, dass viele Römer ihnen misstrauten, weil sie den Göttern und dem Kaiser nicht opferten.
+              en: I explain that many Romans distrusted them because they did not sacrifice to the gods and the emperor.
+            source: /provinzen-erbe/christen/#erklaerung
+          - text:
+              de: Ich erkläre, dass die Christen nur an einen Gott glaubten und auf ein Leben nach dem Tod hofften.
+              en: I explain that the Christians believed in only one God and hoped for a life after death.
+            source: /provinzen-erbe/christen/#erklaerung
+          - text:
+              de: "Ich schreibe ganze Sätze und begründe mit „weil“ oder „deshalb“."
+              en: "I write whole sentences and give reasons with “because” or “therefore”."
+            kind: form
+        solution:
+          de: "Die Christen waren in Gefahr, weil sie den römischen Göttern und dem Kaiser nicht opferten. Viele Römer glaubten, dass die Götter dafür das Reich schützen. Deshalb misstrauten sie den Christen. Manche Christen wurden hingerichtet, und mehrmals wurden sie verfolgt. Trotzdem blieben viele bei ihrem Glauben, weil sie nur an einen Gott glaubten und auf ein Leben nach dem Tod bei ihm hofften."
+          en: "The Christians were in danger because they did not sacrifice to the Roman gods and the emperor. Many Romans believed that in return for sacrifices the gods protected the empire. So they distrusted the Christians. Some Christians were executed, and several times they were persecuted. Still, many kept to their faith, because they believed in only one God and hoped for a life with him after death."

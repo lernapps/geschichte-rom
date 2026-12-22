@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Römer in den Provinzen und das Erbe Roms
+  en: Romans in the provinces and Rome's legacy
+summary:
+  de: "Wie die eroberten Länder römisch wurden, wie die Menschen am Limes lebten, wie aus verfolgten Christen die Staatsreligion wurde und was bis heute von Rom bleibt."
+  en: "How the conquered lands became Roman, how people lived on the limes, how the faith of the persecuted Christians became the state religion and what remains of Rome today."
+pages: [vorwissen, romanisierung, limes, christen, erbe]

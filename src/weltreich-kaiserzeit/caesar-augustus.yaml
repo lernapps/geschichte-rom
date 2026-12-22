@@ -1,0 +1,525 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Caesar, Augustus und das Prinzipat
+  en: Caesar, Augustus and the Principate
+description:
+  de: Erklären, wie Caesar und Augustus allein an die Macht kamen und wie aus der Republik die Kaiserzeit wurde.
+  en: Explain how Caesar and Augustus came to rule alone and how the republic turned into the imperial age.
+competencies:
+  - caesar-und-augustus
+scope:
+  de: |
+    Caesar eroberte Gallien, überschritt 49 v. Chr. mit dem Heer den Rubikon, gewann den Bürgerkrieg, ließ sich zum Diktator auf Lebenszeit machen und wurde 44 v. Chr. ermordet. Sein Adoptivsohn Octavian besiegte 31 v. Chr. bei Actium Antonius und Kleopatra und erhielt 27 v. Chr. den Namen Augustus. Als Princeps ließ er Senat und Ämter bestehen, herrschte aber durch das Heer, das er bezahlte: das Prinzipat. Viele nahmen es hin, weil endlich Frieden war. Sein Tatenbericht und seine Münzen zeigen, wie er gesehen werden wollte, und sind kritisch zu lesen. Die späteren Kaiser werden hier nicht behandelt.
+  en: |
+    Caesar conquered Gaul, crossed the Rubicon with his army in 49 BC, won the civil war, had himself made dictator for life and was murdered in 44 BC. His adopted son Octavian defeated Antony and Cleopatra at Actium in 31 BC and received the name Augustus in 27 BC. As princeps he kept the senate and the offices, but ruled through the army, which he paid: the principate. Many accepted this because there was peace at last. His account of his deeds and his coins show how he wanted to be seen and must be read critically. The later emperors are not covered here.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Was Augustus über sich sagte
+      en: What Augustus said about himself
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 44 v. Chr.** Senatoren (Mitglieder des Senats, des Rats der Republik) ermorden Caesar. Er hatte sich zum Diktator auf Lebenszeit machen lassen, also zum Herrscher mit fast unbegrenzter Macht. Gaius Marcius (erfunden) sagt: „Sie wollten die Republik retten, den Staat ohne König. Aber der Streit geht weiter.“ Am Ende siegt Octavian, den Caesar als Sohn angenommen hatte. Er heißt später **Augustus**. Was er über sich sagte, kannst du lesen und auf einer Münze sehen.
+          en: |
+            **Rome, in the year 44 BC.** Senators (members of the senate, the council of the republic) murder Caesar. He had had himself made dictator for life, a ruler with almost unlimited power. Gaius Marcius (invented) says: “They wanted to save the republic, the state without a king. But the fight goes on.” In the end Octavian wins, whom Caesar had adopted as his son. Later he is called **Augustus**. What he said about himself you can read and see on a coin.
+      - type: text
+        text:
+          de: |
+            Im Zitat stehen drei schwierige Wörter. **Staatsgewalt** ist die Macht, den Staat zu lenken. **Ansehen** hat, wen die Menschen sehr achten. **Amtsgewalt** ist die Macht, die jemand durch ein Amt hat.
+          en: |
+            The quote has three difficult terms. The **power of the state** is the power to run the state. A person has **standing** when people respect them greatly. **Official power** is the power someone has through an office.
+      - type: quote
+        text:
+          de: Nachdem ich die Bürgerkriege beendet hatte, gab ich die Staatsgewalt aus meiner Macht dem Senat und dem römischen Volk zurück. Seit dieser Zeit übertraf ich alle an Ansehen, an Amtsgewalt aber besaß ich nicht mehr als die anderen, die mit mir im Amt waren.
+          en: After I had ended the civil wars, I gave the power of the state back from my hands to the senate and the Roman people. Since that time I surpassed all in standing, but in official power I had no more than the others who held office with me.
+        origin:
+          author: Augustus
+          work:
+            de: Tatenbericht (Res Gestae) 34 (eigene Übersetzung, gekürzt)
+            en: Deeds of the Divine Augustus (Res Gestae) 34 (own translation, shortened)
+          year:
+            de: um 14 n. Chr.
+            en: about AD 14
+        source:
+          de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
+          en: Latin text in the public domain, English version own translation
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Augustus ließ seine Taten aufschreiben. Wo konnte man diesen Tatenbericht lesen? Das Foto zeigt eine Abschrift.
+          en: |
+            Augustus had his deeds written down. Where could people read this account? The photo shows a copy.
+      - type: figure
+        image: images/res-gestae.jpg
+        alt:
+          de: Schwarzweißfoto einer Tempelwand in Ankara, in die lange Zeilen lateinischer Schrift eingemeißelt sind.
+          en: Black-and-white photo of a temple wall in Ankara with long lines of Latin writing carved into it.
+        caption:
+          de: Der Tatenbericht als Inschrift an der Wand des Tempels für Augustus und die Göttin Roma in Ankara (Foto um 1900 bis 1920). Das Zitat oben ist die Übersetzung eines Abschnitts davon. Die Schrift ist auf dem Foto nur teilweise lesbar.
+          en: The inscription of the Deeds on the wall of the temple of Augustus and the goddess Roma in Ankara (photo about 1900 to 1920). The quote above translates one passage of it. The writing is only partly legible on the photo.
+        source:
+          de: "Foto: American Colony, Library of Congress, Wikimedia Commons"
+          en: "Photo: American Colony, Library of Congress, Wikimedia Commons"
+        author: unbekannt (American Colony, Library of Congress)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Wer hat den Tatenbericht geschrieben, und wozu?
+          en: |
+            Who wrote the account of deeds, and why?
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Der Tatenbericht des Augustus"
+          en: "Source card: the Deeds of Augustus"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Text über seine Taten, auf Pfeilern vor seinem Grab aufgestellt
+              en: A text about his deeds, set up on pillars in front of his tomb
+          - - de: Wer?
+              en: Who?
+            - de: Augustus selbst (echt)
+              en: Augustus himself (real)
+          - - de: Wann?
+              en: When?
+            - de: um 14 n. Chr., kurz vor seinem Tod
+              en: about AD 14, shortly before his death
+          - - de: Für wen?
+              en: For whom?
+            - de: Für alle Römer, die ihn lesen sollten
+              en: For all Romans who were meant to read it
+          - - de: Warum?
+              en: Why?
+            - de: Die Römer sollten ihn für den gerechten Retter der Republik halten.
+              en: The Romans were meant to see him as the just saviour of the republic.
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Tradition: absichtlich für die Nachwelt geschrieben"
+              en: "Tradition: written on purpose for later generations"
+      - type: text
+        text:
+          de: |
+            Auch auf Münzen zeigte sich Augustus, als er noch Octavian hieß. Was sollten die Menschen dort sehen?
+          en: |
+            Augustus also presented himself on coins, when he was still called Octavian. What were people meant to see there?
+      - type: figure
+        image: images/muenze-augustus.jpg
+        alt:
+          de: Foto einer Silbermünze, links Vorderseite mit dem Kopf eines Mannes, rechts Rückseite mit einem Krokodil.
+          en: Photo of a silver coin, on the left the front with a man's head, on the right the back with a crocodile.
+        caption:
+          de: Denar des Octavian von 28 v. Chr., Vorderseite (links) und Rückseite (rechts). Die Umschrift der Rückseite lautet AEGVPTO CAPTA („Ägypten erobert“).
+          en: Denarius of Octavian of 28 BC, front (left) and back (right). The inscription on the back reads AEGVPTO CAPTA (“Egypt captured”).
+        source:
+          de: "Foto: Classical Numismatic Group (CNG), Wikimedia Commons"
+          en: "Photo: Classical Numismatic Group (CNG), Wikimedia Commons"
+        author: Classical Numismatic Group (CNG)
+        licence: CC-BY-SA-2.5
+      - type: text
+        text:
+          de: |
+            Was verrät die Münze über den, der sie prägen ließ?
+          en: |
+            What does the coin tell us about the man who had it minted?
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Die Münze mit dem Krokodil"
+          en: "Source card: the coin with the crocodile"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Silbermünze, ein Denar (so hieß die römische Silbermünze)
+              en: A silver coin, a denarius (the Roman silver coin)
+          - - de: Wer?
+              en: Who?
+            - de: Octavian, Caesars Adoptivsohn, ließ sie prägen (echt)
+              en: Octavian, Caesar's adopted son, had it minted (real)
+          - - de: Wann?
+              en: When?
+            - de: 28 v. Chr.
+              en: 28 BC
+          - - de: Für wen?
+              en: For whom?
+            - de: Für alle, die damit bezahlten
+              en: For everyone who paid with it
+          - - de: Warum?
+              en: Why?
+            - de: Octavian wollte seinen Sieg über Ägypten feiern.
+              en: Octavian wanted to celebrate his victory over Egypt.
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt."
+              en: "Both: the coin is an object that survived (remains). The picture on it was chosen on purpose."
+  - type: section
+    id: erklaerung
+    title:
+      de: Vom Diktator zum Princeps
+      en: From dictator to princeps
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Caesar greift nach der Macht.** Der Feldherr (Anführer des Heeres) Caesar eroberte von 58 bis 50 v. Chr. Gallien, etwa das heutige Frankreich. Viele Senatoren fürchteten seine Macht. Sie verlangten, dass er sein Heer abgab. Caesar fürchtete, dass seine Gegner ihn dann vor Gericht bringen würden. Deshalb zog er 49 v. Chr. mit dem Heer über den Grenzfluss Rubikon nach Italien. Es begann ein Bürgerkrieg, Römer gegen Römer. Caesar siegte. 44 v. Chr. ermordeten ihn Senatoren.
+
+            **Octavian setzt sich durch.** Octavian wollte Caesars Mörder bestrafen und selbst Caesars Macht erben. Später stritt er mit Marcus Antonius, einem Feldherrn, der ebenfalls herrschen wollte. Antonius hatte sich mit Kleopatra, der Königin von Ägypten, verbündet. 31 v. Chr. besiegte Octavian die beiden bei Actium an der griechischen Küste.
+
+            **Der erste Bürger.** 27 v. Chr. gab der Senat Octavian den Ehrennamen **Augustus**. Die Römer hassten Könige. Caesars Mörder hatten gefürchtet, Caesar wolle König werden. Augustus wusste das. Deshalb nannte er sich nicht König, sondern **Princeps**, „erster Bürger“. Senat und Ämter ließ er bestehen. Doch das Heer gehorchte ihm, weil er es bezahlte. So begann das **Prinzipat** und mit ihm die Kaiserzeit.
+
+            Viele Römer nahmen das hin, denn sie waren die Bürgerkriege leid. Unter Augustus erlebten sie eine lange Zeit des Friedens, die „Pax Augusta“.
+
+            Wer hatte nun welche Aufgabe, und wer hatte die Macht? Suche im Schaubild, wer das Heer befehligt. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
+
+            Ein Satz ist durchgestrichen. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
+
+            Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
+          en: |
+            **Caesar reaches for power.** The general (leader of the army) Caesar conquered Gaul, roughly today's France, from 58 to 50 BC. Many senators feared his power. They demanded that he give up his army. Caesar feared that his opponents would then take him to court. So in 49 BC he led the army across the border river Rubicon into Italy. A civil war began, Romans against Romans. Caesar won. In 44 BC senators murdered him.
+
+            **Octavian comes out on top.** Octavian wanted to punish Caesar's murderers and inherit Caesar's power himself. Later he quarrelled with Marcus Antonius, a general who also wanted to rule. Antonius had allied himself with Cleopatra, the queen of Egypt. In 31 BC Octavian defeated the two at Actium on the Greek coast.
+
+            **The first citizen.** In 27 BC the senate gave Octavian the honorary name **Augustus**. Romans hated kings. Caesar's murderers had feared that Caesar wanted to become king. Augustus knew this. So he did not call himself king but **princeps**, “first citizen”. He let the senate and the offices continue. But the army obeyed him because he paid it. So the **principate** began, and with it the imperial age.
+
+            Many Romans accepted this because they were tired of civil wars. Under Augustus they lived through a long time of peace, the “Pax Augusta”.
+
+            Who now had which task, and who held the power? Find in the diagram who commands the army. Officials were, for example, the consuls, the highest officials.
+
+            One sentence is crossed out. This means: at first the citizens still elected the officials themselves. After Augustus died in AD 14, the senate elected them.
+
+            Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: princeps
+              art: herrscher
+              platz: oben
+              name:
+                de: Augustus, der Princeps
+                en: Augustus, the princeps
+              zeile:
+                de: erster Bürger
+                en: first citizen
+              satzVon:
+                de: Der Princeps
+                en: The princeps
+              satzNach:
+                de: den Princeps
+                en: the princeps
+            - id: senat
+              art: versammlung
+              platz: links
+              name:
+                de: Senat
+                en: Senate
+              zeile:
+                de: bleibt bestehen
+                en: continues
+              satzVon:
+                de: Der Senat
+                en: The senate
+              satzNach:
+                de: den Senat
+                en: the senate
+            - id: heer
+              art: volk
+              platz: rechts
+              name:
+                de: Heer
+                en: Army
+              zeile:
+                de: Berufssoldaten
+                en: professional soldiers
+              satzVon:
+                de: Das Heer
+                en: The army
+              satzNach:
+                de: das Heer
+                en: the army
+            - id: volk
+              art: volk
+              platz: unten-links
+              name:
+                de: Bürger
+                en: Citizens
+              zeile:
+                de: Volksversammlung
+                en: assembly
+              satzVon:
+                de: Die Bürger
+                en: The citizens
+              satzNach:
+                de: die Bürger
+                en: the citizens
+              mehrzahl: true
+            - id: beamte
+              art: amt
+              platz: unten-rechts
+              name:
+                de: Beamte
+                en: Officials
+              zeile:
+                de: Konsuln und andere
+                en: consuls and others
+              satzVon:
+                de: Die Beamten
+                en: The officials
+              satzNach:
+                de: die Beamten
+                en: the officials
+              mehrzahl: true
+          pfeile:
+            - von: princeps
+              nach: heer
+              verb: befehligt
+            - von: senat
+              nach: princeps
+              verb: beraet
+            - von: volk
+              nach: beamte
+              verb: waehlt
+              weg:
+                de: 14 n. Chr.
+                en: AD 14
+            - von: senat
+              nach: beamte
+              verb: waehlt
+          verben:
+            - id: befehligt
+              text:
+                de: befehligt und bezahlt
+                en: commands and pays
+              mehr:
+                de: befehligen und bezahlen
+                en: command and pay
+            - id: beraet
+              text:
+                de: berät
+                en: advises
+              mehr:
+                de: beraten
+                en: advise
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+          texte:
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum})"
+              en: "{satz} (No longer since {datum})"
+            weg:
+              de: bis
+              en: until
+            titel:
+              de: "Schaubild: Das Prinzipat des Augustus"
+              en: "Diagram: the principate of Augustus"
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
+        nojs:
+          de: "Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Heer. Der Senat berät den Princeps und wählt die Beamten. Die Bürger wählten die Beamten früher selbst, seit 14 n. Chr. nicht mehr."
+          en: "Diagram of the principate: The princeps commands and pays the army. The senate advises the princeps and elects the officials. The citizens used to elect the officials themselves, but no longer since AD 14."
+      - type: definition
+        term:
+          de: Prinzipat
+          en: Principate
+        explanation:
+          de: Die Herrschaft des Princeps. Sie sah noch aus wie die Republik, doch in Wirklichkeit hatte einer die Macht.
+          en: The rule of the princeps. It still looked like the republic, but in fact one man held the power.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: muenze-zweck
+        type: single-choice
+        text:
+          de: Auf der Münze mit dem Krokodil steht das Tier für Ägypten. Was wollte Octavian, der spätere Augustus, damit zeigen?
+          en: On the coin with the crocodile the animal stands for Egypt. What did Octavian, later called Augustus, want to show with it?
+        options:
+          - text:
+              de: Er feierte den Sieg über Ägypten, das nun von Rom beherrscht wurde
+              en: He celebrated the victory over Egypt, which was now ruled by Rome
+            correct: true
+            info:
+              de: Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.
+              en: Coins passed through many hands. So the message spread.
+          - text:
+              de: Er warb für den Handel mit Ägypten, das viel Getreide nach Rom lieferte
+              en: He advertised trade with Egypt, which sent a lot of grain to Rome
+            correct: false
+            info:
+              de: "Die Schrift auf der Münze sagt: Ägypten wurde erobert."
+              en: "The inscription says: Egypt was captured."
+          - text:
+              de: Er erinnerte an Caesars Bündnis mit Ägypten und seiner Königin
+              en: He recalled Caesar's alliance with Egypt and its queen
+            correct: false
+            info:
+              de: Octavian besiegte Antonius und Kleopatra. Das Bild feiert diesen Sieg.
+              en: Octavian defeated Antonius and Cleopatra. The picture celebrates this victory.
+        explanation:
+          de: "Münzen waren auch Werbung für den Herrscher, denn viele Menschen sahen sie. Sie zeigen, wie er gesehen werden wollte."
+          en: "Coins were also advertising for the ruler, because many people saw them. They show how he wanted to be seen."
+      - id: augustus-bericht
+        type: single-choice
+        text:
+          de: Augustus schreibt, er habe nicht mehr Amtsgewalt (Macht durch ein Amt) gehabt als die anderen Beamten. Warum darf man ihm nicht einfach glauben, dass er nicht mächtiger war?
+          en: Augustus writes that he had no more official power (power from an office) than the other officials. Why should you not simply believe that he was not more powerful?
+        options:
+          - text:
+              de: Der Senat hatte ihm damals die Macht über das Heer genommen
+              en: The senate had taken command of the army away from him by then
+            correct: false
+            info:
+              de: Schau im Schaubild nach, wer das Heer befehligte.
+              en: Look in the diagram to see who commanded the army.
+          - text:
+              de: Er wollte selbst gut dastehen, und über Heer und Geld bestimmte er
+              en: He wanted to look good himself, and he controlled army and money
+            correct: true
+            info:
+              de: Wer über sich selbst schreibt, wählt aus, was er sagt. Das Schaubild zeigt, wer das Heer befehligte.
+              en: Whoever writes about himself chooses what to say. The diagram shows who commanded the army.
+          - text:
+              de: Den Text schrieben seine Gegner lange nach seinem Tod, um ihm zu schaden
+              en: His opponents wrote the text long after his death to harm him
+            correct: false
+            info:
+              de: Er entstand zu Lebzeiten des Augustus, in seinem Auftrag.
+              en: It was made in Augustus's lifetime, at his order.
+        explanation:
+          de: "Eine Quelle hilft auch dann, wenn nicht alles darin stimmt, denn sie zeigt, wie der Schreiber gesehen werden wollte."
+          en: "A source helps even when not everything in it is true, because it shows how the writer wanted to be seen."
+      - type: ordering
+        id: caesar-folge
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben.
+          en: Put the events in the right order. The earliest comes first.
+        items:
+          - de: Caesar erobert Gallien.
+            en: Caesar conquers Gaul.
+          - de: Caesar zieht mit seinem Heer über den Rubikon.
+            en: Caesar crosses the Rubicon with his army.
+          - de: Senatoren ermorden Caesar.
+            en: Senators murder Caesar.
+          - de: Octavian siegt bei Actium.
+            en: Octavian wins at Actium.
+          - de: Octavian erhält den Namen Augustus.
+            en: Octavian receives the name Augustus.
+        explanation:
+          de: Gallien 58 bis 50 v. Chr., Rubikon 49, Caesars Tod 44, Actium 31, der Name Augustus 27 v. Chr.
+          en: Gaul 58 to 50 BC, Rubicon 49, Caesar's death 44, Actium 31, the name Augustus 27 BC.
+      - type: matching
+        id: caesar-augustus-zuordnen
+        text:
+          de: "Ordne zu: Was passt zu wem?"
+          en: "Match: what fits whom?"
+        pairs:
+          - left:
+              de: Caesar
+              en: Caesar
+            right:
+              de: eroberte Gallien und wurde Diktator auf Lebenszeit
+              en: conquered Gaul and became dictator for life
+          - left:
+              de: Augustus
+              en: Augustus
+            right:
+              de: nannte sich „erster Bürger“ und ließ den Senat bestehen
+              en: called himself “first citizen” and let the senate continue
+          - left:
+              de: Die Mörder Caesars
+              en: Caesar's murderers
+            right:
+              de: wollten die Republik retten
+              en: wanted to save the republic
+        explanation:
+          de: Caesar zeigte offen, dass er herrschte. Augustus ließ Senat und Ämter bestehen und herrschte trotzdem allein.
+          en: Caesar showed openly that he ruled. Augustus let the senate and offices continue and still ruled alone.
+      - type: number
+        id: caesar-augustus-jahre
+        text:
+          de: Caesar wurde 44 v. Chr. ermordet. Octavian erhielt 27 v. Chr. den Namen Augustus. Wie viele Jahre liegen dazwischen?
+          en: Caesar was murdered in 44 BC. Octavian received the name Augustus in 27 BC. How many years lie between?
+        answer: 17
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        hint:
+          de: Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.
+          en: Both years are before Christ. Subtract the smaller number from the larger.
+        mistakes:
+          - answer: 71
+            message:
+              de: Das ist die Summe. Gesucht ist der Abstand.
+              en: That is the sum. You need the gap between them.
+        explanation:
+          de: 44 − 27 = 17. In dieser Zeit gab es Bürgerkriege, bis Augustus als einziger mächtiger Mann übrig war.
+          en: 44 − 27 = 17. In this time there were civil wars until Augustus was the only powerful man left.
+      - id: augustus-koenig
+        type: single-choice
+        text:
+          de: Warum nannte sich Augustus nicht König, sondern „erster Bürger“?
+          en: Why did Augustus not call himself king but “first citizen”?
+        options:
+          - text:
+              de: Ein König hätte weniger Macht gehabt als ein Princeps
+              en: A king would have had less power than a princeps
+            correct: false
+            info:
+              de: In Wirklichkeit hatte er mehr Macht als ein König aus Roms früher Zeit.
+              en: His power was in fact greater than that of an early king.
+          - text:
+              de: Der Senat hatte ihm verboten, sich König zu nennen
+              en: The senate had forbidden him to call himself king
+            correct: false
+            info:
+              de: Der Senat gab ihm Ehrentitel. Er selbst wählte die Form seiner Herrschaft.
+              en: The senate gave him honorary titles. He himself chose the form of his rule.
+          - text:
+              de: Die Römer hassten Könige, deshalb gab er sich als Bürger
+              en: Romans hated kings, so he presented himself as a citizen
+            correct: true
+            info:
+              de: So ließ er Senat und Ämter bestehen und herrschte trotzdem allein.
+              en: So he let the senate and offices continue and still ruled alone.
+        explanation:
+          de: Augustus herrschte allein, ließ es aber so aussehen, als gäbe es die Republik noch.
+          en: Augustus ruled alone but made it look as if the republic still existed.

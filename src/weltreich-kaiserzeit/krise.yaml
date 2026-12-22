@@ -1,0 +1,284 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Krise der Republik
+  en: The crisis of the republic
+description:
+  de: Erklären, wie die Eroberungen zu Streit in Rom führten und die Republik in eine Krise stürzten.
+  en: Explain how the conquests led to conflicts in Rome and threw the republic into crisis.
+competencies:
+  - krise-der-republik
+scope:
+  de: |
+    Die Eroberungen brachten Beute und viele Sklaven. Reiche kauften immer mehr Land und ließen Sklaven auf riesigen Gütern arbeiten. Viele Kleinbauern dienten lange im Heer, ihre Höfe verfielen, und sie zogen verarmt nach Rom. Der Volkstribun Tiberius Gracchus wollte ab 133 v. Chr. Staatsland an Arme verteilen. Viele Senatoren nutzten dieses Land selbst und wehrten sich; Tiberius wurde erschlagen, sein Bruder Gaius, der auch billiges Getreide wollte, starb 121 v. Chr. Marius nahm um 107 v. Chr. Arme ins Berufsheer auf, das seinem Feldherrn mehr folgte als dem Staat; Sulla zog 88 v. Chr. gegen Rom. Sklaven erhoben sich 73 bis 71 v. Chr. unter Spartacus. Bürgerkriege zeigten die Krise. Plutarch überliefert die Rede des Tiberius erst viel später. Einzelheiten der Gesetze und Feldzüge gehören nicht dazu.
+  en: |
+    The conquests brought booty and many slaves. The rich bought more and more land and had slaves work on huge estates. Many small farmers served in the army for a long time, their farms fell into ruin, and they moved to Rome in poverty. From 133 BC the tribune Tiberius Gracchus wanted to share out state land among the poor. Many senators used this land themselves and fought back; Tiberius was beaten to death, and his brother Gaius, who also wanted cheap grain, died in 121 BC. About 107 BC Marius took poor men into a professional army, which followed its general more than the state; Sulla marched on Rome in 88 BC. Slaves rose under Spartacus from 73 to 71 BC. Civil wars showed the crisis. Plutarch passes on Tiberius's speech only much later. Details of the laws and campaigns are not covered.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Rede vor dem Volk
+      en: A speech to the people
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Sein Vater Gaius Marcius gibt ihm eine alte Rede zu lesen. Gehalten hat sie Tiberius Gracchus, ein Politiker, der den Armen helfen wollte.
+          en: |
+            **Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. His father Gaius Marcius gives him an old speech to read. It was given by Tiberius Gracchus, a politician who wanted to help the poor.
+      - type: quote
+        text:
+          de: Die wilden Tiere in Italien haben jedes eine Höhle und ein Lager. Die Männer aber, die für Italien kämpfen und sterben, haben nichts als Luft und Licht. Ohne Haus und ohne festen Ort irren sie mit Frau und Kindern umher.
+          en: The wild animals in Italy each have a den and a lair. But the men who fight and die for Italy have nothing but air and light. Without a house and without a fixed place they wander about with wife and children.
+        origin:
+          author: Plutarch
+          work:
+            de: Tiberius Gracchus 9 (eigene Übersetzung, gekürzt; Rede des Tiberius Gracchus)
+            en: Tiberius Gracchus 9 (own translation, shortened; speech of Tiberius Gracchus)
+          year:
+            de: um 100 n. Chr.
+            en: about AD 100
+        source:
+          de: Griechischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
+          en: Greek text in the public domain, English version own translation
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wie genau kennen wir die Worte dieser Rede? Das Quellenkärtchen gibt Auskunft.
+          en: |
+            How exactly do we know the words of this speech? The source card tells us.
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Rede des Tiberius Gracchus bei Plutarch"
+          en: "Source card: speech of Tiberius Gracchus in Plutarch"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Rede, wiedergegeben in einer Lebensbeschreibung
+              en: A speech, reported in a biography
+          - - de: Wer?
+              en: Who?
+            - de: Gesprochen von Tiberius Gracchus (echt), aufgeschrieben von dem Griechen Plutarch (echt)
+              en: Spoken by Tiberius Gracchus (real), written down by the Greek Plutarch (real)
+          - - de: Wann?
+              en: When?
+            - de: Rede 133 v. Chr., Text um 100 n. Chr.
+              en: Speech 133 BC, text about AD 100
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Leser im Römischen Reich
+              en: For readers in the Roman Empire
+          - - de: Warum?
+              en: Why?
+            - de: Plutarch wollte berühmte Männer als Vorbilder oder Warnung zeigen.
+              en: Plutarch wanted to show famous men as models or warnings.
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede."
+              en: "Tradition: Plutarch wrote about 230 years later. The words may not be exactly those of the speech."
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie aus Siegen Streit wurde
+      en: How victories became conflict
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Land in wenigen Händen.** Die Eroberungen brachten Beute und viele Sklaven nach Rom. Reiche Römer kauften immer mehr Land. So entstanden riesige Landgüter, auf denen Sklaven arbeiten mussten.
+
+            **Bauern ohne Hof.** Viele Kleinbauern (Bauern mit wenig Land) dienten lange im Heer. Weil sie fehlten, verfielen ihre Höfe. Am Ende verloren sie ihr Land und zogen arm in die Stadt Rom.
+
+            **Streit um das Land.** 133 v. Chr. wollte Tiberius Gracchus ihnen helfen. Er war **Volkstribun**, ein Beamter, der die einfachen Bürger schützen sollte. Er wollte Staatsland (Land, das dem Staat gehörte) an arme Bürger verteilen.
+
+            **Die Gegner.** Viele Senatoren gehörten zu den reichen Landbesitzern. (Der **Senat** war der Rat der Republik.) Sie nutzten Staatsland schon lange und wollten es behalten. Im Streit erschlugen Senatoren und ihre Anhänger Tiberius.
+
+            **Der zweite Bruder.** Später machte sein Bruder Gaius Gracchus weiter. Auch er wollte Land verteilen. Außerdem sollten ärmere Bürger in Rom billiges Getreide bekommen. 121 v. Chr. kam er im Kampf mit seinen Gegnern ums Leben. Die beiden Brüder heißen zusammen **die Gracchen**.
+
+            **Ein neues Heer.** Um 107 v. Chr. brauchte der Feldherr (Anführer des Heeres) Marius mehr Soldaten. Deshalb nahm er auch arme Männer auf und machte das Heer zu einem **Berufsheer**. Die Soldaten dienten für Sold, also Lohn, und hofften auf Land. Beides erwarteten sie von ihrem Feldherrn. Deshalb folgten sie ihm mehr als dem Staat. So konnte der Feldherr Sulla, ein Gegner von Marius, 88 v. Chr. mit seinen Soldaten sogar gegen Rom ziehen. Seine Gegner hatten ihm den Befehl in einem Krieg wegnehmen und Marius geben wollen.
+
+            **Aufstand der Sklaven.** Auch die Sklaven litten. Sie wollten frei sein. Von 73 bis 71 v. Chr. kämpften viele von ihnen unter dem Sklaven Spartacus gegen Rom. Am Ende besiegte sie das römische Heer. Spartacus fiel im Kampf, viele Gefangene wurden am Kreuz hingerichtet.
+
+            **Bürgerkriege.** Nicht nur Sklaven griffen zu den Waffen. Auch die Römer kämpften gegeneinander, weil mächtige Männer mit ihren Heeren um die Macht stritten. Die Republik, der Staat ohne König, konnte ihren Streit nicht mehr friedlich lösen. Sie war in einer Krise.
+          en: |
+            **Land in few hands.** The conquests brought loot and many slaves to Rome. Rich Romans bought more and more land. So huge estates arose on which slaves had to work.
+
+            **Farmers without farms.** Many small farmers (farmers with little land) served in the army for a long time. Because they were away, their farms fell into ruin. In the end they lost their land and moved to the city of Rome as poor people.
+
+            **Quarrel over land.** In 133 BC Tiberius Gracchus wanted to help them. He was a **tribune of the people**, an official who was meant to protect ordinary citizens. He wanted to give state land (land that belonged to the state) to poor citizens.
+
+            **The opponents.** Many senators were among the rich landowners. (The **senate** was the council of the republic.) They had been using state land for a long time and wanted to keep it. In the quarrel senators and their followers beat Tiberius to death.
+
+            **The second brother.** Later his brother Gaius Gracchus carried on. He too wanted to share out land. In addition, poorer citizens in Rome were to get cheap grain. In 121 BC he lost his life in the fight with his opponents. The two brothers together are called **the Gracchi**.
+
+            **A new army.** About 107 BC the general (leader of the army) Marius needed more soldiers. So he took in poor men as well and turned the army into a **professional army**. The soldiers served for pay and hoped for land. They expected both from their general. So they followed him more than the state. This is how the general Sulla, an opponent of Marius, could even march on Rome with his soldiers in 88 BC. His opponents had wanted to take the command in a war away from him and give it to Marius.
+
+            **Revolt of the slaves.** The slaves suffered too. They wanted to be free. From 73 to 71 BC many of them fought against Rome under the slave Spartacus. In the end the Roman army defeated them. Spartacus fell in battle, and many prisoners were executed on the cross.
+
+            **Civil wars.** It was not only slaves who took up arms. Romans also fought each other because powerful men with their armies struggled for power. The republic, the state without a king, could no longer settle its quarrels peacefully. It was in a crisis.
+      - type: definition
+        term:
+          de: Berufsheer
+          en: Professional army
+        explanation:
+          de: Ein Heer, dessen Soldaten Sold (Lohn) bekommen und viele Jahre dienen. Es gehorcht oft mehr seinem Feldherrn als dem Staat.
+          en: An army whose soldiers receive pay and serve many years. It often obeys its general more than the state.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: krise-kette
+        text:
+          de: Bringe die Ursachenkette in die richtige Reihenfolge. Die früheste Ursache steht oben.
+          en: Put the chain of causes in the right order. The earliest cause comes first.
+        items:
+          - de: Rom erobert viele Länder.
+            en: Rome conquers many lands.
+          - de: Reiche Römer kaufen Land und lassen Sklaven darauf arbeiten.
+            en: Rich men buy land and have slaves work on it.
+          - de: Kleinbauern verlieren ihre Höfe und ziehen in die Stadt.
+            en: Small farmers lose their farms and move to the city.
+          - de: Tiberius Gracchus will Land an arme Bürger verteilen.
+            en: Tiberius Gracchus wants to give land to poor citizens.
+        explanation:
+          de: Die Eroberungen machten die Reichen reicher. Viele Kleinbauern gerieten dagegen in Not, und deshalb kam es zum Streit um das Land.
+          en: The conquests made the rich richer. Many small farmers, however, fell into hardship, and that is why there was a quarrel over land.
+      - type: matching
+        id: krise-personen
+        text:
+          de: Ordne jede Person oder Gruppe ihrer Rolle in der Krise zu.
+          en: Match each person or group to their role in the crisis.
+        pairs:
+          - left:
+              de: Tiberius Gracchus
+              en: Tiberius Gracchus
+            right:
+              de: wollte Land an arme Bürger verteilen
+              en: wanted to give land to poor citizens
+          - left:
+              de: Marius
+              en: Marius
+            right:
+              de: machte das Heer zu einem Berufsheer
+              en: made the army a professional army
+          - left:
+              de: Sulla
+              en: Sulla
+            right:
+              de: zog mit seinem Heer gegen Rom
+              en: marched on Rome with his army
+          - left:
+              de: Spartacus
+              en: Spartacus
+            right:
+              de: führte einen Aufstand von Sklaven an
+              en: led a revolt of slaves
+        explanation:
+          de: Alle vier zeigen, dass die Republik den Streit nicht mehr friedlich lösen konnte.
+          en: All four show that the republic could no longer settle its quarrels peacefully.
+      - id: berufsheer-gefahr
+        type: single-choice
+        text:
+          de: Warum war ein Berufsheer für die Republik gefährlich?
+          en: Why was a professional army dangerous for the republic?
+        options:
+          - text:
+              de: Die Berufssoldaten verlangten so viel Sold, dass der Staat kein Geld mehr hatte
+              en: Professional soldiers demanded so much pay that the state ran out of money
+            correct: false
+            info:
+              de: Die Eroberungen brachten viel Beute. Das Geld war nicht das Problem.
+              en: The conquests brought much loot. Money was not the problem.
+          - text:
+              de: Die Soldaten folgten eher ihrem Feldherrn als dem Staat, auch im Kampf gegen Rom
+              en: The soldiers followed their general rather than the state, even in a fight against Rome
+            correct: true
+            info:
+              de: Sie erhofften sich Sold und Land vom Feldherrn. Deshalb waren sie ihm treu.
+              en: They hoped for pay and land from the general. So they were loyal to him.
+          - text:
+              de: Die Soldaten waren schlecht ausgebildet und verloren deshalb oft wichtige Schlachten
+              en: The soldiers were badly trained and therefore often lost important battles
+            correct: false
+            info:
+              de: Sie waren gut ausgebildet. Das Problem war ihre Treue.
+              en: They were well trained. The problem was their loyalty.
+        explanation:
+          de: Wer die Soldaten bezahlte und versorgte, dem folgten sie. Das schwächte die Republik.
+          en: Soldiers followed whoever paid them and provided for them. That weakened the republic.
+      - id: krise-ursachen
+        type: multiple-choice
+        text:
+          de: Was gehörte zu den Ursachen der Krise? Wähle alle passenden Antworten.
+          en: What was among the causes of the crisis? Choose all that fit.
+        options:
+          - text:
+              de: Soldaten, die ihrem Feldherrn folgten
+              en: Soldiers who followed their general
+            correct: true
+            info:
+              de: Daraus entstanden Bürgerkriege.
+              en: Civil wars arose from that.
+          - text:
+              de: Riesige Landgüter, auf denen Sklaven arbeiteten
+              en: Huge estates on which slaves worked
+            correct: true
+            info:
+              de: Kleinbauern verloren dabei ihr Land.
+              en: Small farmers lost their land in the process.
+          - text:
+              de: Verlorene Kriege, durch die Rom viel Land abgeben musste
+              en: Lost wars through which Rome had to give up much land
+            correct: false
+            info:
+              de: Rom gewann damals viel Land dazu. Schwierig wurde es durch die Folgen der Siege.
+              en: Rome gained much land at that time. The trouble came from the results of the victories.
+          - text:
+              de: Streit um die Verteilung von Land
+              en: Quarrel over the sharing of land
+            correct: true
+            info:
+              de: Darüber stritten die Gracchen (die Brüder Tiberius und Gaius Gracchus) und ihre Gegner.
+              en: The Gracchi (the brothers Tiberius and Gaius Gracchus) and their opponents fought over it.
+        explanation:
+          de: "Die Krise entstand, weil Rom so viel erobert hatte. Die Siege brachten Reichtum für wenige, viele Sklaven und mächtige Feldherren."
+          en: "The crisis arose because Rome had conquered so much. The victories brought wealth for a few, many slaves and powerful generals."
+      - id: gracchen-ende
+        type: single-choice
+        text:
+          de: Warum wurden viele Senatoren (Mitglieder des Senats, des Rats der Republik) zu Gegnern von Tiberius und Gaius Gracchus?
+          en: Why did many senators (members of the senate, the council of the republic) become opponents of Tiberius and Gaius Gracchus?
+        options:
+          - text:
+              de: Die Brüder wollten, dass Rom weniger Kriege gegen andere führt
+              en: The brothers wanted Rome to wage fewer wars against others
+            correct: false
+            info:
+              de: Ihre Reformen betrafen das Land, nicht die Kriege.
+              en: Their reforms were about land, not about wars.
+          - text:
+              de: Die Brüder wollten den Senat abschaffen und Könige werden
+              en: The brothers wanted to abolish the senate and become kings
+            correct: false
+            info:
+              de: Es gibt keinen Beleg für Königspläne. Es ging um Land.
+              en: There is no evidence of plans for kingship. It was about land.
+          - text:
+              de: Die Brüder wollten Armen Staatsland geben, das Reiche nutzten
+              en: The brothers wanted to give the poor state land the rich used
+            correct: true
+            info:
+              de: Reiche Landbesitzer hätten dadurch Land und Macht verloren.
+              en: Rich landowners would lose land and power.
+        explanation:
+          de: Die Gracchen wollten den Reichen etwas wegnehmen, was diese für sich behalten wollten. Deshalb wehrten sich ihre Gegner, und beide Brüder kamen im Streit ums Leben.
+          en: The Gracchi wanted to take from the rich something the rich wanted to keep. So their opponents fought back, and both brothers lost their lives in the quarrel.

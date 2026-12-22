@@ -1,0 +1,416 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Römische Republik
+  en: The Roman Republic
+description:
+  de: Beschreiben, wie die Republik mit Konsuln, Senat und Volksversammlung aufgebaut war.
+  en: Describe how the republic was built, with consuls, senate and assembly.
+competencies:
+  - roemische-republik
+scope:
+  de: |
+    In der Republik gab es zwei Konsuln, die nur ein Jahr amtierten und das Heer führten, damit keiner allein herrschte. Der Senat aus etwa 600 erfahrenen Männern auf Lebenszeit beriet sie. Die Volksversammlung der Bürger wählte die Beamten und beschloss Gesetze. In Notlagen ernannten die Konsuln früher für höchstens sechs Monate einen Diktator; Sulla und Caesar hielten später diese Frist nicht ein. Der Grieche Polybios sah in dieser Ordnung Königliches, Aristokratisches und Demokratisches gemischt. Weitere Ämter und das genaue Wahlverfahren werden nicht behandelt.
+  en: |
+    In the republic there were two consuls, who served for only one year and led the army, so that no one ruled alone. The senate of about 600 experienced men, members for life, advised them. The citizens' assembly elected the officials and passed laws. In emergencies the consuls once appointed a dictator for six months at most; Sulla and Caesar later did not keep to this limit. The Greek Polybius saw this order as a mixture of royal, aristocratic and democratic elements. Other offices and the exact voting procedure are not covered.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Grieche über Rom
+      en: A Greek on Rome
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Rom ist eine **Republik**: Es hat keinen König, und die Bürger wählen Männer in die Ämter. Gaius Marcius hilft einem Freund, der gewählt werden will. Marcia hört zu und fragt: „Wer hat in Rom überhaupt etwas zu sagen?“
+
+            Gaius zeigt ihr, was der Grieche Polybios darüber geschrieben hat. Drei Wörter brauchst du dafür: Die zwei **Konsuln** hatten die höchsten Ämter. Der **Senat** war der Rat der Republik. „Aristokratisch“ heißt: Wenige Vornehme herrschen.
+
+            Polybios fragt nach Roms **Ordnung**, also danach, wie der Staat aufgebaut ist. **Gemischt** wäre eine Ordnung, in der mehrere Herrschaftsformen zugleich vorkommen.
+          en: |
+            **Rome, in the year 63 BC.** Rome is a **republic**: it has no king, and the citizens elect men to the offices. Gaius Marcius is helping a friend who wants to be elected. Marcia listens and asks: “Who has any say in Rome at all?”
+
+            Gaius shows her what the Greek Polybius wrote about this. You need three words for it: the two **consuls** held the highest offices. The **senate** was the council of the republic. “Aristocratic” means: a few nobles rule.
+
+            Polybius asks about Rome's **order**, that is, how the state is built. An order is **mixed** if several forms of government appear in it at the same time.
+      - type: quote
+        text:
+          de: Blickt man auf die Macht der Konsuln, so erscheint die Ordnung ganz königlich. Blickt man auf den Senat, erscheint sie aristokratisch. Und blickt man auf die Macht des Volkes, erscheint sie demokratisch.
+          en: If you look at the power of the consuls, the order seems wholly royal. If you look at the senate, it seems aristocratic. And if you look at the power of the people, it seems democratic.
+        origin:
+          author: Polybios
+          work:
+            de: Historien 6,11 (eigene Übersetzung, sinngemäß)
+            en: Histories 6,11 (own translation, in sense)
+          year:
+            de: um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)
+            en: about 150 BC
+        source:
+          de: Griechischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
+          en: Greek text in the public domain, English version own translation
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wozu schrieb er? Das Quellenkärtchen beantwortet es. Eine **Tradition** ist eine Quelle, die absichtlich für andere geschrieben wurde. Ein **Überrest** ist zufällig übrig geblieben.
+          en: |
+            What did he write it for? The source card answers this. A **tradition** is a source that was written on purpose for others. **Remains** were left over by chance.
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Polybios über Roms Ordnung"
+          en: "Source card: Polybius on Rome's order"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Abschnitt aus einem Geschichtswerk über den Aufstieg Roms
+              en: A passage from a history of the rise of Rome
+          - - de: Wer?
+              en: Who?
+            - de: Polybios, ein Grieche, der lange in Rom lebte (echt)
+              en: Polybius, a Greek who lived in Rome for a long time (real)
+          - - de: Wann?
+              en: When?
+            - de: um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)
+              en: about 150 BC (describes the time about 216 BC)
+          - - de: Für wen?
+              en: For whom?
+            - de: Für griechische Leser
+              en: For Greek readers
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte seinen Lesern erklären, warum Rom so erfolgreich wurde.
+              en: He wanted to explain to his readers why Rome became so successful.
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
+              en: Remains (unintentional) or tradition (intentional)?
+            - de: "Tradition: absichtlich für Leser geschrieben"
+              en: "Tradition: written on purpose for readers"
+  - type: section
+    id: erklaerung
+    title:
+      de: Wer was in der Republik tat
+      en: Who did what in the republic
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Jeder Kasten ist eine Gruppe, ein Amt oder eine Versammlung. Farbe und Rand zeigen die Art. Die Pfeile stehen darunter als Sätze, auf breiten Bildschirmen auch zwischen den Kästen. Anklicken musst du nichts.
+
+            Durchgestrichen ist, was es nicht mehr gab. Das betrifft den **Diktator**, ein Amt für Notzeiten: Zur Zeit von Gaius nutzte man es in der alten Form nicht mehr.
+          en: |
+            Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Each box is a group, an office or an assembly. Colour and border show which. The arrows are written as sentences below, on wide screens they also run between the boxes. There is nothing to click.
+
+            Crossed out is what no longer happened. This concerns the **dictator**, an office for emergencies: in the time of Gaius it was no longer used in its old form.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: volk
+              art: volk
+              platz: unten
+              name:
+                de: Bürger
+                en: Citizens
+              zeile:
+                de: Männer mit Bürgerrecht
+                en: men with citizenship
+              satzVon:
+                de: Die Bürger
+                en: The citizens
+              satzNach:
+                de: die Bürger
+                en: the citizens
+              mehrzahl: true
+            - id: versammlung
+              art: versammlung
+              platz: rechts
+              name:
+                de: Volksversammlung
+                en: Assembly
+              zeile:
+                de: wählt die Beamten
+                en: elects the officials
+              satzVon:
+                de: Die Volksversammlung
+                en: The assembly
+              satzNach:
+                de: die Volksversammlung
+                en: the assembly
+            - id: konsuln
+              art: amt
+              platz: oben
+              name:
+                de: Zwei Konsuln
+                en: Two consuls
+              zeile:
+                de: ein Jahr, führen das Heer
+                en: one year, lead the army
+              satzVon:
+                de: Die Konsuln
+                en: The consuls
+              satzNach:
+                de: die Konsuln
+                en: the consuls
+              mehrzahl: true
+            - id: senat
+              art: versammlung
+              platz: links
+              name:
+                de: Senat
+                en: Senate
+              zeile:
+                de: etwa 600, lebenslang
+                en: about 600, for life
+              satzVon:
+                de: Der Senat
+                en: The senate
+              satzNach:
+                de: den Senat
+                en: the senate
+            - id: diktator
+              art: amt
+              platz: mitte
+              name:
+                de: Diktator
+                en: Dictator
+              zeile:
+                de: früher, in Not
+                en: in the past
+              satzVon:
+                de: Der Diktator
+                en: The dictator
+              satzNach:
+                de: den Diktator
+                en: the dictator
+          pfeile:
+            - von: volk
+              nach: versammlung
+              verb: bildet
+            - von: versammlung
+              nach: konsuln
+              verb: waehlt
+            - von: senat
+              nach: konsuln
+              verb: beraet
+            - von: konsuln
+              nach: diktator
+              verb: ernennt
+              weg:
+                de: etwa 200 v. Chr.
+                en: about 200 BC
+          verben:
+            - id: bildet
+              text:
+                de: bildet
+                en: forms
+              mehr:
+                de: bilden
+                en: form
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+            - id: beraet
+              text:
+                de: berät
+                en: advises
+              mehr:
+                de: beraten
+                en: advise
+            - id: ernennt
+              text:
+                de: ernennt
+                en: appoints
+              mehr:
+                de: ernennen
+                en: appoint
+          texte:
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum})"
+              en: "{satz} (No longer since {datum})"
+            weg:
+              de: bis
+              en: until
+            titel:
+              de: "Schaubild: Die Römische Republik um 63 v. Chr."
+              en: "Diagram: the Roman Republic about 63 BC"
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
+        nojs:
+          de: "Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 600 Männern auf Lebenszeit berät die Konsuln. Früher ernannten die Konsuln in einer Notlage einen Diktator für höchstens sechs Monate. Seit etwa 200 v. Chr. geschah das nicht mehr."
+          en: "Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 600 men for life advises the consuls. In the past the consuls appointed a dictator for six months at most in an emergency. From about 200 BC this no longer happened."
+      - type: text
+        text:
+          de: |
+            Die zwei **Konsuln** leiteten den Staat und führten das Heer. Die Römer wollten keinen König mehr. Deshalb gab es immer zwei Konsuln, und sie blieben nur ein Jahr im Amt. So sollte keiner zu mächtig werden.
+
+            Der **Senat** beriet die Konsuln. In ihm saßen etwa 600 Männer, die viel Erfahrung hatten, weil die meisten von ihnen früher selbst ein Amt gehabt hatten. Senatoren blieben sie ihr Leben lang.
+
+            Die **Volksversammlung** war die Versammlung der Bürger. Sie wählte die Beamten, also die Männer in den Ämtern, und beschloss Gesetze.
+
+            In großer Gefahr musste schnell entschieden werden. Deshalb ernannten die Konsuln in der älteren Republik einen **Diktator**. Er entschied fast allein, aber höchstens sechs Monate lang. Später machten sich zwei mächtige Feldherren, also Anführer von Heeren, selbst zu Diktatoren und hielten diese Frist nicht ein: Sulla im Jahr 82 v. Chr. und einige Jahrzehnte danach Caesar.
+          en: |
+            The two **consuls** led the state and led the army. The Romans did not want a king any more. That is why there were always two consuls, and they stayed in office only one year. So neither was meant to become too powerful.
+
+            The **senate** advised the consuls. It had about 600 men with much experience, because most of them had held an office before. They stayed senators for life.
+
+            The **assembly** was the meeting of the citizens. It elected the officials, the men in the offices, and passed laws.
+
+            In great danger, decisions had to be made fast. So in the older republic the consuls appointed a **dictator**. He decided almost alone, but for six months at most. Later two powerful generals, leaders of armies, made themselves dictators and did not keep to this limit: Sulla in 82 BC and Caesar some decades after that.
+      - type: definition
+        term:
+          de: Konsul
+          en: Consul
+        explanation:
+          de: Einer der zwei höchsten Beamten der Republik. Die Konsuln wurden für ein Jahr gewählt.
+          en: One of the two highest officials of the republic. The consuls were elected for one year.
+      - type: definition
+        term:
+          de: Senat
+          en: Senate
+        explanation:
+          de: Der Rat der Republik mit etwa 600 erfahrenen Männern, die auf Lebenszeit Mitglied blieben.
+          en: The council of the republic with about 600 experienced men who stayed members for life.
+      - type: definition
+        term:
+          de: Diktator
+          en: Dictator
+        explanation:
+          de: In Rom ein Amt für Notzeiten. Ein Diktator blieb höchstens sechs Monate im Amt.
+          en: In Rome an office for emergencies. A dictator stayed in office for six months at most.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: organ-aufgabe
+        text:
+          de: Ordne jedem Amt, Rat oder jeder Versammlung der Römischen Republik die passende Aufgabe zu.
+          en: Match each office, council or meeting of the Roman Republic to its task.
+        pairs:
+          - left:
+              de: Konsuln
+              en: Consuls
+            right:
+              de: führen das Heer und leiten den Staat ein Jahr lang
+              en: lead the army and lead the state for one year
+          - left:
+              de: Senat
+              en: Senate
+            right:
+              de: berät die Konsuln, Mitglieder bleiben auf Lebenszeit
+              en: advises the consuls, members stay for life
+          - left:
+              de: Volksversammlung
+              en: Assembly
+            right:
+              de: wählt die Beamten und beschließt Gesetze
+              en: elects the officials and passes laws
+          - left:
+              de: Diktator
+              en: Dictator
+            right:
+              de: entscheidet in Not für höchstens sechs Monate fast allein
+              en: decides almost alone in an emergency for six months at most
+        explanation:
+          de: Die Aufgaben waren verteilt, damit niemand auf Dauer allein herrschte.
+          en: The tasks were shared out so that nobody ruled alone for good.
+      - id: polybios-senat
+        type: single-choice
+        text:
+          de: "Polybios nennt die Ordnung Roms „gemischt“: Die Konsuln wirken königlich, der Senat aristokratisch, das Volk demokratisch. Was meint er damit?"
+          en: "Polybius calls Rome's order “mixed”: the consuls seem royal, the senate aristocratic, the people democratic. What does he mean?"
+        options:
+          - text:
+              de: Die Konsuln herrschten als Könige, Senat und Volk berieten sie dabei
+              en: The consuls ruled as kings, and senate and people advised them
+            correct: false
+            info:
+              de: Das Volk wählte die Beamten, und Konsuln waren keine Könige.
+              en: The people elected the officials, and consuls were not kings.
+          - text:
+              de: Rom wechselte von Jahr zu Jahr zwischen König, Adel und Volksherrschaft
+              en: From year to year Rome switched between king, nobility and people
+            correct: false
+            info:
+              de: Die Teile bestanden nebeneinander, sie lösten einander nicht ab.
+              en: The parts existed side by side; they did not replace each other.
+          - text:
+              de: "Die Macht ist verteilt: Konsuln, Senat und Volk haben jeweils einen Teil"
+              en: "Power is shared: consuls, senate and people each have a part"
+            correct: true
+            info:
+              de: So hält jeder Teil die anderen in Grenzen. Darin sah Polybios die Stärke Roms.
+              en: So each part keeps the others within limits. Polybius saw Rome's strength in this.
+        explanation:
+          de: "Polybios sieht in der Republik alle drei Formen gemischt: Konsuln, Senat und Volk."
+          en: "Polybius sees all three forms mixed in the republic: consuls, senate and people."
+      - type: number
+        id: diktator-monate
+        text:
+          de: Wie viele Monate durfte ein Diktator in der älteren Republik höchstens im Amt bleiben?
+          en: For how many months at most could a dictator stay in office in the older republic?
+        answer: 6
+        tolerance: 0
+        unit:
+          de: Monate
+          en: months
+        explanation:
+          de: Sechs Monate. Das Amt war nur für Notzeiten gedacht, deshalb sollte daraus keine dauerhafte Herrschaft werden.
+          en: Six months. The office was only for emergencies, so it was not meant to become permanent rule.
+      - id: konsul-lebenslang
+        type: single-choice
+        text:
+          de: Warum gab es immer zwei Konsuln, die nur ein Jahr im Amt blieben?
+          en: Why were there always two consuls who stayed in office only one year?
+        options:
+          - text:
+              de: Damit die Macht geteilt war und Rom nicht wieder einen König bekam
+              en: So that power was shared and Rome did not get a king again
+            correct: true
+            info:
+              de: Die Römer hatten ihre Könige vertrieben und wollten nicht, dass wieder einer allein herrschte.
+              en: The Romans had driven out their kings and did not want one man to rule alone again.
+          - text:
+              de: Damit die einfachen Bürger einen Konsul neben dem der Adligen hatten
+              en: So that ordinary citizens had a consul of their own beside the nobles'
+            correct: false
+            info:
+              de: Ein Konsul aus den Reihen der Plebejer, also der nicht adligen Bürger, kam erst viel später.
+              en: A consul from the plebeians, the citizens who were not nobles, came only much later.
+          - text:
+              de: Damit Rom zwei Heere zugleich in verschiedene Kriege schicken konnte
+              en: So that Rome could send two armies into different wars at once
+            correct: false
+            info:
+              de: Zwei Heere zu führen war möglich, aber nicht der Grund für zwei Konsuln.
+              en: Leading two armies was possible, but it was not the reason for two consuls.
+        explanation:
+          de: Zwei Konsuln und nur ein Jahr im Amt sollten verhindern, dass einer auf Dauer allein herrschte.
+          en: Two consuls and one year in office were meant to prevent one man from ruling alone for good.

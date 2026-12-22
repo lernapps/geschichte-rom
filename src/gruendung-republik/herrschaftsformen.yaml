@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Herrschaftsformen
+  en: Forms of government
+description:
+  de: Monarchie, Aristokratie und Demokratie unterscheiden und die Zeiten Roms einordnen.
+  en: Tell monarchy, aristocracy and democracy apart and place the periods of Rome.
+competencies:
+  - herrschaftsformen
+scope:
+  de: |
+    Herrschaftsformen lassen sich danach ordnen, wer entscheidet: einer (Monarchie), wenige vornehme Familien (Aristokratie) oder viele Bürger (Demokratie). Rom hatte nach der Überlieferung zuerst Könige, ab 509 v. Chr. die Republik mit gewählten Beamten auf Zeit und ab 27 v. Chr. Kaiser. Auch in einer Demokratie wie Athen durften nicht alle mitbestimmen. Spätere oder heutige Staatsformen gehören nicht dazu.
+  en: |
+    Forms of rule can be sorted by who decides: one person (monarchy), a few noble families (aristocracy) or many citizens (democracy). According to tradition Rome first had kings, from 509 BC the republic with officials elected for a limited time, and from 27 BC emperors. Even in a democracy like Athens not everyone had a say. Later or present-day forms of government are not covered.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer herrscht eigentlich?
+      en: Who actually rules?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Rom, im Jahr 63 v. Chr.** Am Abend erzählt der Senator Gaius Marcius (erfunden), ein Mitglied im Senat, dem Rat der Republik, seinen Kindern: „Früher hatte Rom Könige. Dann haben wir sie vertrieben.“ Marcia fragt: „Und wer herrscht jetzt?“ Er antwortet mit einer Gegenfrage: „Wer entscheidet bei uns: einer, wenige oder viele?“
+          en: |
+            **Rome, in the year 63 BC.** In the evening the senator Gaius Marcius (invented), a member of the senate, the council of the republic, tells his children: “Rome used to have kings. Then we drove them out.” Marcia asks: “And who rules now?” He answers with a question: “Who decides here: one person, a few, or many?”
+  - type: section
+    id: erklaerung
+    title:
+      de: Einer, wenige, viele
+      en: One, a few, many
+    blocks:
+      - type: text
+        text:
+          de: |
+            Gaius fragt nach der **Herrschaftsform**, also nach der Art, wie ein Staat regiert wird. Um die Formen zu ordnen, fragt man: **Wer entscheidet?**
+
+            In einer **Monarchie** herrscht ein Einzelner, zum Beispiel ein König oder ein Pharao. In einer **Aristokratie** herrschen wenige, meist vornehme Familien. In einer **Demokratie** entscheiden viele, nämlich die Bürger selbst.
+
+            Die Tabelle beantwortet für jede der drei Formen: Wer entscheidet, und wo gab es das?
+          en: |
+            Gaius is asking about the **form of government**, the way a state is ruled. To sort the forms, you ask: **Who decides?**
+
+            In a **monarchy** one person rules, for example a king or a pharaoh. In an **aristocracy** a few rule, usually noble families. In a **democracy** many decide, namely the citizens themselves.
+
+            The table answers for each of the three forms: Who decides, and where was this the case?
+      - type: table
+        caption:
+          de: Wer herrscht? Drei Formen im Vergleich
+          en: Who rules? Three forms compared
+        header:
+          - de: Form
+            en: Form
+          - de: Wer?
+            en: Who?
+          - de: Beispiel
+            en: Example
+        rowHeaders: true
+        rows:
+          - - de: Monarchie
+              en: Monarchy
+            - de: einer
+              en: one
+            - de: Ägypten
+              en: Egypt
+          - - de: Aristokratie
+              en: Aristocracy
+            - de: wenige
+              en: a few
+            - de: frühe Städte
+              en: early cities
+          - - de: Demokratie
+              en: Democracy
+            - de: viele
+              en: many
+            - de: Athen
+              en: Athens
+      - type: definition
+        term:
+          de: Monarchie
+          en: Monarchy
+        explanation:
+          de: Die Herrschaft eines Einzelnen, zum Beispiel eines Königs.
+          en: Rule by one person, for example a king.
+      - type: definition
+        term:
+          de: Aristokratie
+          en: Aristocracy
+        explanation:
+          de: Die Herrschaft von wenigen vornehmen Familien.
+          en: Rule by a few noble families.
+      - type: definition
+        term:
+          de: Demokratie
+          en: Democracy
+        explanation:
+          de: Die Herrschaft der Bürger, die selbst mitbestimmen.
+          en: Rule by the citizens, who have a say themselves.
+      - type: text
+        text:
+          de: |
+            Rom wurde nacheinander auf verschiedene Arten regiert. Nach der Überlieferung, also nach dem, was die Römer weitererzählten, herrschten zuerst Könige.
+
+            509 v. Chr. vertrieben die Römer den letzten König. Dann begann die **Republik**: Die Bürger wählten Beamte, die den Staat nur für eine bestimmte Zeit führten. Die Republik sollte verhindern, dass einer allein herrscht. Trotzdem gewann später ein Mann so viel Macht: Seit 27 v. Chr. herrschte wieder ein Einzelner, der Kaiser.
+
+            Man könnte denken: In einer Demokratie bestimmen alle mit. Athen zeigt, dass das nicht stimmen muss. Dort stimmten auch arme Bürger ab. Frauen, Fremde und Sklaven aber durften nicht abstimmen.
+          en: |
+            Rome was ruled in different ways, one after the other. According to tradition, that is, what the Romans passed on, kings ruled first.
+
+            In 509 BC the Romans drove out the last king. Then the **republic** began: the citizens elected officials who led the state only for a set time. The republic was meant to prevent one man from ruling alone. Yet later one man gained that much power: from 27 BC one person ruled again, the emperor.
+
+            You might think that in a democracy everyone has a say. Athens shows that this need not be true. There even poor citizens voted. But women, foreigners and slaves could not vote.
+      - type: definition
+        term:
+          de: Republik
+          en: Republic
+        explanation:
+          de: "Ein Staat ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit im Amt waren."
+          en: "A state without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who were in office only for a set time."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: form-zuordnen
+        text:
+          de: Ordne jede Beschreibung der passenden Herrschaftsform zu.
+          en: Match each description to the right form of government.
+        pairs:
+          - left:
+              de: Der Pharao entscheidet allein.
+              en: The pharaoh decides alone.
+            right:
+              de: Monarchie
+              en: Monarchy
+          - left:
+              de: Wenige vornehme Familien bestimmen, was geschieht.
+              en: A few noble families decide what happens.
+            right:
+              de: Aristokratie
+              en: Aristocracy
+          - left:
+              de: Die Bürger stimmen in einer Versammlung selbst ab.
+              en: The citizens vote themselves in an assembly.
+            right:
+              de: Demokratie
+              en: Democracy
+        explanation:
+          de: "Entscheidend ist die Frage: Wer entscheidet, einer, wenige oder viele?"
+          en: "What counts is the question: who decides, one, a few or many?"
+      - type: ordering
+        id: rom-zeiten
+        text:
+          de: Bringe die Zeiten Roms in die richtige Reihenfolge. Die früheste steht oben.
+          en: Put the periods of Rome in the right order. The earliest comes first.
+        items:
+          - de: Königszeit
+            en: Time of the kings
+          - de: Republik
+            en: Republic
+          - de: Kaiserzeit
+            en: Imperial age
+        explanation:
+          de: Nach der Überlieferung endete die Königszeit 509 v. Chr., weil die Römer den König vertrieben. Die Republik dauerte bis 27 v. Chr. Dann begann die Kaiserzeit.
+          en: According to tradition the time of the kings ended in 509 BC, because the Romans drove out the king. The republic lasted until 27 BC. Then the imperial age began.
+      - id: athen-demokratie
+        type: single-choice
+        text:
+          de: Athen um 430 v. Chr. nennt man eine Demokratie. Frauen und Sklaven durften aber nicht abstimmen. Wie passt das zusammen?
+          en: Athens about 430 BC is called a democracy. Yet women and slaves could not vote. How does that fit?
+        options:
+          - text:
+              de: Frauen und Sklaven stimmten mit, aber in einer eigenen Versammlung
+              en: Women and slaves voted too, but in an assembly of their own
+            correct: false
+            info:
+              de: Frauen und Sklaven durften gar nicht abstimmen.
+              en: Women and slaves could not vote at all.
+          - text:
+              de: Reiche Männer entschieden für die anderen, es war also eine Aristokratie
+              en: Rich men decided for the others, so it was really an aristocracy
+            correct: false
+            info:
+              de: Auch ärmere Bürger stimmten in der Volksversammlung ab.
+              en: Poorer citizens voted in the assembly too.
+          - text:
+              de: Die Bürger entschieden selbst, doch viele Menschen galten nicht als Bürger
+              en: The citizens decided themselves, yet many people did not count as citizens
+            correct: true
+            info:
+              de: "So war es: Viele entschieden, aber nicht alle Menschen waren Bürger."
+              en: "That is how it was: many decided, but not everyone was a citizen."
+        explanation:
+          de: "Demokratie hieß dort: Viele Bürger entscheiden. Regeln legten fest, wer Bürger war, und diese Regeln schlossen viele Menschen aus."
+          en: "Democracy there meant: many citizens decide. Rules said who was a citizen, and these rules excluded many people."
+      - id: aristokratie-einer
+        type: single-choice
+        text:
+          de: In einer Stadt entscheiden fünf Adelsfamilien alles. Die übrigen Einwohner dürfen nicht mitbestimmen. Welche Herrschaftsform ist das?
+          en: In a city five noble families decide everything. The other inhabitants may not have a say. Which form of government is this?
+        options:
+          - text:
+              de: Aristokratie
+              en: Aristocracy
+            correct: true
+            info:
+              de: Wenige Vornehme herrschen.
+              en: A few nobles rule.
+          - text:
+              de: Demokratie
+              en: Democracy
+            correct: false
+            info:
+              de: In einer Demokratie entscheiden viele Bürger selbst.
+              en: In a democracy many citizens decide themselves.
+          - text:
+              de: Monarchie
+              en: Monarchy
+            correct: false
+            info:
+              de: In einer Monarchie herrscht ein Einzelner, nicht mehrere Familien.
+              en: In a monarchy one person rules, not several families.
+        explanation:
+          de: "Die Herrschaftsform hängt davon ab, wie viele entscheiden: einer, wenige oder viele."
+          en: "The form of government depends on how many decide: one, a few or many."

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gründung und Republik
+  en: Founding and Republic
+summary:
+  de: "Von der Gründungssage zur Republik: Wer in Rom herrschte und wer mitbestimmen durfte."
+  en: "From the founding legend to the republic: who ruled Rome and who had a say."
+pages: [vorwissen, gruendungssage, herrschaftsformen, republik, patrizier-plebejer, familie]

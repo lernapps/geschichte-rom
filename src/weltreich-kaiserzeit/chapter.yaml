@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vom Weltreich zur Kaiserzeit
+  en: From world empire to imperial age
+summary:
+  de: "Wie Rom sein Reich ausdehnte, warum die Republik in die Krise kam und wie ein Kaiser herrschte."
+  en: "How Rome expanded its empire, why the republic fell into crisis and how an emperor ruled."
+pages: [expansion, krise, caesar-augustus, leben-in-rom]
