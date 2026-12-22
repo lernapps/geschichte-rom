@@ -153,10 +153,10 @@ blocks:
               en: Why?
             - de: "Er spottet, weil das Volk sich mit Geschenken zufriedengibt und nicht mehr mitbestimmen will. Dabei übertreibt er."
               en: "He mocks because the people are content with gifts and no longer want a say. In doing so he exaggerates."
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: absichtlich für Leser geschrieben"
-              en: "Tradition (intentional): written on purpose for readers"
+              en: "Tradition: written on purpose for readers"
   - type: section
     id: uebung
     title:
@@ -173,8 +173,8 @@ blocks:
             image: images/insula.svg
             legend: false
             alt:
-              de: Zeichnung eines Mietshauses im Querschnitt mit fünf Stockwerken. Marke A liegt unten im Erdgeschoss, B in den unteren Stockwerken, C ganz oben unter dem Dach, D bei dem Brunnen vor dem Haus.
-              en: Drawing of a block of flats in cross-section with five floors. Marker A is on the ground floor, B on the lower floors, C right at the top under the roof, D at the fountain in front of the house.
+              de: Zeichnung eines Mietshauses im Querschnitt mit fünf Stockwerken. Marke 1 liegt unten im Erdgeschoss, 2 in den unteren Stockwerken, 3 ganz oben unter dem Dach, 4 bei dem Brunnen vor dem Haus.
+              en: Drawing of a block of flats in cross-section with five floors. Marker 1 is on the ground floor, 2 on the lower floors, 3 right at the top under the roof, 4 at the fountain in front of the house.
             caption:
               de: Zeichnung einer Insula
               en: Drawing of an insula
@@ -183,30 +183,30 @@ blocks:
               en: own drawing
             licence: CC0-1.0
             labels:
-              - marker: A
+              - marker: "1"
                 x: 36
                 y: 90
                 text:
                   de: Läden
                   en: Shops
-              - marker: B
+              - marker: "2"
                 x: 36
                 y: 62
                 text:
                   de: größere Wohnungen
                   en: larger flats
-              - marker: C
+              - marker: "3"
                 x: 36
                 y: 30
                 text:
                   de: kleine, heiße Zimmer
                   en: small, hot rooms
-              - marker: D
+              - marker: "4"
                 x: 86
                 y: 82
                 text:
-                  de: Wasserstelle
-                  en: water source
+                  de: Brunnen
+                  en: fountain
         pairsFrom: material
         explanation:
           de: Unten lagen Läden, darüber größere Wohnungen und ganz oben kleine, heiße Zimmer. Wasser holte man am Brunnen auf der Straße.

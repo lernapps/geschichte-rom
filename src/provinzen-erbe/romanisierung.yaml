@@ -39,15 +39,6 @@ blocks:
             name:
               de: Kaiserzeit
               en: Imperial age
-          frueher:
-            - name:
-                de: Ägypten
-                en: Egypt
-              jahr: -3000
-            - name:
-                de: Griechenland
-                en: Greece
-              jahr: -800
           ereignisse:
             - name:
                 de: Größte Ausdehnung des Reiches
@@ -72,8 +63,8 @@ blocks:
               de: ""
               en: ""
             satz:
-              de: "Zeitstrahl: Die römische Kaiserzeit von 27 v. Chr. bis 476 n. Chr., nach Ägypten und Griechenland."
-              en: "Timeline: the Roman imperial age from 27 BC to AD 476, after Egypt and Greece."
+              de: "Zeitstrahl: Die römische Kaiserzeit von 27 v. Chr. bis 476 n. Chr.."
+              en: "Timeline: the Roman imperial age from 27 BC to AD 476."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -102,11 +93,11 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Schon vor Rom:"
+              en: "Before Rome:"
         nojs:
-          de: "Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
-          en: "Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
+          de: "Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich."
+          en: "Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended."
   - type: section
     id: einstieg
     title:
@@ -158,8 +149,8 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text:
-          de: "Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Die Karte zeigt zwei Zeitpunkte. Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes entstand später rechts des Rheins, zwischen Rhein und Donau."
-          en: "How far did the Roman Empire reach, and where were Cologne and Trier? The map shows two points in time. Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes was built later east of the Rhine, between the Rhine and the Danube."
+          de: "Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Vergleiche auf der Karte die beiden Zeitpunkte: Was kommt 117 dazu? Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes, eine bewachte Grenze, entstand später rechts des Rheins, zwischen Rhein und Donau."
+          en: "How far did the Roman Empire reach, and where were Cologne and Trier? Compare the two points in time on the map: what is added in 117? Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes, a guarded border, was built later east of the Rhine, between the Rhine and the Danube."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -173,8 +164,8 @@ blocks:
           staende:
             - id: augustus
               name:
-                de: Im Jahr 14 n. Chr.
-                en: In AD 14
+                de: 14 n. Chr.
+                en: AD 14
               gebiete:
                 - latium
                 - italien
@@ -207,8 +198,8 @@ blocks:
                 nord: 56
             - id: trajan
               name:
-                de: Im Jahr 117
-                en: In AD 117
+                de: 117 n. Chr.
+                en: AD 117
               gebiete:
                 - latium
                 - italien
@@ -237,10 +228,9 @@ blocks:
                 - rom
                 - trier
                 - koeln
-                - london
               satz:
-                de: "117: Das Reich ist am größten. Dazu kommen Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins."
-                en: "117: The empire is at its largest. Britain, Dacia, Arabia, Mauretania and the land east of the Rhine have been added."
+                de: "117 n. Chr.: Das Reich ist am größten. Dazu kommen Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins."
+                en: "AD 117: The empire is at its largest. Britain, Dacia, Arabia, Mauretania and the land east of the Rhine have been added."
               ausschnitt:
                 west: -11
                 ost: 45
@@ -269,8 +259,8 @@ blocks:
               de: Karte des Römischen Reiches.
               en: Map of the Roman Empire.
         nojs:
-          de: "Karte des Römischen Reiches in zwei Ständen. 14: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins."
-          en: "Map of the Roman Empire in two stages. 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine."
+          de: "Karte des Römischen Reiches in zwei Ständen. 14 n. Chr.: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117 n. Chr.: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins."
+          en: "Map of the Roman Empire in two stages. AD 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. AD 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine."
       - type: definition
         term:
           de: Romanisierung
@@ -333,10 +323,10 @@ blocks:
               en: Why?
             - de: Er will Agricola loben. Dabei kritisiert er auch die römische Herrschaft.
               en: He wants to praise Agricola. In doing so he also criticises Roman rule.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Britannier."
-              en: "Intentional: written on purpose. We hear only the Roman here, not the Britons."
+              en: "Tradition: written on purpose. We hear only the Roman here, not the Britons."
   - type: section
     id: uebung
     title:

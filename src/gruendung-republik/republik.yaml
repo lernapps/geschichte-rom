@@ -86,7 +86,7 @@ blocks:
               en: Why?
             - de: Er wollte seinen Lesern erklären, warum Rom so erfolgreich wurde.
               en: He wanted to explain to his readers why Rome became so successful.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: absichtlich für Leser geschrieben"
               en: "Tradition: written on purpose for readers"
@@ -99,9 +99,13 @@ blocks:
       - type: text
         text:
           de: |
-            Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Unter dem Bild stehen die Pfeile als Sätze. Dort kommt auch der **Diktator** vor, ein Amt für Notzeiten. Zur Zeit von Gaius nutzte man dieses Amt in der alten Form nicht mehr. Deshalb ist der Pfeil zum Diktator durchgestrichen.
+            Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Jeder Kasten ist eine Gruppe, ein Amt oder eine Versammlung. Farbe und Rand zeigen die Art. Die Pfeile stehen darunter als Sätze, auf breiten Bildschirmen auch zwischen den Kästen. Anklicken musst du nichts.
+
+            Durchgestrichen ist, was es nicht mehr gab. Das betrifft den **Diktator**, ein Amt für Notzeiten: Zur Zeit von Gaius nutzte man es in der alten Form nicht mehr.
           en: |
-            Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Below the picture, the arrows are written as sentences. There you also find the **dictator**, an office for emergencies. In the time of Gaius this office was no longer used in its old form. That is why the arrow to the dictator is crossed out.
+            Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Each box is a group, an office or an assembly. Colour and border show which. The arrows are written as sentences below, on wide screens they also run between the boxes. There is nothing to click.
+
+            Crossed out is what no longer happened. This concerns the **dictator**, an office for emergencies: in the time of Gaius it was no longer used in its old form.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -233,8 +237,8 @@ blocks:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
             wegSatz:
-              de: "{satz} (Nicht mehr seit {datum}.)"
-              en: "{satz} (No longer since {datum}.)"
+              de: "{satz} (Nicht mehr seit {datum})"
+              en: "{satz} (No longer since {datum})"
             weg:
               de: bis
               en: until

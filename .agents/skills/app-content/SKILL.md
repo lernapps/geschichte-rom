@@ -69,6 +69,22 @@ Jahreszahlen „753 v. Chr.“, „um 100“; Jahrhunderte „16. Jahrhundert“
 - Schaubild (G-03): `vue-component SchaubildAnzeige`; Übung mit Quelle als `quote`.
 - Rückmeldung (`info`, `explanation`) sagt warum, verrät die Lösung nicht.
 
+## Components
+
+Bei der ersten Nutzung erklärt eine kurze Szene, was man sieht und was man bedienen kann; spätere Seiten nennen nur die
+Aufgabe. Eine Seite zeigt keine Marke, keinen Ort und keinen Legendeneintrag, den sie nicht braucht oder erklärt (Gebiete,
+die die Fläche der Karte füllen, bleiben). Eine Übung zielt nur auf Fehler, die die Seite vorher erklärt hat.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `gruendung-republik/gruendungssage` | nur ansehen | „große Zeiten“, dunkler Balken, Ausschnitt, „Eingetragen“ | „Maßstab: große Zeitleiste“, „Ausschnitt“ / „Close-up“, „Eingetragen:“, „Schon vor Rom:“ (`frueher` nur, wenn der Text Ägypten und Griechenland braucht) |
+| Karte (`KarteAnzeige`) | `weltreich-kaiserzeit/expansion` | Knöpfe über der Karte wechseln den Zeitpunkt (bei einem Stand keine) | Gebiet (Farbe mit Muster), Punkt = Ort, dicker Rand = neu, Buchstaben auf schmalen Bildschirmen | Knöpfe „Um 500 v. Chr.“, „264 v. Chr.“, „14 n. Chr.“, „117 n. Chr.“; „Stand der Karte“, „Gebiete:“, „Orte:“, „Neu:“; jedes Gebiet hat auf allen Karten dasselbe Muster (`rom-gebiete.yaml`), Nachbarn verschiedene |
+| Schaubild (`SchaubildAnzeige`) | `gruendung-republik/republik` | nur ansehen; schmal Kästen untereinander ohne Pfeile | Kasten, Pfeile als Sätze, durchgestrichen = gab es nicht mehr | „Schaubild: …“, „Die Pfeile als Sätze:“, „Volk“, „Amt“, „Versammlung“, „Herrscher“, „bis“; `wegSatz` ohne Punkt vor der Klammer (Datum endet auf „Chr.“) |
+| Bild mit Marken (`labelled-figure`) | `weltreich-kaiserzeit/expansion` (Übung), `leben-in-rom` | Zuordnen über die Marken | Marke | Marken sind Zahlen 1, 2, 3; gleiche Dinge heißen in Legende und Übung gleich |
+| Quellenkärtchen (`table`) | `gruendung-republik/gruendungssage` | nur lesen | Quelle, Überrest, Tradition | Zeilen „Was?“, „Wer?“, „Wann?“, „Für wen?“, „Warum?“, „Überrest (zufällig) oder Tradition (absichtlich)?“; englische Antworten beginnen mit „Remains:“, „Tradition:“ oder „Both:“ |
+
+Kurven gibt es in dieser App nicht.
+
 ## Figures
 
 Eigene SVG in `src/images/` (nur Schaubilder, Karten, Rekonstruktionen), in den Daten als „Zeichnung“ oder „Nachzeichnung“ benannt, Lizenz CC0-1.0, Quelle „eigene

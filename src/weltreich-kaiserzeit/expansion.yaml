@@ -39,15 +39,6 @@ blocks:
             name:
               de: Weltreich
               en: World empire
-          frueher:
-            - name:
-                de: Ägypten
-                en: Egypt
-              jahr: -3000
-            - name:
-                de: Griechenland
-                en: Greece
-              jahr: -800
           ereignisse:
             - name:
                 de: Karthago wird zerstört
@@ -69,8 +60,8 @@ blocks:
               de: ""
               en: ""
             satz:
-              de: "Zeitstrahl: Das Weltreich Rom von 264 v. Chr. bis 117 n. Chr., nach Ägypten und Griechenland."
-              en: "Timeline: the Roman world empire from 264 BC to AD 117, after Egypt and Greece."
+              de: "Zeitstrahl: Das Weltreich Rom von 264 v. Chr. bis 117 n. Chr.."
+              en: "Timeline: the Roman world empire from 264 BC to AD 117."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -102,11 +93,11 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Schon vor Rom:"
+              en: "Before Rome:"
         nojs:
-          de: "Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
-          en: "Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
+          de: "Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr."
+          en: "Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117."
   - type: section
     id: einstieg
     title:
@@ -128,29 +119,33 @@ blocks:
       - type: text
         text:
           de: |
-            Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es fast ganz Italien.
+            Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum, **Latium**. Bis 264 v. Chr. unterwarf es fast ganz Italien südlich des Po-Tals.
 
-            Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) dazu.
+            Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) und auch **Norditalien** dazu.
 
             146 v. Chr. zerstörte Rom Karthago, weil viele Römer fürchteten, die Stadt könnte wieder stark werden. Aus dem Land um Karthago wurde die Provinz **Africa** (heute vor allem Tunesien).
 
             Im selben Jahr nahm Rom Makedonien und Griechenland. Griechische Städte hatten sich gegen Rom gestellt. Um sie zu bestrafen und andere abzuschrecken, zerstörten die Römer die Stadt Korinth.
 
-            Später folgten Gallien (etwa das heutige Frankreich) und Länder im Osten, zum Beispiel **Kleinasien** (heute vor allem die Türkei). 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
+            Später folgten **Südgallien** und dann durch Caesar das übrige **Gallien** (etwa das heutige Frankreich). Im Osten kamen **Kleinasien** (heute vor allem die Türkei) und **Syrien** dazu. 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
 
-            Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Schalte die Stände um: Was neu ist, hat einen dicken Rand. Unter der Karte steht, was sich ändert.
+            Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
+
+            Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Jedes Gebiet hat eine Farbe mit Muster, die Liste darunter nennt die Namen. Punkte sind Orte. Auf schmalen Bildschirmen stehen in der Karte Buchstaben, die auch in der Liste stehen. Mit den Knöpfen über der Karte wechselst du den Zeitpunkt: Was neu ist, hat einen dicken Rand. Unter der Karte steht ein Satz dazu.
           en: |
-            At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered almost all of Italy.
+            At first Rome ruled only its city on the Tiber and the land around it, **Latium**. By 264 BC it had conquered almost all of Italy south of the Po valley.
 
-            Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) were added.
+            Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) and also **Northern Italy** were added.
 
             In 146 BC Rome destroyed Carthage because many Romans feared that the city could become strong again. The land around Carthage became the province of **Africa** (today mainly Tunisia).
 
             In the same year Rome took Macedonia and Greece. Greek cities had turned against Rome. To punish them and to warn others, the Romans destroyed the city of Corinth.
 
-            Later followed Gaul (roughly today's France) and lands in the East, for example **Asia Minor** (today mainly Turkey). In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
+            Later followed **Southern Gaul** and then, through Caesar, the rest of **Gaul** (roughly today's France). In the East **Asia Minor** (today mainly Turkey) and **Syria** were added. In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
 
-            Where were these areas, and when were they added? The map shows it. Switch between the stages: what is new has a thick border. Under the map it says what changes.
+            Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
+
+            Where were these areas, and when were they added? The map shows it. Each area has a colour with a pattern, the list below gives the names. Dots are places. On narrow screens the map shows letters, which the list shows too. Use the buttons above the map to change the point in time: what is new has a thick border. Under the map a sentence says more.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -187,7 +182,6 @@ blocks:
                 - italien
               orte:
                 - rom
-                - tarent
               satz:
                 de: "264 v. Chr.: Rom beherrscht fast ganz Italien südlich des Po-Tals."
                 en: "264 BC: Rome rules almost all of Italy south of the Po valley."
@@ -214,7 +208,6 @@ blocks:
                 - rom
                 - karthago
                 - korinth
-                - syrakus
               satz:
                 de: "146 v. Chr.: Rom hat Karthago zerstört. Dazu kommen Norditalien, Sizilien, Sardinien, Hispanien, Africa, Makedonien und Griechenland."
                 en: "146 BC: Rome has destroyed Carthage. Northern Italy, Sicily, Sardinia, Hispania, Africa, Macedonia and Greece have been added."
@@ -245,10 +238,6 @@ blocks:
                 - rom
                 - karthago
                 - korinth
-                - alesia
-                - pharsalos
-                - pergamon
-                - numantia
               satz:
                 de: "44 v. Chr.: Dazu kommen Südgallien, Gallien, Kleinasien und Syrien."
                 en: "44 BC: Southern Gaul, Gaul, Asia Minor and Syria have been added."

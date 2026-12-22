@@ -80,10 +80,10 @@ blocks:
               en: Why?
             - de: Er war unsicher und wollte wissen, wie er vorgehen sollte.
               en: He was unsure and wanted to know how to proceed.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen."
-              en: "Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians."
+              en: "Remains: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians."
   - type: section
     id: erklaerung
     title:
@@ -106,6 +106,8 @@ blocks:
             **Warum es trotzdem mehr wurden:** Jeder konnte Christ werden, auch Frauen und Sklaven. Die Christen halfen Armen und Kranken. Und ihr Glaube gab Hoffnung auf ein Leben nach dem Tod.
 
             **Die Wende:** 313 gewährte Kaiser Konstantin den Christen Religionsfreiheit: Sie durften nun offen ihren Glauben leben. Konstantin unterstützte sie auch. Er hoffte, ihr Gott werde ihm Siege schenken und seine Herrschaft sichern. 380 machte Kaiser Theodosius das Christentum zur **Staatsreligion**. Er war selbst Christ. Ein gemeinsamer Glaube sollte außerdem das Reich zusammenhalten und Streit beenden.
+
+            **Abstand:** Wie viele Jahre zwischen zwei Ereignissen nach Christus liegen, rechnest du so: spätere Jahreszahl minus frühere.
           en: |
             **Spread:** **Christianity**, the faith in Jesus Christ, began in the province of Judaea. From there it travelled along the roads of the empire to many cities.
 
@@ -120,6 +122,8 @@ blocks:
             **Why there were still more and more:** Anyone could become a Christian, women and slaves too. The Christians helped the poor and the sick. And their faith gave hope of a life after death.
 
             **The turning point:** In 313 Emperor Constantine granted the Christians freedom of religion: they could now live their faith openly. Constantine also supported them. He hoped that their God would give him victories and secure his rule. In 380 Emperor Theodosius made Christianity the **state religion**. He was a Christian himself. A shared faith was also meant to hold the empire together and end quarrels.
+
+            **The gap:** to find how many years lie between two events AD, subtract the earlier year from the later one.
       - type: definition
         term:
           de: Staatsreligion

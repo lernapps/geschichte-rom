@@ -93,10 +93,10 @@ blocks:
               en: Why?
             - de: Sie wollte, dass ihre Freundin zum Geburtstag kommt.
               en: She wanted her friend to come to her birthday.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten."
-              en: "Unintentional: an everyday letter not meant for posterity. It survived in the damp soil."
+              en: "Remains: an everyday letter not meant for posterity. It survived in the damp soil."
   - type: section
     id: erklaerung
     title:
@@ -136,8 +136,8 @@ blocks:
         licence: CC-BY-SA-3.0
       - type: text
         text:
-          de: "Wo verlief der Limes? Auf der Karte ist er als schmaler Streifen eingezeichnet. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes."
-          en: "Where did the limes run? On the map it is drawn as a narrow strip. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes."
+          de: "Wo verlief der Limes? Suche auf der Karte den schmalen Streifen „Limes“. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes. Westlich des Rheins liegt Gallien, etwa das heutige Frankreich. Südlich der Donau liegen neben Raetien auch Noricum und Pannonien, zwei weitere Provinzen."
+          en: "Where did the limes run? Find the narrow strip “Limes” on the map. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes. West of the Rhine lies Gaul, roughly today's France. South of the Danube, besides Raetia, lie Noricum and Pannonia, two more provinces."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -151,8 +151,8 @@ blocks:
           staende:
             - id: limes
               name:
-                de: Um 150
-                en: About 150
+                de: Um 150 n. Chr.
+                en: About AD 150
               gebiete:
                 - gallien
                 - alpen-donau
@@ -160,10 +160,7 @@ blocks:
                 - limes
               orte:
                 - koeln
-                - mainz
                 - trier
-                - xanten
-                - augsburg
                 - regensburg
                 - kalkriese
               satz:
@@ -197,8 +194,8 @@ blocks:
               de: Karte des Limes.
               en: Map of the limes.
         nojs:
-          de: "Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese."
-          en: "Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese."
+          de: "Karte des Limes um 150 n. Chr.: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Trier, Regensburg und Kalkriese."
+          en: "Map of the limes about AD 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Trier, Regensburg and Kalkriese."
       - type: definition
         term:
           de: Limes

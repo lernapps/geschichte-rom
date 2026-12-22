@@ -103,10 +103,10 @@ blocks:
               en: Why?
             - de: Die Römer sollten ihn für den gerechten Retter der Republik halten.
               en: The Romans were meant to see him as the just saviour of the republic.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: absichtlich für die Nachwelt geschrieben"
-              en: "Tradition (intentional): written on purpose for later generations"
+              en: "Tradition: written on purpose for later generations"
       - type: text
         text:
           de: |
@@ -163,7 +163,7 @@ blocks:
               en: Why?
             - de: Octavian wollte seinen Sieg über Ägypten feiern.
               en: Octavian wanted to celebrate his victory over Egypt.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt."
               en: "Both: the coin is an object that survived (remains). The picture on it was chosen on purpose."
@@ -184,9 +184,11 @@ blocks:
 
             Viele Römer nahmen das hin, denn sie waren die Bürgerkriege leid. Unter Augustus erlebten sie eine lange Zeit des Friedens, die „Pax Augusta“.
 
-            Wer hatte nun welche Aufgabe, und wer hatte die Macht? Das zeigt das Schaubild. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
+            Wer hatte nun welche Aufgabe, und wer hatte die Macht? Suche im Schaubild, wer das Heer befehligt. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
 
-            Am Pfeil von den Bürgern zu den Beamten steht „14 n. Chr.“. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
+            Ein Satz ist durchgestrichen. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
+
+            Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
           en: |
             **Caesar reaches for power.** The general (leader of the army) Caesar conquered Gaul, roughly today's France, from 58 to 50 BC. Many senators feared his power. They demanded that he give up his army. Caesar feared that his opponents would then take him to court. So in 49 BC he led the army across the border river Rubicon into Italy. A civil war began, Romans against Romans. Caesar won. In 44 BC senators murdered him.
 
@@ -196,9 +198,11 @@ blocks:
 
             Many Romans accepted this because they were tired of civil wars. Under Augustus they lived through a long time of peace, the “Pax Augusta”.
 
-            Who now had which task, and who held the power? The diagram shows it. Officials were, for example, the consuls, the highest officials.
+            Who now had which task, and who held the power? Find in the diagram who commands the army. Officials were, for example, the consuls, the highest officials.
 
-            The arrow from the citizens to the officials says “AD 14”. This means: at first the citizens still elected the officials themselves. After Augustus died in AD 14, the senate elected them.
+            One sentence is crossed out. This means: at first the citizens still elected the officials themselves. After Augustus died in AD 14, the senate elected them.
+
+            Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -323,8 +327,8 @@ blocks:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
             wegSatz:
-              de: "{satz} (Nicht mehr seit {datum}.)"
-              en: "{satz} (No longer since {datum}.)"
+              de: "{satz} (Nicht mehr seit {datum})"
+              en: "{satz} (No longer since {datum})"
             weg:
               de: bis
               en: until

@@ -78,10 +78,10 @@ blocks:
               en: Why?
             - de: Plutarch wollte berühmte Männer als Vorbilder oder Warnung zeigen.
               en: Plutarch wanted to show famous men as models or warnings.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: Plutarch schrieb rund 230 Jahre später. Die Worte sind vielleicht nicht genau die der Rede."
-              en: "Tradition (intentional): Plutarch wrote about 230 years later. The words may not be exactly those of the speech."
+              en: "Tradition: Plutarch wrote about 230 years later. The words may not be exactly those of the speech."
   - type: section
     id: erklaerung
     title:

@@ -26,13 +26,17 @@ blocks:
 
             Um diese Frage geht es im ganzen Kapitel. Am Anfang steht eine andere: Wann gab es Rom überhaupt?
 
-            Der Zeitstrahl beantwortet das. Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
+            Der Zeitstrahl beantwortet das. Oben siehst du die großen Zeiten der Geschichte. Der dunkle Balken darunter zeigt, wann es Rom gab. Der Ausschnitt vergrößert diese Zeit, und die Liste „Eingetragen“ erklärt seine Nummern. Anklicken musst du nichts.
+
+            Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
           en: |
             **Key question: Who had a say in Rome, and how did that change?**
 
             The whole chapter is about this question. But first there is another one: When did Rome exist at all?
 
-            The timeline answers it. Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
+            The timeline answers it. At the top you see the great periods of history. The dark bar below shows when Rome existed. The close-up enlarges this time, and the list “Marked” explains its numbers. There is nothing to click.
+
+            Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -103,8 +107,8 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Schon vor Rom:"
+              en: "Before Rome:"
             ausschnitt:
               de: Ausschnitt
               en: Close-up
@@ -186,11 +190,11 @@ blocks:
       - type: text
         text:
           de: |
-            Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen.
+            Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen. Es ist eine Tabelle: links Fragen an die Quelle, rechts die Antworten.
 
             Die letzte Zeile fragt nach der Art der Quelle. Ein **Überrest** ist zufällig übrig geblieben. Eine **Tradition** wurde absichtlich aufgeschrieben, damit andere davon erfahren.
           en: |
-            How safe is what Livy writes? The source card helps you to check.
+            How safe is what Livy writes? The source card helps you to check. It is a table: questions about the source on the left, answers on the right.
 
             The last line asks what kind of source it is. **Remains** were left over by chance. A **tradition** was written down on purpose so that others learn about it.
       - type: table
@@ -224,19 +228,23 @@ blocks:
               en: Why?
             - de: Er wollte festhalten, was die Römer geleistet hatten, und zeigen, was Rom groß machte.
               en: He wanted to record what the Romans had achieved and show what made Rome great.
-          - - de: Überrest oder Tradition?
+          - - de: Überrest (zufällig) oder Tradition (absichtlich)?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Tradition: Livius hat absichtlich aufgeschrieben, was man sich erzählte. Er war nicht dabei."
               en: "Tradition: Livy wrote down on purpose what people told. He was not there."
       - type: text
         text:
           de: |
+            Jahre vor Christus zählen rückwärts: Je größer die Zahl, desto früher. Den Abstand zwischen zwei Jahren v. Chr. bekommst du, wenn du die kleinere Zahl von der größeren abziehst.
+
             Livius lebte rund 700 Jahre nach 753 v. Chr. Er konnte also nicht selbst erlebt haben, was er erzählt. Bei ihm sind die Zwillinge sogar Söhne des Kriegsgottes Mars.
 
             Ein Geschichtsbericht versucht dagegen zu sagen, was wirklich geschah, und stützt sich dafür auf Quellen. Auch Funde helfen: Archäologen haben auf dem Palatin, einem Hügel in Rom, Reste von Hütten aus dem 8. Jahrhundert v. Chr. ausgegraben. Dort lebten also schon früh Menschen. Für Romulus und Remus gibt es aber keinen Beleg.
 
             Trotzdem ist das Buch von Livius wertvoll. Es zeigt nämlich, wie die Römer zur Zeit des Augustus, des ersten Kaisers, ihre eigene Herkunft sehen wollten.
           en: |
+            Years before Christ count backwards: the larger the number, the earlier. To get the gap between two BC years, subtract the smaller number from the larger.
+
             Livy lived about 700 years after 753 BC. So he could not have seen himself what he tells. In his book the twins are even sons of the war god Mars.
 
             A history, by contrast, tries to say what really happened, and it relies on sources for this. Finds help too: on the Palatine, a hill in Rome, archaeologists have dug up remains of huts from the 8th century BC. So people lived there early. But there is no proof for Romulus and Remus.
