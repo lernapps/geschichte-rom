@@ -17,23 +17,23 @@ blocks:
       - type: text
         text:
           de: |
-            **Rom, im Jahr 63 v. Chr.** Im Haus von Gaius Marcius leben viele Menschen. Alle erfunden, aber nach Quellen gezeichnet. Hier sprechen sie über sich:
+            **Rom, im Jahr 63 v. Chr.** Mitbestimmen ist nicht nur eine Frage für den Staat. Auch zu Hause hatten nicht alle gleich viel zu sagen. Im Haus von Gaius Marcius leben viele Menschen. Sie sind erfunden, aber so beschrieben, wie Quellen es zeigen. Hier sprechen sie über sich:
 
-            **Gaius** (Vater, Senator, erfunden): „Ich entscheide, wen meine Kinder heiraten, und ich verwalte unser Geld.“
+            **Gaius** (Vater, Senator, erfunden; er sitzt also im Senat, dem Rat der Republik): „Ich entscheide, wen meine Kinder heiraten, und ich verwalte unser Geld.“
 
             **Fabia** (Mutter, erfunden): „Ich führe das Haus und sage den Sklaven, was zu tun ist.“
 
-            **Lucius** (Sohn, erfunden): „Ich übe Reden. Später will ich im Senat sprechen.“
+            **Lucius** (Sohn, erfunden): „Ich übe, Reden zu halten. Später will ich im Senat sprechen.“
 
             **Philon** (Sklave, aus Griechenland, erfunden): „Ich unterrichte Lucius und Marcia. Aber ich gehöre Gaius.“
           en: |
-            **Rome, in the year 63 BC.** Many people live in the house of Gaius Marcius. All are invented, but drawn from sources. Here they speak about themselves:
+            **Rome, in the year 63 BC.** Having a say is not only a question for the state. At home, too, not everyone had the same say. Many people live in the house of Gaius Marcius. They are invented, but described as sources show such people. Here they speak about themselves:
 
-            **Gaius** (father, senator, invented): “I decide whom my children marry, and I manage our money.”
+            **Gaius** (father, senator, invented; so he sits in the senate, the council of the republic): “I decide whom my children marry, and I manage our money.”
 
             **Fabia** (mother, invented): “I run the house and tell the slaves what to do.”
 
-            **Lucius** (son, invented): “I practise speeches. Later I want to speak in the senate.”
+            **Lucius** (son, invented): “I practise giving speeches. Later I want to speak in the senate.”
 
             **Philon** (slave, from Greece, invented): “I teach Lucius and Marcia. But I belong to Gaius.”
   - type: section
@@ -45,9 +45,21 @@ blocks:
       - type: text
         text:
           de: |
-            Zur römischen **familia** gehörten nicht nur Eltern und Kinder, sondern auch die Sklaven des Hauses. Der Vater hieß **pater familias**, „Vater der Familie“. Er hatte die Macht über alle: über Kinder, Enkel und Sklaven. Diese Macht endete erst mit seinem Tod. Die Mutter führte den Haushalt. Frauen durften aber nicht wählen und kein Amt übernehmen. Söhne lernten, später im Senat, vor Gericht oder im Heer zu arbeiten. Töchter wurden früh verheiratet. Sklaven hatten keine Rechte, wurden aber manchmal freigelassen.
+            Wer gehörte zu einer römischen Familie, und wer bestimmte darin?
+
+            Zur römischen **familia** gehörten nicht nur Eltern und Kinder, sondern auch die Sklaven des Hauses. Der Vater hieß **pater familias**, „Vater der Familie“. Er hatte die Macht über Kinder, Enkel und Sklaven. Diese Macht endete erst mit seinem Tod.
+
+            Die Mutter führte den Haushalt. Trotzdem durfte sie wie alle Frauen nicht wählen und kein Amt übernehmen.
+
+            Die Söhne sollten später im Senat, vor Gericht oder im Heer arbeiten, und dafür lernten sie. Die Töchter wurden früh verheiratet. Sklaven hatten keine Rechte, wurden aber manchmal freigelassen.
           en: |
-            The Roman **familia** included not only parents and children but also the slaves of the house. The father was called **pater familias**, “father of the family”. He had power over everyone: over children, grandchildren and slaves. This power ended only with his death. The mother ran the household. But women could not vote or hold office. Sons learned to work later in the senate, in court or in the army. Daughters were married early. Slaves had no rights but were sometimes set free.
+            Who belonged to a Roman family, and who decided in it?
+
+            The Roman **familia** included not only parents and children but also the slaves of the house. The father was called **pater familias**, “father of the family”. He had power over children, grandchildren and slaves. This power ended only with his death.
+
+            The mother ran the household. Yet like all women she could not vote or hold office.
+
+            The sons were later to work in the senate, in court or in the army, and they learned for this. The daughters were married early. Slaves had no rights but were sometimes set free.
       - type: definition
         term:
           de: familia
@@ -90,8 +102,8 @@ blocks:
               de: Lucius
               en: Lucius
             right:
-              de: lernt Reden für ein späteres Amt
-              en: learns speaking for a later office
+              de: übt Reden für ein späteres Amt
+              en: practises speeches for a later office
           - left:
               de: Philon
               en: Philon
@@ -99,8 +111,8 @@ blocks:
               de: gehört zur familia, hat aber keine Rechte
               en: belongs to the familia but has no rights
         explanation:
-          de: Jede Rolle hatte ihren Platz. Die Macht lag beim Vater.
-          en: Every role had its place. The power lay with the father.
+          de: Jede Person hatte ihre feste Rolle. Die größte Macht lag beim Vater.
+          en: Every person had a fixed role. The most power lay with the father.
       - id: wer-familia
         type: single-choice
         text:
@@ -115,15 +127,15 @@ blocks:
               de: "So war es: Alle, die unter der Macht des Vaters im Haus lebten, zählten zur familia."
               en: "Right: everyone who lived in the house under the father's power belonged to the familia."
           - text:
-              de: Nur Verwandte, die unter seinem Dach wohnen
-              en: Only relatives who live under his roof
+              de: Auch Onkel und Tanten, die in anderen Häusern wohnen
+              en: Also uncles and aunts who live in other houses
             correct: false
             info:
-              de: Das entspricht unserem Wort Familie. Die römische familia war weiter gefasst.
-              en: That matches our word family. The Roman familia was wider.
+              de: Die familia meint den Haushalt unter der Macht des Vaters, nicht die weite Verwandtschaft.
+              en: The familia means the household under the father's power, not the wider relatives.
           - text:
-              de: Alle freien Männer, die in seiner Straße wohnen
-              en: All free men who live in his street
+              de: Auch die Nachbarn, die in seiner Straße wohnen
+              en: Also the neighbours who live in his street
             correct: false
             info:
               de: Nachbarn gehörten nicht zum Haus des pater familias.
@@ -138,6 +150,13 @@ blocks:
           en: Lucius is now 30, a soldier and married. His father Gaius is still alive. Who still has power over him in the family?
         options:
           - text:
+              de: Er selbst, denn mit 30 Jahren gilt er als erwachsen
+              en: He himself, because at 30 he counts as grown up
+            correct: false
+            info:
+              de: In Rom gab es kein Alter, in dem die Macht des Vaters endete.
+              en: In Rome there was no age at which the father's power ended.
+          - text:
               de: Sein Vater, denn dessen Macht endet erst mit dem Tod
               en: His father, because his power ends only at his death
             correct: true
@@ -145,15 +164,8 @@ blocks:
               de: "So war es: Die Macht des pater familias hing nicht vom Alter der Söhne ab."
               en: "Right: the pater familias's power did not depend on his sons' age."
           - text:
-              de: Niemand, denn mit 30 Jahren ist er frei und volljährig
-              en: Nobody, because at 30 he is free and of age
-            correct: false
-            info:
-              de: In Rom gab es kein Alter, in dem die Macht des Vaters endete.
-              en: In Rome there was no age at which the father's power ended.
-          - text:
-              de: Seine Frau, denn sie führt inzwischen den Haushalt
-              en: His wife, because she now runs the household
+              de: Seine Frau, denn sie führt nun seinen Haushalt
+              en: His wife, because she now runs his household
             correct: false
             info:
               de: Frauen führten den Haushalt, hatten aber keine rechtliche Macht über ihren Mann.
@@ -170,15 +182,36 @@ blocks:
       - type: text
         text:
           de: |
-            Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?** Ein gutes Urteil hat eine Antwort, Belege und eine Einschränkung.
+            Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?** Ein gutes Urteil gibt eine Antwort, nennt Belege und sagt, wo die Antwort an Grenzen stößt.
           en: |
-            At the start was the **key question: Who had a say in Rome, and how did that change?** A good judgement has an answer, evidence and a limit.
+            At the start was the **key question: Who had a say in Rome, and how did that change?** A good judgement gives an answer, names evidence and says where the answer reaches its limits.
       - id: urteil-belege
         type: multiple-choice
         text:
           de: Welche Belege stützen eine Antwort auf die Leitfrage? Wähle alle passenden.
           en: Which pieces of evidence support an answer to the key question? Choose all that fit.
         options:
+          - text:
+              de: Die Plebejer bekamen eigene Volkstribunen.
+              en: The plebeians got tribunes of their own.
+            correct: true
+            info:
+              de: Sie konnten also mehr mitbestimmen als früher.
+              en: So they had more of a say than before.
+          - text:
+              de: Frauen und Sklaven durften nicht abstimmen.
+              en: Women and slaves could not vote.
+            correct: true
+            info:
+              de: Das zeigt, wo die Mitbestimmung endete.
+              en: That shows where having a say ended.
+          - text:
+              de: Plebejer blieben von den Ämtern der Republik ausgeschlossen.
+              en: Plebeians stayed shut out of the offices of the republic.
+            correct: false
+            info:
+              de: Sie erkämpften Zugang zu den Ämtern, zuletzt zum Konsulat.
+              en: They won access to offices, at last to the consulship.
           - text:
               de: Die Volksversammlung wählte die Konsuln.
               en: The assembly elected the consuls.
@@ -187,33 +220,12 @@ blocks:
               de: Die Bürger hatten also eine Stimme.
               en: So the citizens had a voice.
           - text:
-              de: Die Plebejer erreichten Volkstribunen und das Konsulat.
-              en: The plebeians gained tribunes and the consulship.
-            correct: true
-            info:
-              de: Ihre Mitsprache wuchs.
-              en: Their say grew.
-          - text:
-              de: Frauen und Sklaven durften nicht abstimmen.
-              en: Women and slaves could not vote.
-            correct: true
-            info:
-              de: Das zeigt die Grenzen der Mitsprache.
-              en: That shows the limits of having a say.
-          - text:
               de: Die Senatoren ernannten die Konsuln auf Lebenszeit.
               en: The senators appointed the consuls for life.
             correct: false
             info:
               de: Konsuln wurden gewählt und blieben nur ein Jahr im Amt.
               en: Consuls were elected and stayed in office only one year.
-          - text:
-              de: Plebejer durften nie ein Amt in der Republik haben.
-              en: Plebeians could never hold office in the republic.
-            correct: false
-            info:
-              de: Sie erkämpften Zugang zu den Ämtern, zuletzt zum Konsulat.
-              en: They won access to offices, at last to the consulship.
         explanation:
           de: Belege zeigen, wer mitbestimmen durfte und wer nicht.
           en: Evidence shows who could have a say and who could not.
@@ -224,26 +236,57 @@ blocks:
           en: Which judgement fits the evidence best?
         options:
           - text:
-              de: Zuerst bestimmten vor allem Adlige. Die Plebejer erkämpften mehr Mitsprache, aber Frauen und Sklaven blieben ausgeschlossen.
-              en: At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded.
+              de: Zuerst bestimmten Adlige und Plebejer gemeinsam. Später verloren die Plebejer Rechte, und der Adel gewann viel mehr Macht.
+              en: At first nobles and plebeians decided together. Later the plebeians lost rights, and the nobles gained much more power.
+            correct: false
+            info:
+              de: "Das passt nicht: Lange hatten die Patrizier die Ämter, und die Plebejer gewannen erst nach und nach Rechte."
+              en: "That does not fit: the patricians held the offices for a long time, and the plebeians only gained rights step by step."
+          - text:
+              de: Die Plebejer erkämpften mehr Mitsprache. Am Ende durften deshalb auch Frauen und Sklaven in der Volksversammlung abstimmen.
+              en: The plebeians won more of a say. So in the end women and slaves could also vote in the assembly.
+            correct: false
+            info:
+              de: Die Plebejer gewannen Rechte, aber Frauen und Sklaven durften weiterhin nicht abstimmen.
+              en: The plebeians gained rights, but women and slaves still could not vote.
+          - text:
+              de: Zuerst bestimmten vor allem Adlige. Dann erkämpften die Plebejer mehr Mitsprache, Frauen und Sklaven blieben aber ohne Stimme.
+              en: At first mostly nobles decided. Then the plebeians won more of a say, but women and slaves still had no vote.
             correct: true
             info:
-              de: Es nennt Veränderung und Grenze.
-              en: It names change and limit.
-          - text:
-              de: Von Anfang an bestimmten alle Bürger gleich, und die Plebejer mussten nichts erkämpfen, weil niemand ausgeschlossen war.
-              en: From the start all citizens decided equally, and the plebeians had to win nothing because nobody was excluded.
-            correct: false
-            info:
-              de: "Das passt nicht: Patrizier hatten lange die Ämter, und viele Menschen waren ausgeschlossen."
-              en: "That does not fit: patricians held the offices for long, and many people were excluded."
-          - text:
-              de: Die Republik blieb durchgehend unverändert, weil die Patrizier ihre Macht nie mit den Plebejern teilen mussten.
-              en: The republic stayed unchanged throughout, because the patricians never had to share power with the plebeians.
-            correct: false
-            info:
-              de: Die Plebejer erreichten Volkstribunen, Gesetze und das Konsulat.
-              en: The plebeians gained tribunes, laws and the consulship.
+              de: Es nennt, was sich änderte, und wo die Grenze lag.
+              en: It names what changed and where the limit was.
         explanation:
-          de: Ein gutes Urteil sagt, was sich änderte, und wer weiter fehlte.
-          en: A good judgement says what changed and who was still missing.
+          de: Ein gutes Urteil sagt, was sich änderte und wer weiter nicht mitbestimmen durfte.
+          en: A good judgement says what changed and who still had no say.
+      - type: open-task
+        id: plebejer-lage-erklaeren
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage der Plebejer in der frühen Republik war und was die Menschen dazu brachte, aus der Stadt zu ziehen.
+          en: Describe in your own words what the situation of the plebeians was in the early republic and what led these people to leave the city.
+        points:
+          - text:
+              de: Die Plebejer waren die Bürger, die nicht zum alten Adel gehörten, zum Beispiel Bauern, Handwerker und Händler.
+              en: The plebeians were the citizens who did not belong to the old nobility, for example farmers, craftsmen and traders.
+            source: /gruendung-republik/patrizier-plebejer/#erklaerung
+          - text:
+              de: Sie mussten im Heer dienen, hatten aber kaum Rechte.
+              en: They had to serve in the army but had hardly any rights.
+            source: /gruendung-republik/patrizier-plebejer/#erklaerung
+          - text:
+              de: Nur die Patrizier durften die hohen Ämter besetzen.
+              en: Only the patricians could hold the high offices.
+            source: /gruendung-republik/patrizier-plebejer/#erklaerung
+          - text:
+              de: Die Plebejer wollten durch den Auszug erreichen, dass man auf sie hörte, weil Rom sie als Arbeiter und Soldaten brauchte.
+              en: By leaving, the plebeians wanted to make others listen to them, because Rome needed them as workers and soldiers.
+            source: /gruendung-republik/patrizier-plebejer/#erklaerung
+          - text:
+              de: Ich schreibe ganze Sätze und verbinde sie mit „weil“ oder „deshalb“.
+              en: I write whole sentences and link them with “because” or “so”.
+            kind: form
+        solution:
+          de: |
+            Die Plebejer waren die Bürger, die nicht zum alten Adel gehörten, zum Beispiel Bauern, Handwerker und Händler. Sie mussten im Heer für Rom kämpfen, hatten aber kaum Rechte, weil nur die Patrizier die hohen Ämter besetzen durften. Deshalb waren sie unzufrieden. Nach der Überlieferung zogen sie aus der Stadt, damit man auf sie hörte. Sie wussten: Rom brauchte sie als Arbeiter und Soldaten.
+          en: |
+            The plebeians were the citizens who did not belong to the old nobility, for example farmers, craftsmen and traders. They had to fight for Rome in the army but had hardly any rights, because only the patricians could hold the high offices. So they were unhappy. According to tradition they left the city to make others listen to them. They knew that Rome needed them as workers and soldiers.

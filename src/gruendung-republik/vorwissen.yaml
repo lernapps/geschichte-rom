@@ -3,8 +3,8 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: Kurze Wiederholung zu Quellen, Monarchie und Demokratie in Athen.
-  en: A short reminder about sources, monarchy and democracy in Athens.
+  de: "Kurze Wiederholung: Quellen, Monarchie und Demokratie in Athen."
+  en: "A short reminder: sources, monarchy and democracy in Athens."
 recap: [geschichte/quelle-und-darstellung, geschichte/monarchie, geschichte/attische-demokratie]
 blocks:
   - type: section
@@ -16,17 +16,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Quelle und Darstellung:** Ich kann eine Quelle von einer Darstellung unterscheiden, zum Beispiel einen Brief aus der Zeit von einem Text im Schulbuch. Eine Quelle stammt aus der Zeit selbst. Eine Darstellung erzählt später davon.
+            **Quelle und Darstellung:** Ich kann eine Quelle von einer Darstellung unterscheiden. Eine Quelle stammt aus der Zeit selbst, zum Beispiel ein Brief von damals. Eine Darstellung erzählt erst später von dieser Zeit, zum Beispiel ein Text im Schulbuch.
 
-            **Monarchie:** Ich kann am Beispiel des Pharaos erklären, was eine Monarchie ist und wie ein Herrscher seine Macht begründen kann. Ein Einzelner herrscht, oft bis zum Tod.
+            **Monarchie:** Ich kann am Beispiel des Pharaos erklären, was eine Monarchie ist: Ein Einzelner herrscht, oft bis zu seinem Tod. Ich kann auch erklären, wie ein Herrscher seine Macht begründen kann.
 
-            **Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte, zum Beispiel mit Volksversammlung, Rat und Scherbengericht. Dort stimmten die Bürger selbst ab. Frauen, Fremde und Sklaven durften nicht mitbestimmen.
+            **Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte. Dazu gehören die Volksversammlung, der Rat und das Scherbengericht, mit dem die Bürger einen Mann aus der Stadt schicken konnten. In Athen stimmten die Bürger selbst ab. Frauen, Fremde und Sklaven durften aber nicht mitbestimmen.
           en: |
-            **Source and account:** I can tell a source from an account, for example a letter from the time from a text in a schoolbook. A source comes from the time itself. An account tells about it later.
+            **Source and account:** I can tell a source from an account. A source comes from the time itself, for example a letter from back then. An account tells about that time only later, for example a text in a schoolbook.
 
-            **Monarchy:** I can explain with the pharaoh what a monarchy is and how a ruler can justify his power. One person rules, often until death.
+            **Monarchy:** I can use the pharaoh to explain what a monarchy is: one person rules, often until death. I can also explain how a ruler can justify his power.
 
-            **Athenian democracy:** I can describe how democracy worked in Athens, for example with the assembly, the council and ostracism. There the citizens voted themselves. Women, foreigners and slaves could not take part.
+            **Athenian democracy:** I can describe how democracy worked in Athens. It had the assembly, the council and ostracism, by which the citizens could send a man away from the city. In Athens the citizens voted themselves. But women, foreigners and slaves could not take part.
       - type: self-test
         question:
           de: "Ein Brief, den ein Pharao selbst diktierte, ist für uns …"

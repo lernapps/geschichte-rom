@@ -19,17 +19,17 @@ blocks:
           de: |
             **Leitfrage: Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?**
 
-            Der Zeitstrahl zeigt die Kaiserzeit, in der dieses Kapitel spielt.
+            Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: in der Kaiserzeit. So heißt die Zeit, in der Kaiser das Römische Reich regierten. Sie begann 27 v. Chr. mit Augustus. Im Westen endete sie 476 n. Chr.
           en: |
             **Key question: How did Rome change the lands it ruled, and what remained of it?**
 
-            The timeline shows the imperial age in which this chapter is set.
+            When is this chapter set? The timeline shows it: in the imperial age. This is the name of the time when emperors ruled the Roman Empire. It began in 27 BC with Augustus. In the west it ended in AD 476.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
           abschnitt:
-            von: 14
+            von: -27
             bis: 476
             name:
               de: Kaiserzeit
@@ -57,6 +57,9 @@ blocks:
                 en: End of the Western Roman Empire
               jahr: 476
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
               de: "Maßstab: große Zeitleiste"
               en: "Scale: the big timeline"
@@ -64,8 +67,8 @@ blocks:
               de: ""
               en: ""
             satz:
-              de: "Zeitstrahl: Die römische Kaiserzeit von 14 bis 476, nach Ägypten und Griechenland."
-              en: "Timeline: the Roman imperial age from AD 14 to 476, after Egypt and Greece."
+              de: "Zeitstrahl: Die römische Kaiserzeit von 27 v. Chr. bis 476 n. Chr., nach Ägypten und Griechenland."
+              en: "Timeline: the Roman imperial age from 27 BC to AD 476, after Egypt and Greece."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -97,8 +100,8 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
         nojs:
-          de: "Zeitstrahl der Antike: Die römische Kaiserzeit läuft in diesem Kapitel von 14 bis 476. Eingetragen sind die größte Ausdehnung des Reiches 117, das Christentum als Staatsreligion 380 und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
-          en: "Timeline of ancient times: the Roman imperial age runs from AD 14 to 476 in this chapter. Marked are the greatest extent of the empire in 117, Christianity as state religion in 380 and the end of the Western Roman Empire in 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
+          de: "Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
+          en: "Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
   - type: section
     id: einstieg
     title:
@@ -108,9 +111,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Am Rhein, um das Jahr 100.** Etwa 160 Jahre nach Gaius lebt sein Nachfahre Marcus Marcius (erfunden). Er ist Offizier und soll in der Provinz Obergermanien dienen. Er staunt: In Köln und Trier gibt es Straßen, Marktplätze und Bäder wie in Rom.
+            **Am Rhein, um das Jahr 100 n. Chr.** Etwa 160 Jahre nach Gaius lebt sein Nachfahre Marcus Marcius (erfunden). Er ist Offizier und soll in der Provinz Obergermanien dienen. Eine **Provinz** ist ein erobertes Gebiet außerhalb Italiens, das Rom verwaltet. Marcus staunt: Köln und Trier liegen weit weg von Rom. Trotzdem gibt es dort Straßen, Marktplätze und Bäder wie in Rom.
           en: |
-            **On the Rhine, about the year 100.** About 160 years after Gaius lives his descendant Marcus Marcius (invented). He is an officer and is to serve in the province of Upper Germany. He is amazed: in Cologne and Trier there are streets, market places and baths as in Rome.
+            **On the Rhine, about the year AD 100.** About 160 years after Gaius lives his descendant Marcus Marcius (invented). He is an officer and is to serve in the province of Upper Germany. A **province** is a conquered area outside Italy that Rome governs. Marcus is amazed: Cologne and Trier are far from Rome. Yet there are streets, market places and baths as in Rome.
   - type: section
     id: erklaerung
     title:
@@ -120,9 +123,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer lange als Soldat gedient hatte, bekam oft das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
+            **Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles von den Römern. Dabei gaben sie nicht alles Eigene auf, sondern mischten beides.
+
+            **Was die Römer brachten:** Rom wollte die eroberten Länder beherrschen. Deshalb baute es Straßen und Kastelle, also befestigte Lager für Soldaten. Die Römer gründeten auch Städte, zum Beispiel Köln, Trier und Augsburg. Sie brachten ihre Sprache Latein, ihr Recht und ihre Münzen mit. Händler wollten verdienen und brachten Wein und Öl.
+
+            **Warum die Menschen mitmachten:** Wer Latein konnte, kam leichter mit Verwaltung und Händlern zurecht. Manche wollten auch so angesehen leben wie die Römer. Viele wünschten sich das **Bürgerrecht**: Damit war man römischer Bürger und hatte mehr Rechte. Wer lange als Soldat gedient hatte, bekam es oft. Ab 212 n. Chr. waren fast alle freien Menschen im Reich römische Bürger.
           en: |
-            **Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever had served long as a soldier often received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
+            **Romanisation** means: the people in the provinces took over many things from the Romans. They did not give up everything of their own, but mixed the two.
+
+            **What the Romans brought:** Rome wanted to rule the conquered lands. So it built roads and forts, that is, fortified camps for soldiers. The Romans also founded towns, for example Cologne, Trier and Augsburg. They brought their language Latin, their law and their coins. Traders wanted to earn money and brought wine and oil.
+
+            **Why people joined in:** Whoever knew Latin got on more easily with officials and traders. Some also wanted to live as respected as the Romans. Many wished for **citizenship**: with it you were a Roman citizen and had more rights. Whoever had served long as a soldier often received it. From AD 212 almost all free people in the empire were Roman citizens.
+      - type: text
+        text:
+          de: "Was ist von den römischen Städten heute noch zu sehen?"
+          en: "What can still be seen of the Roman towns today?"
       - type: figure
         image: images/porta-nigra.jpg
         alt:
@@ -136,6 +151,10 @@ blocks:
           en: "Photo: Virtual-Pano, Wikimedia Commons"
         author: Virtual-Pano
         licence: CC-BY-4.0
+      - type: text
+        text:
+          de: "Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Die Karte zeigt zwei Zeitpunkte. Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes entstand später rechts des Rheins, zwischen Rhein und Donau."
+          en: "How far did the Roman Empire reach, and where were Cologne and Trier? The map shows two points in time. Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes was built later east of the Rhine, between the Rhine and the Danube."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -149,7 +168,7 @@ blocks:
           staende:
             - id: augustus
               name:
-                de: Im Jahr 14
+                de: Im Jahr 14 n. Chr.
                 en: In AD 14
               gebiete:
                 - latium
@@ -174,8 +193,8 @@ blocks:
                 - trier
                 - koeln
               satz:
-                de: "14: Beim Tod des Augustus reicht das Reich bis zu Rhein und Donau."
-                en: "14: When Augustus dies the empire reaches the Rhine and the Danube."
+                de: "14 n. Chr.: Beim Tod des Augustus reicht das Reich bis zu Rhein und Donau."
+                en: "AD 14: When Augustus dies the empire reaches the Rhine and the Danube."
               ausschnitt:
                 west: -11
                 ost: 45
@@ -254,6 +273,10 @@ blocks:
         explanation:
           de: Die Menschen in eroberten Gebieten übernehmen römische Sprache, Bauten, Recht und Lebensweise.
           en: People in conquered areas take over Roman language, buildings, law and way of life.
+      - type: text
+        text:
+          de: "Fanden alle die neue Lebensweise gut? Der römische Geschichtsschreiber Tacitus schreibt darüber, wie die Menschen in Britannien römisch lebten."
+          en: "Did everyone think the new way of life was good? The Roman historian Tacitus writes about how the people in Britain came to live like Romans."
       - type: quote
         text:
           de: "Allmählich verfiel man auf die Reize des Lasters: Säulenhallen, Bäder und üppige Gastmähler. Das nannten die Unerfahrenen Bildung, während es doch Teil ihrer Knechtschaft war."
@@ -270,6 +293,10 @@ blocks:
           de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
           en: Latin text in the public domain, English version own translation
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Was meint Tacitus? Ein „Laster“ ist eine schlechte Gewohnheit. „Säulenhallen“ sind überdachte Gänge mit Säulen. „Gastmähler“ sind große Essen mit Gästen. „Knechtschaft“ heißt, nicht frei zu sein. Mit „man“ meint Tacitus die Britannier, also die Menschen in Britannien."
+          en: "What does Tacitus mean? A “vice” is a bad habit. “Colonnades” are covered walks with columns. “Lavish dinners” are large meals with guests. “Slavery” here means not being free. With “they” Tacitus means the Britons, the people of Britain."
       - type: table
         caption:
           de: "Quellenkärtchen: Tacitus über Britannien"
@@ -283,8 +310,8 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: Ein Abschnitt aus einem Lebensbericht über Agricola, den Statthalter von Britannien
-              en: A passage from a life of Agricola, governor of Britain
+            - de: Ein Abschnitt aus einem Lebensbericht über Agricola. Agricola war Statthalter von Britannien, er regierte also die Provinz für Rom.
+              en: A passage from a life of Agricola. Agricola was governor of Britain, that is, he ran the province for Rome.
           - - de: Wer?
               en: Who?
             - de: Tacitus, ein römischer Geschichtsschreiber (echt), der Schwiegersohn Agricolas
@@ -299,11 +326,11 @@ blocks:
               en: For Roman readers
           - - de: Warum?
               en: Why?
-            - de: Er lobt Agricola, übt aber auch Kritik an der römischen Herrschaft.
-              en: He praises Agricola but also criticises Roman rule.
+            - de: Er will Agricola loben. Dabei kritisiert er auch die römische Herrschaft.
+              en: He wants to praise Agricola. In doing so he also criticises Roman rule.
           - - de: Überrest oder Tradition?
               en: Remains (unintentional) or tradition (intentional)?
-            - de: "Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Briten."
+            - de: "Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Britannier."
               en: "Intentional: written on purpose. We hear only the Roman here, not the Britons."
   - type: section
     id: uebung
@@ -314,15 +341,15 @@ blocks:
       - type: matching
         id: romanisierung-zeichen
         text:
-          de: Ordne jedes römische Mittel seiner Wirkung in den Provinzen zu.
-          en: Match each Roman means to its effect in the provinces.
+          de: Was brachten die Römer in die Provinzen, und wie wirkte es dort? Ordne zu.
+          en: What did the Romans bring to the provinces, and what effect did it have there? Match.
         pairs:
           - left:
               de: Straßen
               en: Roads
             right:
-              de: verbanden die Provinzen für Heer und Handel
-              en: linked the provinces for army and trade
+              de: verbanden die Provinzen, damit Heer und Händler vorankamen
+              en: linked the provinces so that army and traders could travel
           - left:
               de: Latein
               en: Latin
@@ -333,97 +360,83 @@ blocks:
               de: Bürgerrecht
               en: Citizenship
             right:
-              de: machte Menschen aus den Provinzen zu Römern
-              en: made people from the provinces into Romans
+              de: stellte Menschen aus den Provinzen den Römern gleich
+              en: put people from the provinces on a level with Romans
           - left:
-              de: Thermen
-              en: Baths
+              de: Thermen (Badehäuser)
+              en: Thermae (bath houses)
             right:
-              de: brachten die römische Badekultur in die Städte
-              en: brought Roman bathing culture to the towns
+              de: gaben den Städtern einen Ort zum Waschen und Treffen
+              en: gave townspeople a place to wash and to meet
         explanation:
-          de: Alles zusammen machte das Reich zu einem Raum mit ähnlichen Regeln, Wörtern und Bauten.
-          en: Together all this made the empire a space with similar rules, words and buildings.
+          de: Deshalb ähnelten sich Regeln, Wörter und Bauten bald im ganzen Reich.
+          en: As a result, rules, words and buildings soon became similar all over the empire.
       - id: tacitus-sicht
         type: single-choice
         text:
-          de: Wie bewertet Tacitus, dass die Briten Bäder und Gastmähler übernahmen?
-          en: How does Tacitus judge that the Britons took over baths and dinners?
+          de: Die Britannier übernahmen Bäder und Gastmähler von den Römern. Was hält Tacitus davon?
+          en: The Britons took over baths and dinners from the Romans. What does Tacitus think of this?
         options:
           - text:
-              de: Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung
-              en: He says the Britons took it for education, but it belonged to their subjection
+              de: "Er meint, die neue Lebensweise habe die Britannier unfreier gemacht"
+              en: "He thinks the new way of life made the Britons less free"
             correct: true
             info:
-              de: Tacitus sieht die Kehrseite der Romanisierung.
-              en: Tacitus sees the other side of romanisation.
+              de: "Er nennt die neue Lebensweise einen Teil ihrer Knechtschaft."
+              en: "He calls the new way of life part of their slavery."
           - text:
-              de: Er lobt, dass die Briten durch Bäder und Gastmähler endlich zivilisiert wurden
-              en: He praises that the Britons were at last civilised by baths and dinners
+              de: "Er meint, die neue Lebensweise habe die Britannier gebildeter gemacht"
+              en: "He thinks the new way of life made the Britons better educated"
             correct: false
             info:
-              de: Er spottet vielmehr über die „Bildung“.
-              en: On the contrary, he mocks the “education”.
+              de: "„Bildung“ nannten es die Unerfahrenen, schreibt Tacitus. Er selbst sieht es anders."
+              en: "The inexperienced called it “education”, Tacitus writes. He sees it differently."
           - text:
-              de: Er schreibt, die Briten hätten alles Römische von Anfang an bekämpft und abgelehnt
-              en: He writes that the Britons fought and refused everything Roman from the start
+              de: "Er meint, die neue Lebensweise habe die Britannier kämpferischer gemacht"
+              en: "He thinks the new way of life made the Britons more warlike"
             correct: false
             info:
-              de: Er schreibt, sie übernahmen es allmählich.
-              en: He writes that they took it over gradually.
+              de: "Vom Kämpfen ist in diesem Abschnitt keine Rede."
+              en: "This passage says nothing about fighting."
         explanation:
-          de: "Romanisierung hatte zwei Seiten: Neues für die Menschen vor Ort, aber auch Unterwerfung."
-          en: "Romanisation had two sides: new things for the local people, but also subjection."
+          de: "Romanisierung hatte zwei Seiten: Sie brachte den Menschen Neues. Sie half Rom aber auch, über sie zu herrschen."
+          en: "Romanisation had two sides: it brought people new things. But it also helped Rome to rule over them."
       - id: alle-roemer
         type: single-choice
         text:
-          de: Ein junger Mann aus Gallien will römischer Bürger werden. Welcher Weg war damals üblich?
-          en: A young man from Gaul wants to become a Roman citizen. Which way was usual then?
+          de: Ein junger Mann aus Gallien will römischer Bürger werden. Welchen Weg gingen damals viele?
+          en: A young man from Gaul wants to become a Roman citizen. Which way did many take then?
         options:
           - text:
-              de: Er diente viele Jahre im römischen Heer und erhielt danach oft das Bürgerrecht
-              en: He served many years in the Roman army and often received citizenship afterwards
+              de: "Er handelt viele Jahre lang mit Wein und Öl aus Italien"
+              en: "He trades for many years in wine and oil from Italy"
+            correct: false
+            info:
+              de: "Handel brachte Geld, war aber nicht der übliche Weg zum Bürgerrecht."
+              en: "Trade brought money but was not the usual way to citizenship."
+          - text:
+              de: "Er dient viele Jahre als Soldat im römischen Heer"
+              en: "He serves for many years as a soldier in the Roman army"
             correct: true
             info:
-              de: Das Bürgerrecht kam Schritt für Schritt, oft durch Dienst im Heer.
-              en: Citizenship came step by step, often through army service.
+              de: "Rom belohnte so den langen Dienst im Heer."
+              en: "In this way Rome rewarded long service in the army."
           - text:
-              de: Er erhielt es sofort, weil Rom sein Land erobert hatte
-              en: He received it at once, because Rome had conquered his land
+              de: "Er lernt Latein und lebt wie die Menschen in der Stadt Rom"
+              en: "He learns Latin and lives like the people in the city of Rome"
             correct: false
             info:
-              de: Die Eroberung machte niemanden automatisch zum Bürger.
-              en: Conquest did not make anyone a citizen automatically.
-          - text:
-              de: Er zog nach Rom und kaufte dort ein hohes Staatsamt
-              en: He moved to Rome and bought a high state office there
-            correct: false
-            info:
-              de: Ämter waren nicht der übliche Weg zum Bürgerrecht.
-              en: Offices were not the usual way to citizenship.
+              de: "Latein half im Alltag, machte aber noch niemanden zum Bürger."
+              en: "Latin helped in daily life but did not make anyone a citizen."
         explanation:
-          de: Erst ab 212 hatten fast alle freien Menschen im Reich das Bürgerrecht. Davor kam es schrittweise.
-          en: Only from 212 did almost all free people in the empire have citizenship. Before, it came step by step.
+          de: Erst ab 212 hatten fast alle freien Menschen im Reich das Bürgerrecht. Davor bekamen es nach und nach immer mehr Menschen.
+          en: Only from 212 did almost all free people in the empire have citizenship. Before that, more and more people gradually received it.
       - type: multiple-choice
         id: roemische-staedte
         text:
           de: Welche heutigen Städte in Deutschland gehen auf römische Gründungen zurück? Wähle alle richtigen Antworten.
           en: Which of today's cities in Germany go back to Roman foundations? Choose all correct answers.
         options:
-          - text:
-              de: Köln
-              en: Cologne
-            correct: true
-            info:
-              de: Köln hieß bei den Römern Colonia.
-              en: The Romans called Cologne Colonia.
-          - text:
-              de: Trier
-              en: Trier
-            correct: true
-            info:
-              de: Trier war eine römische Stadt an der Mosel.
-              en: Trier was a Roman city on the river Moselle.
           - text:
               de: Augsburg
               en: Augsburg
@@ -432,12 +445,26 @@ blocks:
               de: Augsburg wurde als römisches Lager gegründet.
               en: Augsburg began as a Roman camp.
           - text:
-              de: Berlin
-              en: Berlin
+              de: Trier
+              en: Trier
+            correct: true
+            info:
+              de: Trier war eine römische Stadt an der Mosel.
+              en: Trier was a Roman city on the river Moselle.
+          - text:
+              de: Hamburg
+              en: Hamburg
             correct: false
             info:
-              de: Berlin entstand viel später, im Mittelalter.
-              en: Berlin arose much later, in the Middle Ages.
+              de: Hamburg entstand viel später, im Mittelalter.
+              en: Hamburg arose much later, in the Middle Ages.
+          - text:
+              de: Köln
+              en: Cologne
+            correct: true
+            info:
+              de: Köln hieß bei den Römern Colonia.
+              en: The Romans called Cologne Colonia.
         explanation:
-          de: Viele Städte am Rhein und an der Donau waren römisch. Berlin lag weit außerhalb des Reiches.
-          en: Many cities on the Rhine and the Danube were Roman. Berlin lay far outside the empire.
+          de: Viele Städte am Rhein und an der Donau haben die Römer gegründet. Hamburg lag weit außerhalb ihres Reiches.
+          en: The Romans founded many cities on the Rhine and the Danube. Hamburg lay far outside their empire.

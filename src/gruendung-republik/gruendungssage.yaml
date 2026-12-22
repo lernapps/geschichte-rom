@@ -3,8 +3,8 @@ title:
   de: Die Gründungssage Roms
   en: The founding legend of Rome
 description:
-  de: Die Sage von Romulus und Remus erzählen und erklären, warum sie keine sichere Geschichte ist.
-  en: Tell the legend of Romulus and Remus and explain why it is not safe history.
+  de: Die Sage von Romulus und Remus erzählen und erklären, warum sie kein sicherer Geschichtsbericht ist.
+  en: Tell the legend of Romulus and Remus and explain why it is not a safe history.
 competencies:
   - gruendungssage-roms
 blocks:
@@ -19,11 +19,15 @@ blocks:
           de: |
             **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?**
 
-            Der Zeitstrahl zeigt, wann Rom bestand: von der Gründung nach der Sage bis zum Ende des Weströmischen Reiches. Davor liegen schon Ägypten und Griechenland.
+            Um diese Frage geht es im ganzen Kapitel. Am Anfang steht eine andere: Wann gab es Rom überhaupt?
+
+            Der Zeitstrahl beantwortet das. Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
           en: |
             **Key question: Who had a say in Rome, and how did that change?**
 
-            The timeline shows when Rome existed: from its founding in the legend to the end of the Western Roman Empire. Egypt and Greece come before.
+            The whole chapter is about this question. But first there is another one: When did Rome exist at all?
+
+            The timeline answers it. Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -64,7 +68,7 @@ blocks:
               de: ""
               en: ""
             satz:
-              de: "Zeitstrahl: Rom von 753 v. Chr. bis 476, nach Ägypten und Griechenland."
+              de: "Zeitstrahl: Rom von 753 v. Chr. bis 476 n. Chr., nach Ägypten und Griechenland."
               en: "Timeline: Rome from 753 BC to AD 476, after Egypt and Greece."
             ur:
               de: Ur­ge­schich­te
@@ -96,8 +100,11 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
-          de: "Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
+          de: "Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 n. Chr. (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
           en: "Timeline of ancient times: Rome lasts from 753 BC (founding in the legend) to AD 476 (end of the Western Roman Empire). Marked are the start of the Republic in 509 BC and the end of the Western Roman Empire in AD 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
   - type: section
     id: einstieg
@@ -108,17 +115,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator. Heute zeigt er ihr und ihrem Bruder Lucius ein Bild der Wölfin mit den Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
+            **Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator, also Mitglied im Senat, dem Rat der Republik. Heute zeigt er Marcia und ihrem Bruder Lucius ein Bild: eine Wölfin mit Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
           en: |
-            **Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator. Today he shows her and her brother Lucius a picture of the she-wolf with the twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
+            **Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator, a member of the senate, the council of the republic. Today he shows Marcia and her brother Lucius a picture: a she-wolf with twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
       - type: figure
         image: images/woelfin.jpg
         alt:
           de: "Foto einer Bronzestatue: Eine Wölfin steht mit gesenktem Kopf, unter ihr trinken zwei Kleinkinder."
           en: "Photo of a bronze statue: a she-wolf stands with lowered head, two small children drink beneath her."
         caption:
-          de: Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt, die Zwillinge kamen erst in der Renaissance dazu, um 1471. Das Bild zeigt die Sage, nicht eine Quelle für ihre Wahrheit.
-          en: The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old; the twins were added only in the Renaissance, about 1471. The picture shows the legend, not a source for its truth.
+          de: "Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt. Die Zwillinge kamen erst um 1471 n. Chr. dazu, in der Renaissance. So heißt eine Zeit, in der Künstler die Kunst der Antike neu entdeckten. Die Statue zeigt, was die Sage erzählt. Sie beweist aber nicht, dass die Sage wahr ist."
+          en: "The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old. The twins were added only about AD 1471, in the Renaissance. This is the name of a time when artists discovered the art of ancient times again. The statue shows what the legend tells. But it does not prove that the legend is true."
         source:
           de: "Foto: Merulana, Wikimedia Commons (Lupa Capitolina)"
           en: "Photo: Merulana, Wikimedia Commons (Lupa Capitolina)"
@@ -133,9 +140,21 @@ blocks:
       - type: text
         text:
           de: |
-            Die **Sage** von der Gründung Roms geht so: Zwei Brüder, Romulus und Remus, wurden als Babys am Fluss Tiber ausgesetzt. Eine Wölfin säugte sie, ein Hirte zog sie auf. Als sie groß waren, wollten sie eine Stadt gründen. Sie stritten, wer herrschen sollte. Romulus erschlug Remus und wurde der erste König von Rom. Das soll 753 v. Chr. gewesen sein. (Eigene Nacherzählung.)
+            Was erzählt die **Sage** über die Gründung Roms?
+
+            Zwei Brüder, Romulus und Remus, wurden als Babys am Fluss Tiber ausgesetzt. Trotzdem überlebten sie, weil eine Wölfin sie säugte. Dann zog ein Hirte sie auf.
+
+            Als die Brüder groß waren, wollten sie eine Stadt gründen. Beide wollten aber bestimmen, wer herrschen sollte, und deshalb stritten sie. Romulus erschlug Remus und wurde der erste König von Rom. Das soll 753 v. Chr. gewesen sein. (Eigene Nacherzählung.)
+
+            Der römische Schriftsteller Titus Livius erzählt, wie ein Hirte die Kinder fand. Zwei Stellen erklären wir vorher. An den **Zitzen** trinken junge Tiere die Milch. Das Vieh heißt „königlich“, weil es einem König gehörte: In der Gegend herrschte damals laut Livius schon ein anderer König, Amulius. Die ungewohnten Formen „sei“ und „habe“ stehen so im Zitat. Sie zeigen, dass Livius weitergibt, was man sich erzählte.
           en: |
-            The **legend** of Rome's founding goes like this: Two brothers, Romulus and Remus, were left as babies by the river Tiber. A she-wolf nursed them, and a shepherd raised them. When they were grown up they wanted to found a city. They quarrelled about who should rule. Romulus killed Remus and became the first king of Rome. This is said to have happened in 753 BC. (Own retelling.)
+            What does the **legend** tell about the founding of Rome?
+
+            Two brothers, Romulus and Remus, were left as babies by the river Tiber. They survived all the same, because a she-wolf nursed them. Then a shepherd raised them.
+
+            When the brothers were grown up, they wanted to found a city. But both wanted to decide who should rule, so they quarrelled. Romulus killed Remus and became the first king of Rome. This is said to have happened in 753 BC. (Own retelling.)
+
+            The Roman writer Titus Livius, in English called Livy, tells how a shepherd found the children. Two things first. Young animals drink milk from **teats**. The herd is called the king's herd because it belonged to a king: according to Livy another king, Amulius, already ruled in that region at the time. The words “is said to” belong to the quotation. They show that Livy passes on what people told.
       - type: definition
         term:
           de: Sage
@@ -159,6 +178,16 @@ blocks:
           de: Lateinischer Text gemeinfrei, deutsche Fassung eigene Übersetzung
           en: Latin text in the public domain, English version own translation
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen.
+
+            Die letzte Zeile fragt nach der Art der Quelle. Ein **Überrest** ist zufällig übrig geblieben. Eine **Tradition** wurde absichtlich aufgeschrieben, damit andere davon erfahren.
+          en: |
+            How safe is what Livy writes? The source card helps you to check.
+
+            The last line asks what kind of source it is. **Remains** were left over by chance. A **tradition** was written down on purpose so that others learn about it.
       - type: table
         caption:
           de: "Quellenkärtchen: Livius über die Gründung Roms"
@@ -188,22 +217,26 @@ blocks:
               en: For educated Romans who could read.
           - - de: Warum?
               en: Why?
-            - de: Er wollte die Taten des römischen Volkes festhalten und zeigen, was Rom groß machte.
-              en: He wanted to record the deeds of the Roman people and show what made Rome great.
+            - de: Er wollte festhalten, was die Römer geleistet hatten, und zeigen, was Rom groß machte.
+              en: He wanted to record what the Romans had achieved and show what made Rome great.
           - - de: Überrest oder Tradition?
               en: Remains (unintentional) or tradition (intentional)?
-            - de: "Tradition (absichtlich geschrieben): Livius erzählt weiter, was man sich erzählte. Er war nicht dabei."
-              en: "Intentional (tradition): Livy passes on what people told. He was not there."
+            - de: "Tradition: Livius hat absichtlich aufgeschrieben, was man sich erzählte. Er war nicht dabei."
+              en: "Tradition: Livy wrote down on purpose what people told. He was not there."
       - type: text
         text:
           de: |
-            Livius lebte rund 700 Jahre nach dem Jahr, das er beschreibt. Für ihn sind die Zwillinge Söhne des Kriegsgottes Mars. Ein Geschichtsbericht dagegen versucht zu sagen, was wirklich geschah, und stützt sich auf Quellen. Archäologen fanden auf dem Palatin, einem Hügel Roms, Reste von Hütten aus dem 8. Jahrhundert v. Chr. Dort lebten also früh Menschen. Für Romulus und Remus gibt es keinen Beleg.
+            Livius lebte rund 700 Jahre nach 753 v. Chr. Er konnte also nicht selbst erlebt haben, was er erzählt. Bei ihm sind die Zwillinge sogar Söhne des Kriegsgottes Mars.
 
-            Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des Augustus ihre eigene Herkunft sehen wollten.
+            Ein Geschichtsbericht versucht dagegen zu sagen, was wirklich geschah, und stützt sich dafür auf Quellen. Auch Funde helfen: Archäologen haben auf dem Palatin, einem Hügel in Rom, Reste von Hütten aus dem 8. Jahrhundert v. Chr. ausgegraben. Dort lebten also schon früh Menschen. Für Romulus und Remus gibt es aber keinen Beleg.
+
+            Trotzdem ist das Buch von Livius wertvoll. Es zeigt nämlich, wie die Römer zur Zeit des Augustus, des ersten Kaisers, ihre eigene Herkunft sehen wollten.
           en: |
-            Livy lived about 700 years after the year he describes. For him the twins are sons of the war god Mars. A history, by contrast, tries to say what really happened and relies on sources. Archaeologists found remains of huts from the 8th century BC on the Palatine, one of the hills of Rome. So people lived there early. There is no proof for Romulus and Remus.
+            Livy lived about 700 years after 753 BC. So he could not have seen himself what he tells. In his book the twins are even sons of the war god Mars.
 
-            Livy's book is still valuable: it shows how the Romans in the time of Augustus wanted to see their own origin.
+            A history, by contrast, tries to say what really happened, and it relies on sources for this. Finds help too: on the Palatine, a hill in Rome, archaeologists have dug up remains of huts from the 8th century BC. So people lived there early. But there is no proof for Romulus and Remus.
+
+            Livy's book is valuable all the same. It shows how the Romans in the time of Augustus, the first emperor, wanted to see their own origin.
   - type: section
     id: uebung
     title:
@@ -213,23 +246,16 @@ blocks:
       - id: livius-dabei
         type: single-choice
         text:
-          de: Livius erzählt von Romulus und Remus, obwohl er nicht dabei war. Wofür ist sein Bericht für Historiker trotzdem wertvoll?
-          en: Livy tells of Romulus and Remus although he was not there. What is his account still valuable for, for historians?
+          de: Livius war nicht dabei, als Rom gegründet wurde. Wofür ist seine Erzählung für Historiker trotzdem wertvoll?
+          en: Livy was not there when Rome was founded. Why is his story still valuable for historians?
         options:
           - text:
               de: Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten
               en: It shows how the Romans about 27 BC wanted to see their origin
             correct: true
             info:
-              de: Als Tradition sagt er viel über seine eigene Zeit.
-              en: As tradition it says much about its own time.
-          - text:
-              de: Er gibt Aussagen von Zeugen wieder, die 753 v. Chr. lebten
-              en: It reports statements by witnesses who lived in 753 BC
-            correct: false
-            info:
-              de: Livius schrieb rund 700 Jahre später und nennt keine Zeugen seiner Zeit.
-              en: Livy wrote about 700 years later and names no witnesses of that time.
+              de: Eine Tradition sagt viel über die Zeit, in der sie aufgeschrieben wurde.
+              en: A tradition says much about the time in which it was written down.
           - text:
               de: Er beweist durch Funde, dass Romulus die Stadt gegründet hat
               en: It proves through finds that Romulus founded the city
@@ -237,9 +263,16 @@ blocks:
             info:
               de: Funde gibt es nur für Hütten auf dem Palatin, nicht für Romulus.
               en: There are finds only for huts on the Palatine, not for Romulus.
+          - text:
+              de: Er gibt Aussagen von Zeugen wieder, die 753 v. Chr. lebten
+              en: It reports statements by witnesses who lived in 753 BC
+            correct: false
+            info:
+              de: Livius schrieb rund 700 Jahre später und nennt keine Zeugen seiner Zeit.
+              en: Livy wrote about 700 years later and names no witnesses of that time.
         explanation:
-          de: Eine Tradition zeigt oft das Selbstbild ihrer Zeit, auch wenn sie als Bericht über die Vergangenheit nicht sicher ist.
-          en: A tradition often shows the self-image of its time, even when it is not a safe account of the past.
+          de: Eine Tradition zeigt oft, wie sich die Menschen zur Zeit des Schreibers selbst sehen wollten, auch wenn sie über die Vergangenheit nicht sicher berichtet.
+          en: A tradition often shows how people in the writer's time wanted to see themselves, even when it is not a safe account of the past.
       - id: sage-aussage
         type: single-choice
         text:
@@ -247,29 +280,29 @@ blocks:
           en: "A classmate says: “Romulus founded Rome, because Livy writes so.” What is missing from this reasoning?"
         options:
           - text:
-              de: Livius schrieb rund 700 Jahre später und war nicht dabei
-              en: Livy wrote about 700 years later and was not there
-            correct: true
-            info:
-              de: Ohne Zeitgenossen und Funde ist die Sage kein sicherer Beleg.
-              en: Without contemporaries and finds the legend is no safe proof.
-          - text:
-              de: Livius schrieb auf Griechisch, und das galt in Rom nicht
-              en: Livy wrote in Greek, and that did not count in Rome
+              de: Livius schrieb auf Griechisch und war in Rom wenig bekannt
+              en: Livy wrote in Greek and was little known in Rome
             correct: false
             info:
               de: Livius schrieb auf Latein, der Sprache Roms.
               en: Livy wrote in Latin, the language of Rome.
           - text:
-              de: Livius war Archäologe und hatte noch nichts ausgegraben
-              en: Livy was an archaeologist and had not yet dug anything up
+              de: Livius schrieb rund 700 Jahre später und war nicht dabei
+              en: Livy wrote about 700 years later and was not there
+            correct: true
+            info:
+              de: Weil niemand aus der Zeit davon berichtet und Funde fehlen, ist die Sage kein sicherer Beleg.
+              en: Nobody from that time reports it and there are no finds, so the legend is no safe proof.
+          - text:
+              de: Livius erzählt von der Wölfin, aber kaum etwas über Romulus
+              en: Livy tells of the she-wolf but hardly anything about Romulus
             correct: false
             info:
-              de: Livius war Schriftsteller. Archäologie gab es damals nicht.
-              en: Livy was a writer. There was no archaeology then.
+              de: Livius erzählt auch von Romulus. Daran fehlt es nicht.
+              en: Livy also tells about Romulus. That is not what is missing.
         explanation:
-          de: Wer eine Aussage belegen will, fragt, wann und warum die Quelle entstand.
-          en: Whoever wants to prove a statement asks when and why the source was made.
+          de: Wer eine Aussage belegen will, muss fragen, wann und warum die Quelle entstand.
+          en: Whoever wants to prove a statement has to ask when and why the source was made.
       - type: number
         id: livius-abstand
         text:
@@ -286,7 +319,7 @@ blocks:
         mistakes:
           - answer: 780
             message:
-              de: Das ist die Summe. Beide Jahre liegen vor Christus, also rechne den Unterschied.
+              de: Das ist die Summe. Beide Jahre liegen vor Christus, deshalb rechnest du den Unterschied aus.
               en: That is the sum. Both years are BC, so work out the difference.
         explanation:
           de: 753 − 27 = 726. Bei Jahren vor Christus ist das Spätere die kleinere Zahl.
@@ -308,28 +341,14 @@ blocks:
           - de: Romulus wird der erste König von Rom.
             en: Romulus becomes the first king of Rome.
         explanation:
-          de: "Die Sage folgt dem Leben der Brüder. Erst am Ende steht die Stadt: Sie soll 753 v. Chr. entstanden sein."
-          en: "The legend follows the brothers' lives. The city stands only at the end: it is said to have begun in 753 BC."
+          de: "Die Sage folgt dem Leben der Brüder. Erst am Ende steht die Stadt mit ihrem König: Sie soll 753 v. Chr. entstanden sein."
+          en: "The legend follows the lives of the brothers. The city and its king come only at the end: it is said to have begun in 753 BC."
       - id: sage-zweifel
         type: multiple-choice
         text:
-          de: Welche Überlegungen zeigen, dass die Gründungssage kein sicherer Geschichtsbericht ist? Wähle alle passenden Antworten.
-          en: Which considerations show that the founding legend is not a safe history? Choose all that fit.
+          de: Warum ist die Gründungssage kein sicherer Geschichtsbericht? Wähle alle passenden Antworten.
+          en: Why is the founding legend not a safe history? Choose all that fit.
         options:
-          - text:
-              de: Livius schrieb rund 700 Jahre nach 753 v. Chr.
-              en: Livy wrote about 700 years after 753 BC.
-            correct: true
-            info:
-              de: Er war nicht dabei und kannte nur, was man erzählte.
-              en: He was not there and knew only what people told.
-          - text:
-              de: Livius wollte zeigen, was Rom groß gemacht hat.
-              en: Livy wanted to show what made Rome great.
-            correct: true
-            info:
-              de: Wer so schreibt, wählt aus und deutet.
-              en: Whoever writes like that chooses and interprets.
           - text:
               de: Livius erzählt weiter, was man sich erzählte.
               en: Livy passes on what people told.
@@ -338,12 +357,26 @@ blocks:
               de: Das ist Tradition, kein Überrest.
               en: That is tradition, not remains.
           - text:
-              de: Auf dem Palatin fand man Hütten, also stimmt die Sage.
-              en: Huts were found on the Palatine, so the legend is true.
+              de: Auf dem Palatin fand man keine Spuren früher Menschen.
+              en: No traces of early people were found on the Palatine.
             correct: false
             info:
-              de: Die Hütten zeigen nur, dass dort früh Menschen lebten. Für Zwillinge und Wölfin gibt es keinen Beleg.
-              en: The huts show only that people lived there early. There is no proof of twins or a she-wolf.
+              de: Man fand dort Reste von Hütten. Für Zwillinge und Wölfin sind sie aber kein Beleg.
+              en: Remains of huts were found there. But they are no proof of twins or a she-wolf.
+          - text:
+              de: Livius schrieb rund 700 Jahre nach 753 v. Chr.
+              en: Livy wrote about 700 years after 753 BC.
+            correct: true
+            info:
+              de: Er war nicht dabei und kannte nur, was man sich erzählte.
+              en: He was not there and knew only what people told.
+          - text:
+              de: Livius wollte zeigen, was Rom groß gemacht hat.
+              en: Livy wanted to show what made Rome great.
+            correct: true
+            info:
+              de: Wer so ein Ziel hat, wählt aus und deutet.
+              en: Whoever has such an aim chooses and interprets.
         explanation:
-          de: Der große Zeitabstand und die Absicht des Schreibers sind Warnzeichen. Funde belegen nur, was sie selbst zeigen.
-          en: The long gap and the writer's purpose are warning signs. Finds prove only what they themselves show.
+          de: Der große Zeitabstand und das Ziel des Schreibers mahnen zur Vorsicht. Funde belegen nur, was sie selbst zeigen.
+          en: The long gap and the writer's aim call for caution. Finds prove only what they themselves show.

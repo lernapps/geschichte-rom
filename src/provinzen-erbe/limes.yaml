@@ -17,9 +17,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Am Limes, um das Jahr 100.** Marcus Marcius (erfunden) schreibt an seine Schwester Valeria (erfunden): „Die Nächte sind kalt. Schick mir bitte warme Socken. Gestern kam ein Händler aus dem Norden. Er bot Felle und Bernstein an. Wir gaben ihm Wein und Salz. Ein Wachturm brannte letzte Woche, wir wissen nicht, wer es war.“ Dieser Brief ist erfunden. Er ist nach den Briefen gestaltet, die man in Vindolanda in Britannien fand.
+            **Am Limes, um das Jahr 100 n. Chr.** Der **Limes** ist die bewachte Grenze des Römischen Reiches. Dort dient jetzt Marcus. Marcus Marcius (erfunden) schreibt an seine Schwester Valeria (erfunden): „Die Nächte sind kalt. Schick mir bitte warme Socken. Gestern kam ein Händler aus dem Norden. Er bot Felle und Bernstein an. Wir gaben ihm Wein und Salz. Ein Wachturm brannte letzte Woche, wir wissen nicht, wer es war.“ Dieser Brief ist erfunden. Sein Vorbild sind echte Briefe, die man in Vindolanda fand, einem römischen Lager in Britannien.
           en: |
-            **On the limes, about the year 100.** Marcus Marcius (invented) writes to his sister Valeria (invented): “The nights are cold. Please send me warm socks. Yesterday a trader came from the north. He offered furs and amber. We gave him wine and salt. A watchtower burned last week; we do not know who did it.” This letter is invented. It is modelled on the letters found at Vindolanda in Britain.
+            **On the limes, about the year AD 100.** The **limes** is the guarded border of the Roman Empire. Marcus now serves there. Marcus Marcius (invented) writes to his sister Valeria (invented): “The nights are cold. Please send me warm socks. Yesterday a trader came from the north. He offered furs and amber. We gave him wine and salt. A watchtower burned last week; we do not know who did it.” This letter is invented. Its model is real letters found at Vindolanda, a Roman fort in Britain.
+      - type: text
+        text:
+          de: "Was schrieben die Menschen an der Grenze wirklich? Ein echter Brief aus Vindolanda zeigt es."
+          en: "What did people on the border really write? A real letter from Vindolanda shows it."
       - type: quote
         text:
           de: Am dritten Tag vor den Iden des September, liebe Lepidina, lade ich dich herzlich zu meinem Geburtstag ein. Komm unbedingt, damit der Tag für mich schöner wird. Grüße deinen Cerialis. Mein Aelius und der kleine Sohn grüßen dich.
@@ -36,14 +40,18 @@ blocks:
           de: Lateinische Tafel gemeinfrei, deutsche Fassung eigene Nacherzählung
           en: Latin tablet in the public domain, English version own retelling
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Was bedeuten die Namen und Wörter? Die „Iden“ waren bei den Römern die Mitte eines Monats, im September der 13. Gemeint ist also der 11. September. Lepidina ist die Freundin, Cerialis ist ihr Mann. Aelius ist der Mann der Claudia Severa."
+          en: "What do the names and words mean? For the Romans the “Ides” were the middle of a month, in September the 13th. So the day meant is 11 September. Lepidina is the friend, Cerialis is her husband. Aelius is the husband of Claudia Severa."
       - type: figure
         image: images/vindolanda-291.jpg
         alt:
           de: Foto einer dünnen Holztafel mit Zeilen alter Tintenschrift.
           en: Photo of a thin wooden tablet with lines of old ink writing.
         caption:
-          de: "Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag am Hadrianswall in Britannien, nicht am Rhein."
-          en: "Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay on Hadrian's Wall in Britain, not on the Rhine."
+          de: "Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag in Britannien, nicht am Rhein. Dort bauten die Römer ab 122 n. Chr. den Hadrianswall, eine lange Grenzmauer."
+          en: "Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay in Britain, not on the Rhine. From AD 122 the Romans built Hadrian's Wall there, a long border wall."
         source:
           de: "Foto: Fæ, Wikimedia Commons"
           en: "Photo: Fæ, Wikimedia Commons"
@@ -78,8 +86,8 @@ blocks:
               en: Only for Lepidina, wife of the commander of Vindolanda
           - - de: Warum?
               en: Why?
-            - de: Sie wollte eine Freundin zum Geburtstag einladen.
-              en: She wanted to invite a friend to her birthday.
+            - de: Sie wollte, dass ihre Freundin zum Geburtstag kommt.
+              en: She wanted her friend to come to her birthday.
           - - de: Überrest oder Tradition?
               en: Remains (unintentional) or tradition (intentional)?
             - de: "Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten."
@@ -93,9 +101,21 @@ blocks:
       - type: text
         text:
           de: |
-            Der **Limes** war die Grenze des Römischen Reiches, gesichert durch Wachtürme, Kastelle, einen Graben und eine Palisade oder Mauer. Der Obergermanisch-Raetische Limes zog sich vom Rhein bis zur Donau, etwa 550 Kilometer. Die Römer und die **Germanen** jenseits der Grenze kämpften manchmal. Im Jahr 9 verlor der römische Feldherr Varus drei Legionen im Teutoburger Wald gegen Germanen unter Arminius. Meist aber herrschte Alltag: Händler kreuzten die Grenze, Germanen dienten als Soldaten im römischen Heer, und römische Waren kamen weit nach Norden. Karte: Der Limes ist als schmaler Streifen eingezeichnet.
+            **Die Grenze:** Am Limes standen Wachtürme und Kastelle, also befestigte Lager für Soldaten. Dazu kamen ein Graben und eine Mauer oder eine Palisade, ein Zaun aus Pfählen. So konnten die Römer sehen und bestimmen, wer in ihr Reich kam. Der Teil zwischen Rhein und Donau heißt Obergermanisch-Raetischer Limes, nach den Provinzen Obergermanien und Raetien. Provinzen sind Gebiete, die Rom erobert hatte und verwaltete. Er war etwa 550 Kilometer lang.
+
+            **Kämpfe:** Jenseits der Grenze lebten die **Germanen**. Rom wollte auch über Germanen herrschen, doch viele wehrten sich. Im Jahr 9, also vor dem Bau des Limes, schlugen Germanen unter ihrem Anführer Arminius den römischen Feldherrn Varus im Teutoburger Wald. Varus verlor drei Legionen, große Einheiten des Heeres.
+
+            **Alltag:** Meist aber blieb es friedlich, weil beide Seiten voneinander etwas wollten. Händler zogen über die Grenze, denn auf der anderen Seite gab es begehrte Waren. Manche Germanen dienten sogar als Soldaten im römischen Heer, weil sie dort Geld verdienten.
           en: |
-            The **limes** was the border of the Roman Empire, secured by watchtowers, forts, a ditch and a palisade or wall. The Upper German–Raetian limes ran from the Rhine to the Danube, about 550 kilometres. The Romans and the **Germanic peoples** beyond the border sometimes fought. In the year 9 the Roman general Varus lost three legions in the Teutoburg Forest against Germanic fighters under Arminius. Most of the time, though, there was everyday life: traders crossed the border, Germanic men served as soldiers in the Roman army, and Roman goods travelled far north. Map: the limes is drawn as a narrow strip.
+            **The border:** Along the limes stood watchtowers and forts, that is, fortified camps for soldiers. There were also a ditch and a wall or a palisade, a fence of posts. In this way the Romans could see and control who came into their empire. The part between the Rhine and the Danube is called the Upper German–Raetian limes, after the provinces of Upper Germany and Raetia. Provinces are areas that Rome had conquered and governed. It was about 550 kilometres long.
+
+            **Fighting:** Beyond the border lived the **Germanic peoples**. Rome wanted to rule over them too, but many resisted. In the year 9, before the limes was built, Germanic fighters under their leader Arminius defeated the Roman general Varus in the Teutoburg Forest. Varus lost three legions, large units of the army.
+
+            **Everyday life:** Most of the time, though, things stayed peaceful, because each side wanted something from the other. Traders crossed the border, as there were sought-after goods on the other side. Some Germanic men even served as soldiers in the Roman army, because they earned money there.
+      - type: text
+        text:
+          de: "Wie bewachten die Römer die Grenze? Das Foto zeigt einen nachgebauten Turm."
+          en: "How did the Romans guard the border? The photo shows a reconstructed tower."
       - type: figure
         image: images/limes-wachturm.jpg
         alt:
@@ -109,6 +129,10 @@ blocks:
           en: "Photo: Haselburg-müller, Wikimedia Commons"
         author: Haselburg-müller
         licence: CC-BY-SA-3.0
+      - type: text
+        text:
+          de: "Wo verlief der Limes? Auf der Karte ist er als schmaler Streifen eingezeichnet. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes."
+          en: "Where did the limes run? On the map it is drawn as a narrow strip. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -138,8 +162,8 @@ blocks:
                 - regensburg
                 - kalkriese
               satz:
-                de: "Um 150: Der Limes schützt das römische Land rechts des Rheins. Bei Kalkriese wurde vermutlich die Schlacht im Teutoburger Wald geschlagen."
-                en: "About 150: The limes protects the Roman land east of the Rhine. The battle of the Teutoburg Forest was probably fought near Kalkriese."
+                de: "Um 150 n. Chr.: Der Limes schützt das römische Land rechts des Rheins. Bei Kalkriese wurde vermutlich die Schlacht im Teutoburger Wald geschlagen."
+                en: "About AD 150: The limes protects the Roman land east of the Rhine. The battle of the Teutoburg Forest was probably fought near Kalkriese."
               ausschnitt:
                 west: 3
                 ost: 17
@@ -175,8 +199,8 @@ blocks:
           de: Limes
           en: Limes
         explanation:
-          de: Die befestigte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
-          en: The fortified border of the Roman Empire with watchtowers and forts.
+          de: Die bewachte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
+          en: The guarded border of the Roman Empire with watchtowers and forts.
       - type: definition
         term:
           de: Germanen
@@ -187,9 +211,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Zwei Sichten (erfunden):** **Marcus** (Offizier): „Der Limes schützt Rom. Wer hier handeln will, meldet sich bei uns.“ **Hrodo** (germanischer Händler): „Ich verkaufe Felle und Bernstein. Römische Münzen sind in meinem Dorf gern gesehen.“
+            Wie dachten die Menschen auf beiden Seiten über die Grenze? Die beiden folgenden Stimmen sind erfunden.
+
+            **Marcus** (Offizier): „Ich soll das Reich vor Angriffen schützen. Deshalb meldet sich bei uns, wer hier handeln will.“
+
+            **Hrodo** (germanischer Händler): „Ich verkaufe Felle und Bernstein an die Römer. Mit ihren Münzen kann ich viel kaufen. Deshalb nehme ich den Weg zur Grenze auf mich.“
           en: |
-            **Two views (invented):** **Marcus** (officer): “The limes protects Rome. Whoever wants to trade here reports to us.” **Hrodo** (Germanic trader): “I sell furs and amber. Roman coins are welcome in my village.”
+            What did people on both sides think about the border? The two voices below are invented.
+
+            **Marcus** (officer): “My task is to protect the empire against attacks. So whoever wants to trade here reports to us.”
+
+            **Hrodo** (Germanic trader): “I sell furs and amber to the Romans. I can buy a lot with their coins. That is why I make the journey to the border.”
   - type: section
     id: uebung
     title:
@@ -199,8 +231,8 @@ blocks:
       - type: matching
         id: limes-sicht
         text:
-          de: Ordne zu, wer was sagen könnte.
-          en: Match who could say what.
+          de: Wer könnte was über das Leben an der Grenze sagen? Ordne zu.
+          en: Who could say what about life on the border? Match.
         pairs:
           - left:
               de: Marcus, Offizier
@@ -212,17 +244,17 @@ blocks:
               de: Hrodo, Händler
               en: Hrodo, trader
             right:
-              de: „Römisches Geld hilft mir, Felle und Bernstein zu verkaufen.“
-              en: “Roman money helps me to sell furs and amber.”
+              de: „Für meine Felle bekomme ich dort römische Münzen.“
+              en: “I get Roman coins there for my furs.”
           - left:
               de: Claudia Severa
               en: Claudia Severa
             right:
-              de: „Ich lade dich zu meinem Geburtstag ein.“
-              en: “I invite you to my birthday.”
+              de: „Ich lebe bei den Soldaten und wünsche mir Besuch von meiner Freundin.“
+              en: “I live among the soldiers and wish my friend would visit me.”
         explanation:
-          de: "Jede Person sieht die Grenze anders: als Schutz, als Marktplatz oder als Ort ihres Alltags."
-          en: "Each person sees the border differently: as protection, as a market or as the place of their daily life."
+          de: "Jede Person erlebt die Grenze anders, weil sie dort eine andere Aufgabe hat oder etwas anderes will."
+          en: "Each person experiences the border differently, because they have a different task there or want something different."
       - id: limes-brief
         type: single-choice
         text:
@@ -230,40 +262,40 @@ blocks:
           en: Which statement about how Marcus and Hrodo see the limes is right?
         options:
           - text:
-              de: Marcus sieht Schutz und Kontrolle, Hrodo sieht vor allem Handelschancen
-              en: Marcus sees protection and control, Hrodo sees mainly chances for trade
+              de: "Marcus will die Grenze für Händler sperren, Hrodo will sie angreifen"
+              en: "Marcus wants to close the border to traders, Hrodo wants to attack it"
+            correct: false
+            info:
+              de: "Lies noch einmal, was die beiden selbst sagen."
+              en: "Read again what the two of them say."
+          - text:
+              de: "Marcus will die Grenze bewachen, Hrodo will an ihr Handel treiben"
+              en: "Marcus wants to guard the border, Hrodo wants to trade at it"
             correct: true
             info:
-              de: Beide treffen sich am Limes, aber aus verschiedenen Gründen.
-              en: Both meet on the limes but for different reasons.
+              de: "Beide sind am Limes, aber aus verschiedenen Gründen."
+              en: "Both are on the limes, but for different reasons."
           - text:
-              de: Beide sehen den Limes vor allem als Hindernis für ihre Geschäfte
-              en: Both see the limes mainly as an obstacle for their business
+              de: "Marcus will an der Grenze Handel treiben, Hrodo will sie bewachen"
+              en: "Marcus wants to trade at the border, Hrodo wants to guard it"
             correct: false
             info:
-              de: Marcus ist Offizier und will die Grenze sichern.
-              en: Marcus is an officer and wants to secure the border.
-          - text:
-              de: Marcus sieht Handelschancen, Hrodo sieht Schutz und Kontrolle
-              en: Marcus sees chances for trade, Hrodo sees protection and control
-            correct: false
-            info:
-              de: "Die Rollen sind vertauscht: Der Offizier kontrolliert, der Händler verkauft."
-              en: "The roles are swapped: the officer controls, the trader sells."
+              de: "Überlege, welche Aufgabe ein Offizier hat und was ein Händler will."
+              en: "Think about what an officer's task is and what a trader wants."
         explanation:
-          de: "Wer an der Grenze lebt, sieht sie je nach Rolle anders: als Schutz, Kontrolle oder Markt."
-          en: "Whoever lives on the border sees it differently by role: as protection, control or market."
+          de: "Was jemand an der Grenze tun muss oder will, bestimmt, wie er sie sieht."
+          en: "What someone has to do or wants to do on the border shapes how they see it."
       - id: limes-waren
         type: matching
         text:
-          de: Ordne jede Ware ihrer Herkunft und ihrem Weg über den Limes zu.
-          en: Match each good to its origin and its way across the limes.
+          de: Woher kam jede Ware, und wer wollte sie haben? Ordne zu.
+          en: Where did each good come from, and who wanted it? Match.
         pairs:
           - left:
               de: Wein
               en: Wine
             right:
-              de: kam aus den römischen Provinzen und war bei Germanen begehrt
+              de: kam aus den römischen Provinzen und war bei den Germanen begehrt
               en: came from the Roman provinces and was desired by Germanic peoples
           - left:
               de: Felle
@@ -275,11 +307,11 @@ blocks:
               de: Bernstein
               en: Amber
             right:
-              de: kam von der Ostsee und war bei Römern begehrt
+              de: kam von der Ostsee und war bei den Römern begehrt
               en: came from the Baltic Sea and was desired by Romans
         explanation:
-          de: "Gehandelt wurde, was der andere nicht hatte: Römisches ging nach Norden, Nördliches nach Süden."
-          en: "People traded what the other side lacked: Roman goods went north, northern goods went south."
+          de: "Jede Seite kaufte, was sie selbst nicht hatte. Deshalb gingen Waren in beide Richtungen über die Grenze."
+          en: "Each side bought what it did not have itself. So goods crossed the border in both directions."
       - type: number
         id: limes-laenge
         text:
@@ -291,8 +323,8 @@ blocks:
           de: Kilometer
           en: kilometres
         explanation:
-          de: Etwa 550 Kilometer. Heute gehört der Limes zum Welterbe.
-          en: About 550 kilometres. Today the limes is a World Heritage Site.
+          de: "Etwa 550 Kilometer. Heute gehört der Limes zum Welterbe: Er gilt als so wertvoll, dass er für alle Menschen erhalten werden soll."
+          en: "About 550 kilometres. Today the limes is a World Heritage Site: it is considered so valuable that it should be preserved for all people."
       - id: limes-nur-kampf
         type: single-choice
         text:
@@ -300,26 +332,26 @@ blocks:
           en: Hrodo brings Roman coins to his Germanic village. What does that show about the border?
         options:
           - text:
-              de: Die Grenze trennte, verband aber beide Seiten durch Handel
-              en: The border divided but also linked both sides through trade
+              de: "Die Römer verboten den Menschen jenseits der Grenze den Handel"
+              en: "The Romans forbade the people beyond the border to trade"
+            correct: false
+            info:
+              de: "Hrodo durfte handeln, wenn er sich meldete."
+              en: "Hrodo was allowed to trade if he reported."
+          - text:
+              de: "Germanische Dörfer nahe der Grenze gehörten zum Römischen Reich"
+              en: "Germanic villages near the border belonged to the Roman Empire"
+            correct: false
+            info:
+              de: "Hrodos Dorf lag jenseits der Grenze."
+              en: "Hrodo's village lay beyond the border."
+          - text:
+              de: "Menschen auf beiden Seiten handelten über die Grenze hinweg"
+              en: "People on both sides traded with each other across the border"
             correct: true
             info:
-              de: Münzen und Waren überquerten den Limes.
-              en: Coins and goods crossed the limes.
-          - text:
-              de: Hrodo war römischer Soldat und kehrte nach Hause zurück
-              en: Hrodo was a Roman soldier and returned home
-            correct: false
-            info:
-              de: Hrodo ist ein germanischer Händler.
-              en: Hrodo is a Germanic trader.
-          - text:
-              de: Das germanische Dorf gehörte zum Römischen Reich
-              en: The Germanic village belonged to the Roman Empire
-            correct: false
-            info:
-              de: Das Dorf lag jenseits der Grenze.
-              en: The village lay beyond the border.
+              de: "Münzen kamen mit den Händlern über die Grenze."
+              en: "Coins came across the border with the traders."
         explanation:
-          de: Am Limes mischten sich Kampf, Handel und Alltag.
-          en: On the limes fighting, trade and daily life mixed.
+          de: "Am Limes gab es beides: Kämpfe und friedlichen Alltag mit Handel."
+          en: "On the limes there were both: fighting and peaceful everyday life with trade."

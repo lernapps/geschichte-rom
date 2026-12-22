@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Die Expansion Roms
+  de: Die Ausdehnung Roms
   en: Roman expansion
 description:
-  de: Beschreiben, wie Rom vom Stadtstaat zum Weltreich wurde, und die Etappen auf einer Karte zeigen.
+  de: Beschreiben, wie aus der Stadt Rom ein Weltreich wurde, und die Etappen auf einer Karte zeigen.
   en: Describe how Rome grew from a city-state to a world empire and show the stages on a map.
 competencies:
   - expansion-roms
@@ -19,11 +19,11 @@ blocks:
           de: |
             **Leitfrage: Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?**
 
-            Der Zeitstrahl zeigt die Zeit dieses Kapitels: vom Kampf um Italien bis zur größten Ausdehnung des Reiches.
+            Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: Es beginnt mit dem Kampf gegen Karthago und endet, als das Reich am größten war.
           en: |
             **Key question: How did the city of Rome become a world empire, and what did that do to the city?**
 
-            The timeline shows the time of this chapter: from the fight for Italy to the greatest extent of the empire.
+            When does this chapter take place? The timeline shows it: it begins with the fight against Carthage and ends when the empire was at its largest.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -84,6 +84,9 @@ blocks:
             christi:
               de: Christi Geburt
               en: Birth of Christ
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             heute:
               de: heute
               en: today
@@ -97,7 +100,7 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
         nojs:
-          de: "Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
+          de: "Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.)."
           en: "Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117. Before it come Egypt (about 3000 BC) and Greece (about 800 BC)."
   - type: section
     id: einstieg
@@ -108,9 +111,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Rom, im Jahr 63 v. Chr.** Lucius fragt den Sklaven Philon, woher er kommt. Philon (erfunden) antwortet: „Aus Korinth. Mein Großvater wurde versklavt, als die Römer die Stadt zerstörten.“ Lucius schaut auf die Karte an der Wand. Wie kam Rom nach Griechenland?
+            **Rom, im Jahr 63 v. Chr.** Lucius fragt den Sklaven Philon, woher er kommt. Philon (erfunden) antwortet: „Aus Korinth, einer Stadt in Griechenland. Die Römer haben sie zerstört. Dabei machten sie meinen Großvater zum Sklaven.“ Lucius schaut auf die Karte an der Wand. Wie kam Rom nach Griechenland?
           en: |
-            **Rome, in the year 63 BC.** Lucius asks the slave Philon where he comes from. Philon (invented) answers: “From Corinth. My grandfather was made a slave when the Romans destroyed the city.” Lucius looks at the map on the wall. How did Rome get to Greece?
+            **Rome, in the year 63 BC.** Lucius asks the slave Philon where he comes from. Philon (invented) answers: “From Corinth, a city in Greece. The Romans destroyed it. That is when they made my grandfather a slave.” Lucius looks at the map on the wall. How did Rome get to Greece?
   - type: section
     id: erklaerung
     title:
@@ -120,9 +123,29 @@ blocks:
       - type: text
         text:
           de: |
-            Schalte die Stände um. Was neu dazukommt, hat einen dicken Rand. Unter der Karte steht, was sich ändert. Zuerst herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es Italien. Dann kämpfte es gegen die Handelsstadt **Karthago** in Nordafrika. In drei **Punischen Kriegen** gewann Rom Sizilien, Sardinien, Teile Hispaniens und zuletzt Karthago selbst, das 146 v. Chr. zerstört wurde. Im selben Jahr nahm es Makedonien und Griechenland. Später folgten Gallien und der Osten.
+            Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es fast ganz Italien.
+
+            Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) dazu.
+
+            146 v. Chr. zerstörte Rom Karthago, weil viele Römer fürchteten, die Stadt könnte wieder stark werden. Aus dem Land um Karthago wurde die Provinz **Africa** (heute vor allem Tunesien).
+
+            Im selben Jahr nahm Rom Makedonien und Griechenland. Griechische Städte hatten sich gegen Rom gestellt. Um sie zu bestrafen und andere abzuschrecken, zerstörten die Römer die Stadt Korinth.
+
+            Später folgten Gallien (etwa das heutige Frankreich) und Länder im Osten, zum Beispiel **Kleinasien** (heute vor allem die Türkei). 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
+
+            Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Schalte die Stände um: Was neu ist, hat einen dicken Rand. Unter der Karte steht, was sich ändert.
           en: |
-            Switch between the stages. What is new has a thick border. Under the map it says what changes. At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered Italy. Then it fought the trading city of **Carthage** in North Africa. In three **Punic Wars** Rome won Sicily, Sardinia, parts of Hispania and finally Carthage itself, which was destroyed in 146 BC. In the same year it took Macedonia and Greece. Later followed Gaul and the East.
+            At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered almost all of Italy.
+
+            Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) were added.
+
+            In 146 BC Rome destroyed Carthage because many Romans feared that the city could become strong again. The land around Carthage became the province of **Africa** (today mainly Tunisia).
+
+            In the same year Rome took Macedonia and Greece. Greek cities had turned against Rome. To punish them and to warn others, the Romans destroyed the city of Corinth.
+
+            Later followed Gaul (roughly today's France) and lands in the East, for example **Asia Minor** (today mainly Turkey). In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
+
+            Where were these areas, and when were they added? The map shows it. Switch between the stages: what is new has a thick border. Under the map it says what changes.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -271,9 +294,13 @@ blocks:
       - type: text
         text:
           de: |
-            Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren und um Sicherheit. Besiegte Menschen wurden oft versklavt, so wie Philons Großvater. Die eroberten Gebiete heißen **Provinzen**.
+            Warum eroberte Rom so viel? Die Römer wollten Beute und neues Land. Ihre Feldherren (Anführer des Heeres) suchten den Krieg, weil ein Sieg ihnen Ehre und Ansehen brachte. Außerdem wollte Rom sicher sein. Deshalb bekämpfte es Nachbarn, die ihm gefährlich werden konnten.
+
+            Die Besiegten wollten frei bleiben und ihr Land behalten. Trotzdem verloren viele alles: Die Römer machten sie oft zu Sklaven, so wie Philons Großvater. Die eroberten Gebiete außerhalb Italiens heißen **Provinzen**.
           en: |
-            Why did Rome conquer so much? It was about loot and land, about honour for generals and about safety. Defeated people were often made slaves, like Philon's grandfather. The conquered areas are called **provinces**.
+            Why did Rome conquer so much? The Romans wanted loot and new land. Their generals (leaders of the army) sought war because a victory brought them honour and standing. Rome also wanted to be safe. So it fought neighbours that could become a danger.
+
+            The defeated wanted to stay free and keep their land. Still, many lost everything: the Romans often made them slaves, like Philon's grandfather. The conquered areas outside Italy are called **provinces**.
   - type: section
     id: uebung
     title:
@@ -283,15 +310,15 @@ blocks:
       - type: matching
         id: karte-146
         text:
-          de: Die Karte zeigt Gebiete, die Rom bis 146 v. Chr. erobert hatte. Ordne jedem Buchstaben das richtige Gebiet zu.
-          en: The map shows areas that Rome had conquered by 146 BC. Match each letter to the right area.
+          de: Welche Gebiete hatte Rom bis 146 v. Chr. erobert? Ordne jeder Zahl auf der Karte das richtige Gebiet zu.
+          en: Which areas had Rome conquered by 146 BC? Match each number on the map to the right area.
         material:
           - type: labelled-figure
             image: images/karte-146.svg
             legend: false
             alt:
-              de: Karte des westlichen Mittelmeers. A liegt auf der Iberischen Halbinsel, B auf der Insel vor der Stiefelspitze Italiens, C an der Küste Nordafrikas bei Karthago, D im Norden Griechenlands, E im Süden Griechenlands.
-              en: Map of the western Mediterranean. A lies on the Iberian Peninsula, B on the island off the toe of Italy, C on the coast of North Africa near Carthage, D in northern Greece, E in southern Greece.
+              de: Karte des westlichen Mittelmeers. 1 liegt auf der Iberischen Halbinsel, 2 auf der Insel vor der Stiefelspitze Italiens, 3 an der Küste Nordafrikas bei Karthago, 4 im Norden Griechenlands, 5 im Süden Griechenlands.
+              en: Map of the western Mediterranean. 1 lies on the Iberian Peninsula, 2 on the island off the toe of Italy, 3 on the coast of North Africa near Carthage, 4 in northern Greece, 5 in southern Greece.
             caption:
               de: "Zeichnung: Grundkarte mit Gebieten, nach Fachliteratur gezeichnet"
               en: "Drawing: base map with areas, drawn after specialist literature"
@@ -300,31 +327,31 @@ blocks:
               en: "Coasts: Natural Earth (public domain), areas own drawing"
             licence: CC0-1.0
             labels:
-              - marker: A
+              - marker: "1"
                 x: 15.0
                 y: 52.2
                 text:
                   de: Hispanien
                   en: Hispania
-              - marker: B
+              - marker: "2"
                 x: 60.0
                 y: 58.9
                 text:
                   de: Sizilien
                   en: Sicily
-              - marker: C
+              - marker: "3"
                 x: 49.7
                 y: 70.0
                 text:
                   de: Africa
                   en: Africa
-              - marker: D
+              - marker: "4"
                 x: 81.5
                 y: 37.2
                 text:
                   de: Makedonien
                   en: Macedonia
-              - marker: E
+              - marker: "5"
                 x: 80.5
                 y: 52.2
                 text:
@@ -332,12 +359,12 @@ blocks:
                   en: Greece
         pairsFrom: material
         explanation:
-          de: Auf der Karte oben stehen alle Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland.
-          en: On the map above all names are written. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece.
+          de: Stelle die Karte oben auf 146 v. Chr., darunter stehen die Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland.
+          en: Set the map above to 146 BC, the names are listed under it. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece.
       - type: ordering
         id: etappen
         text:
-          de: Bringe die Etappen der römischen Ausdehnung in die richtige Reihenfolge. Die früheste steht oben.
+          de: Bringe die Etappen der Ausdehnung Roms in die richtige Reihenfolge. Die früheste steht oben.
           en: Put the stages of Roman expansion in the right order. The earliest comes first.
         items:
           - de: Rom unterwirft Italien.
@@ -349,8 +376,8 @@ blocks:
           - de: Rom erhält Ägypten.
             en: Rome gains Egypt.
         explanation:
-          de: Italien war bis 264 v. Chr. erobert, Karthago fiel 146 v. Chr., Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu.
-          en: Italy was conquered by 264 BC, Carthage fell in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC.
+          de: Fast ganz Italien war bis 264 v. Chr. erobert, Karthago wurde 146 v. Chr. zerstört, Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu.
+          en: Almost all of Italy was conquered by 264 BC, Carthage was destroyed in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC.
       - type: number
         id: punische-dauer
         text:
@@ -370,8 +397,8 @@ blocks:
               de: Das ist die Summe. Gesucht ist der Abstand.
               en: That is the sum. You need the gap between them.
         explanation:
-          de: 264 − 146 = 118. Die Kämpfe mit Karthago dauerten also mehr als ein Jahrhundert.
-          en: 264 − 146 = 118. So the struggles with Carthage lasted more than a century.
+          de: 264 − 146 = 118. Der Kampf zwischen Rom und Karthago dauerte also mit Pausen mehr als hundert Jahre.
+          en: 264 − 146 = 118. So the struggle between Rome and Carthage lasted, with breaks, more than a hundred years.
       - id: expansion-folge
         type: single-choice
         text:
@@ -379,26 +406,26 @@ blocks:
           en: What often happened to people in defeated cities, for example in Corinth?
         options:
           - text:
-              de: Viele wurden versklavt und auf Märkten verkauft
+              de: Viele wurden zu Sklaven gemacht und verkauft
               en: Many were enslaved and sold on markets
             correct: true
             info:
-              de: Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.
-              en: Prisoners of war became an important part of the slave market.
+              de: Viele Sklaven, die man auf den Märkten kaufen konnte, waren Kriegsgefangene.
+              en: Many slaves for sale at the markets were prisoners of war.
           - text:
-              de: Sie erhielten das Wahlrecht und durften in Rom abstimmen
-              en: They received the vote and could vote in Rome
+              de: Viele bekamen das Bürgerrecht und wurden Römer
+              en: Many received citizenship and became Romans
             correct: false
             info:
-              de: Das Bürgerrecht kam meist erst viel später und nur für wenige.
-              en: Citizenship usually came much later and only for a few.
+              de: Das Bürgerrecht, also die vollen Rechte eines Römers, kam meist erst viel später und nur für wenige.
+              en: Citizenship, the full rights of a Roman, usually came much later and only for a few.
           - text:
-              de: Sie behielten ihre Stadt und mussten nur Steuern zahlen
-              en: They kept their city and had to pay only taxes
+              de: Viele blieben frei und zahlten Steuern an Rom
+              en: Many stayed free and paid taxes to Rome
             correct: false
             info:
-              de: Korinth wurde sogar zerstört.
-              en: Corinth was even destroyed.
+              de: In Korinth war es anders, denn die Römer haben die Stadt zerstört.
+              en: In Corinth it was different, because the Romans destroyed the city.
         explanation:
-          de: Eroberung brachte Rom Beute, Land und Arbeitskräfte. Für Besiegte bedeutete es oft Verlust und Sklaverei.
-          en: Conquest brought Rome loot, land and labour. For the defeated it often meant loss and slavery.
+          de: Die Eroberungen brachten Rom Beute, Land und Arbeitskräfte. Für die Besiegten bedeuteten sie oft, dass sie alles verloren und Sklaven wurden.
+          en: The conquests brought Rome loot, land and workers. For the defeated they often meant losing everything and becoming slaves.

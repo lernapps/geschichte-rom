@@ -36,7 +36,9 @@ Aufgaben-Ids stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebu
   `uebung`. Das erste Seite jedes Kapitels beginnt mit `leitfrage` und dem Zeitstrahl (G-01), die letzte endet mit
   `urteil` („Meine Antwort auf die Leitfrage“: `multiple-choice` Belege, `single-choice` Urteilsart).
 - Je Seite 3 bis 5 Aufgaben aus `single-choice`, `multiple-choice`, `true-false`, `number`, `ordering`, `matching`.
-- Länge: höchstens etwa 350 Wörter Lesetext je Seite.
+- Länge: Ziel höchstens etwa 400 Wörter Lesetext je Seite. Verständlichkeit geht vor Kürze; lange Seiten klar in Absätze teilen.
+- Offene Aufgabe (`open-task`) am Kapitelende, wo Parteien gegeneinander handeln: „Beschreibe in eigenen Worten, wie die
+  Lage … war und was die Menschen dazu brachte, …“ mit Musterantwort; die Inhaltspunkte verweisen auf den Abschnitt, der sie lehrt.
 - Die Familie (alles erfunden, sagt jede Szene): Senator Gaius Marcius, seine Frau Fabia, Tochter Marcia, Sohn Lucius,
   der Sklave Philon (Kapitel 1 und 2, um 63 bis 14 v. Chr.); Marcus Marcius, ein Nachfahre und Offizier am Limes um 100
   (Kapitel 3). Echte Personen sprechen nur mit Worten aus Quellen, mit „echt“ gekennzeichnet.
@@ -47,6 +49,14 @@ Du-Form, einfache Sprache. Fachwörter erklärt auf jeder Seite beim ersten Vork
 Republik, Senat, Konsul, Volkstribun, Patrizier, Plebejer, pater familias, Provinz, Prinzipat, Limes, Romanisierung u. a.
 Jahreszahlen „753 v. Chr.“, „um 100“; Jahrhunderte „16. Jahrhundert“. Englisch: plain English, „you“, „753 BC“.
 „Kaiser“ erst ab Augustus; Augustus nannte sich „princeps“ (erster Bürger).
+
+## Language (Nachtrag 6)
+
+- Gutes Deutsch nach Wolf Schneider: kurze Sätze, starke Verben, konkrete Wörter. Englisch ebenso.
+- Ein Gedanke je Absatz. Der Text sagt, wie Aussagen zusammenhängen (weil, deshalb, trotzdem), und zeigt die Motive jeder Partei.
+- Vor Tabelle, Karte und Schaubild steht ein Satz, welche Frage sie beantworten.
+- „Darstellung“ steht nur neben einer Quelle. Dieselbe Sache heißt auf allen Seiten gleich.
+- Jede `ZeitstrahlAnzeige` setzt `texte.ausschnitt` („Ausschnitt“ / „Close-up“).
 
 ## Exercise patterns
 
