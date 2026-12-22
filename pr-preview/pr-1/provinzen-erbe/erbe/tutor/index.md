@@ -43,7 +43,7 @@ Spuren der griechischen und römischen Antike in unserer Kultur zeigen, zum Beis
 
 ### Spuren in deiner Umgebung
 
-Marcus Marcius (erfunden) ahnt nicht, dass seine Welt Spuren hinterlässt. Du kennst sie vielleicht schon: Wörter, Namen, Gebäude. In diesem Abschnitt suchst du Spuren der Antike in deinem eigenen Alltag.
+Marcus Marcius (erfunden) ahnt nicht, dass seine Welt Spuren hinterlassen wird. Vielleicht kennst du einige davon schon: Wörter, Namen, Gebäude. Hier geht es darum, welche Spuren der Antike du in deinem Alltag findest. Antike heißt die Zeit der alten Griechen und Römer.
 
 **Merke: Auftrag: Geh auf Spurensuche**
 
@@ -51,7 +51,19 @@ Suche in deiner Stadt oder in deinem Dorf drei Spuren der Römer. Schau auf Orts
 
 ### Was uns Griechen und Römer hinterließen
 
-**Sprache:** Viele Wörter kommen aus dem Lateinischen: Straße (strata), Mauer (murus), Fenster (fenestra), Kaiser (von Caesar). **Orte:** Köln (Colonia), Trier, Augsburg und Regensburg waren römische Städte. **Bauwerke:** Straßen, Brücken, Bäder und Wasserleitungen der Römer haben viele Städte geprägt. **Recht:** Römisches Recht, aufgeschrieben und geordnet, wirkt in vielen heutigen Gesetzen weiter. **Politik:** Begriffe wie Republik und Senat stammen aus Rom. Die Demokratie, in der Bürger selbst entscheiden, kennst du aus Athen. **Kalender:** Die Monate Juli und August sind nach Caesar und Augustus benannt.
+Was von Griechen und Römern steckt noch heute in unserem Leben?
+
+**Sprache:** Viele Wörter kommen aus dem Lateinischen, der Sprache der Römer: Straße (strata), Mauer (murus), Fenster (fenestra) und Kaiser (von Caesar).
+
+**Orte:** Köln (Colonia), Trier, Augsburg und Regensburg waren römische Städte.
+
+**Bauwerke:** Die Römer bauten Straßen, Brücken, Bäder und Wasserleitungen. Diese Bauten haben viele Städte geprägt.
+
+**Recht:** Die Römer schrieben ihr Recht auf und ordneten es. Deshalb konnte man es später nachlesen. Viele heutige Gesetze bauen darauf auf.
+
+**Politik:** Die Wörter Republik (ein Staat ohne König) und Senat stammen aus Rom. Der Senat, der Rat der Republik, hatte dort großen Einfluss. Die Demokratie, in der die Bürger selbst entscheiden, stammt aus Athen in Griechenland.
+
+**Kalender:** Die Monate Juli und August sind nach Caesar und Augustus benannt.
 
 ### Übung
 
@@ -65,7 +77,7 @@ Suche in deiner Stadt oder in deinem Dorf drei Spuren der Römer. Schau auf Orts
 
 ### Meine Antwort auf die Leitfrage
 
-Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?** Marcus' Welt ging zu Ende: Das Westreich zerfiel 476. Aber seine Spuren bleiben.
+Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?** Die Welt von Marcus ging zu Ende: 476 n. Chr. zerfiel der westliche Teil des Reiches. Trotzdem sind viele Spuren geblieben.
 
 - Aufgabe `urteil-erbe-belege` (unten)
 
@@ -76,7 +88,7 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Aufgabe: Ordne jedes deutsche Wort dem lateinischen Wort zu, aus dem es stammt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Straße – strata; Mauer – murus; Fenster – fenestra; Kaiser – Caesar
-- Erklärung: Diese Wörter brachten die Römer mit Bauten und Herrschaft zu den Germanen.
+- Erklärung: Die Germanen, die Nachbarn der Römer, sahen bei ihnen Häuser mit steinernen Mauern und Fenstern und gepflasterte Straßen. Mit diesen Dingen übernahmen sie die Wörter. „Kaiser“ kommt vom Namen Caesar, den die römischen Herrscher als Titel trugen.
 - Link: [../?via=tutor#erbe-woerter](../?via=tutor#erbe-woerter)
 
 ### Aufgabe erbe-ort
@@ -84,11 +96,11 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Aufgabe: Das lateinische Wort „colonia“ bedeutete „Siedlung römischer Bürger“. Welcher heutige Ortsname geht darauf zurück?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mainz – Mainz hieß bei den Römern Mogontiacum.
   - ✓ Köln – Köln hieß bei den Römern Colonia.
-  - ✗ Kiel – Kiel liegt weit nördlich des Limes und hat einen anderen Ursprung.
-  - ✗ Karlsruhe – Karlsruhe wurde 1715 neu gegründet und nach Markgraf Karl Wilhelm benannt.
+  - ✗ Koblenz – Koblenz kommt vom lateinischen Wort für „Zusammenfluss“: Dort fließt die Mosel in den Rhein.
 - Lösung: Köln
-- Erklärung: Orte am Rhein und an der Donau waren römisch. Ihre Namen klingen oft noch lateinisch.
+- Erklärung: Viele Orte am Rhein und an der Donau waren römisch. In manchen Namen steckt noch das lateinische Wort.
 - Link: [../?via=tutor#erbe-ort](../?via=tutor#erbe-ort)
 
 ### Aufgabe erbe-gebiete
@@ -97,11 +109,11 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wörter wie Straße und Mauer – Sie kommen aus dem Lateinischen.
+  - ✗ Die Idee der Demokratie – Diese Idee stammt nicht aus Rom. In Rom hatten der Senat, der Rat der Republik, und die Konsuln, die höchsten Beamten, großen Einfluss.
   - ✓ Die Monatsnamen Juli und August – Sie erinnern an Caesar und Augustus.
   - ✓ Ideen des römischen Rechts – Sie leben in vielen Gesetzen weiter.
-  - ✗ Die Demokratie als Herrschaft der Bürger – Die Idee stammt aus Athen. Rom war eine Republik mit Senat und Konsuln.
 - Lösung: Wörter wie Straße und Mauer; Die Monatsnamen Juli und August; Ideen des römischen Rechts
-- Erklärung: Das Erbe der Römer steckt in Sprache, Namen, Recht und Bauten.
+- Erklärung: Das Erbe der Römer, also das, was sie uns hinterlassen haben, steckt in Sprache, Namen, Recht und Bauten.
 - Link: [../?via=tutor#erbe-gebiete](../?via=tutor#erbe-gebiete)
 
 ### Aufgabe erbe-demokratie
@@ -109,24 +121,24 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Aufgabe: Woher stammt die Idee, dass Bürger selbst in einer Versammlung entscheiden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus Athen, wo die Bürger in der Volksversammlung abstimmten – Von dort kommt auch das Wort Demokratie.
-  - ✗ Aus Rom, wo die Plebejer den Senat ablösten – Der Senat blieb in Rom bestehen. Rom war eine Republik mit Senat und Konsuln.
-  - ✗ Aus Ägypten, wo der Pharao das Volk um Rat fragte – Der Pharao herrschte als Einzelner. Ägypten war eine Monarchie.
-- Lösung: Aus Athen, wo die Bürger in der Volksversammlung abstimmten
-- Erklärung: Die Demokratie stammt aus Athen. Von Rom haben wir Begriffe wie Republik und Senat und viel Recht.
+  - ✗ Aus Ägypten, wo Beamte den Pharao bei Fragen berieten – Der Pharao herrschte als Einzelner. Ägypten war eine Monarchie, hatte also einen Alleinherrscher.
+  - ✗ Aus Rom, wo die Senatoren in ihrer Versammlung berieten – Im Senat, dem Rat der Republik, saßen nicht die Bürger selbst, sondern ausgewählte Männer.
+  - ✓ Aus Athen, wo die Bürger in der Versammlung abstimmten – Von dort kommt auch das Wort Demokratie.
+- Lösung: Aus Athen, wo die Bürger in der Versammlung abstimmten
+- Erklärung: Die Demokratie stammt aus Athen. Von Rom haben wir Wörter wie Republik und Senat und viele Regeln des Rechts.
 - Link: [../?via=tutor#erbe-demokratie](../?via=tutor#erbe-demokratie)
 
 ### Aufgabe urteil-erbe-belege
 
-- Aufgabe: Welche Belege stützen deine Antwort? Wähle alle passenden.
+- Aufgabe: Welche Belege helfen dir, die Leitfrage zu beantworten? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Römische Städte wie Köln und Trier gibt es noch. – Das zeigt dauerhafte Spuren.
-  - ✓ Latein wurde Sprache der Verwaltung, viele Wörter blieben. – So veränderte Rom die Sprache.
-  - ✓ Tacitus sah in der römischen Bildung auch Unterwerfung. – Die Veränderung hatte zwei Seiten.
-  - ✗ Mit dem Ende des Westreichs 476 verschwand alles Römische. – Wörter, Orte und Recht bestanden weiter.
-- Lösung: Römische Städte wie Köln und Trier gibt es noch.; Latein wurde Sprache der Verwaltung, viele Wörter blieben.; Tacitus sah in der römischen Bildung auch Unterwerfung.
-- Erklärung: Belege zeigen Veränderung und Dauer.
+  - ✓ Viele unserer Wörter stammen aus der Sprache der Römer. – Das zeigt, was Rom an der Sprache veränderte.
+  - ✓ Römische Städte wie Köln und Trier gibt es noch heute. – Das zeigt dauerhafte Spuren.
+  - ✗ Die Idee der Demokratie stammt aus der Stadt Athen. – Der Satz stimmt, sagt aber nichts über Rom.
+  - ✓ Tacitus sah in der neuen Lebensweise eine Unterwerfung. – Die Veränderung hatte zwei Seiten.
+- Lösung: Viele unserer Wörter stammen aus der Sprache der Römer.; Römische Städte wie Köln und Trier gibt es noch heute.; Tacitus sah in der neuen Lebensweise eine Unterwerfung.
+- Erklärung: Gute Belege zeigen, was Rom veränderte und was davon lange blieb.
 - Link: [../?via=tutor#urteil-erbe-belege](../?via=tutor#urteil-erbe-belege)
 
 ### Aufgabe urteil-erbe
@@ -134,9 +146,9 @@ Die **Leitfrage** war: **Wie veränderte Rom die Länder, die es beherrschte, un
 - Aufgabe: Welches Urteil passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Rom veränderte Sprache, Städte und Recht in den Provinzen, brachte aber auch Unterwerfung. Vieles davon besteht bis heute. – Es nennt Wirkung, Kehrseite und Dauer.
-  - ✗ Rom veränderte die Provinzen nur zu ihrem Vorteil, denn alle Menschen dort wurden gleich behandelt und profitierten. – Das übersieht die Unterwerfung, die Tacitus beschreibt.
-  - ✗ Rom änderte nur das Aussehen der Städte, Sprache und Recht blieben in den Provinzen wie vorher. – Latein und römisches Recht prägten die Provinzen.
-- Lösung: Rom veränderte Sprache, Städte und Recht in den Provinzen, brachte aber auch Unterwerfung. Vieles davon besteht bis heute.
-- Erklärung: Ein gutes Urteil zeigt, was Rom veränderte, wen das traf und was bleibt. Wie das Reich zerfiel und was daraus wurde, erfährst du in anderen Explainern.
+  - ✓ Rom brachte Neues und herrschte zugleich über die Menschen. Vieles davon wirkt bis heute. – Es nennt die Veränderung, die Herrschaft und das, was blieb.
+  - ✗ Rom brachte Neues und herrschte zugleich über die Menschen. Davon ist heute wenig zu sehen. – Denke an Wörter, Städtenamen und Gesetze.
+  - ✗ Rom brachte Neues und machte die Menschen dadurch freier. Vieles davon wirkt bis heute. – Vergleiche das mit dem, was Tacitus beschreibt.
+- Lösung: Rom brachte Neues und herrschte zugleich über die Menschen. Vieles davon wirkt bis heute.
+- Erklärung: Ein gutes Urteil zeigt, was Rom veränderte, wen das traf und was bleibt. Wie das Reich zerfiel und was daraus wurde, erfährst du in anderen Lern-Apps.
 - Link: [../?via=tutor#urteil-erbe](../?via=tutor#urteil-erbe)

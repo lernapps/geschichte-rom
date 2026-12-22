@@ -43,27 +43,35 @@ Monarchie, Aristokratie und Demokratie unterscheiden und die Zeiten Roms einordn
 
 ### Wer herrscht eigentlich?
 
-**Rom, im Jahr 63 v. Chr.** Am Abend erzählt der Senator Gaius Marcius (erfunden) seinen Kindern: „Früher hatte Rom Könige. Dann haben wir sie vertrieben.“ Marcia fragt: „Und wer herrscht jetzt?“ Er antwortet mit einer Gegenfrage: „Wer entscheidet bei uns: einer, wenige oder viele?“
+**Rom, im Jahr 63 v. Chr.** Am Abend erzählt der Senator Gaius Marcius (erfunden), ein Mitglied im Senat, dem Rat der Republik, seinen Kindern: „Früher hatte Rom Könige. Dann haben wir sie vertrieben.“ Marcia fragt: „Und wer herrscht jetzt?“ Er antwortet mit einer Gegenfrage: „Wer entscheidet bei uns: einer, wenige oder viele?“
 
 ### Einer, wenige, viele
 
-Man kann Herrschaft ordnen, indem man fragt: **Wer entscheidet?** Eine **Monarchie** ist die Herrschaft eines Einzelnen, zum Beispiel eines Königs oder des Pharaos. Eine **Aristokratie** ist die Herrschaft von wenigen, meist vornehmen Familien. In einer **Demokratie** entscheiden viele, nämlich die Bürger selbst.
+Gaius fragt nach der **Herrschaftsform**, also nach der Art, wie ein Staat regiert wird. Um die Formen zu ordnen, fragt man: **Wer entscheidet?**
+
+In einer **Monarchie** herrscht ein Einzelner, zum Beispiel ein König oder ein Pharao. In einer **Aristokratie** herrschen wenige, meist vornehme Familien. In einer **Demokratie** entscheiden viele, nämlich die Bürger selbst.
+
+Die Tabelle beantwortet für jede der drei Formen: Wer entscheidet, und wo gab es das?
 
 Wer herrscht? Drei Formen im Vergleich:
-- Form | Wer entscheidet? | Beispiel
-- Monarchie | einer | Pharao in Ägypten
-- Aristokratie | wenige Vornehme | Adelsfamilien in vielen frühen Städten
-- Demokratie | viele Bürger | Athen um 430 v. Chr.
+- Form | Wer? | Beispiel
+- Monarchie | einer | Ägypten
+- Aristokratie | wenige | frühe Städte
+- Demokratie | viele | Athen
 
-- **Monarchie**: Herrschaft eines Einzelnen, zum Beispiel eines Königs.
+- **Monarchie**: Die Herrschaft eines Einzelnen, zum Beispiel eines Königs.
 
-- **Aristokratie**: Herrschaft von wenigen vornehmen Familien.
+- **Aristokratie**: Die Herrschaft von wenigen vornehmen Familien.
 
-- **Demokratie**: Herrschaft der Bürger, die selbst mitentscheiden.
+- **Demokratie**: Die Herrschaft der Bürger, die selbst mitbestimmen.
 
-Rom durchlief mehrere Formen. Nach der Überlieferung herrschten zuerst Könige, bis 509 v. Chr. Dann kam die **Republik**: Die Bürger wählten Beamte auf Zeit. Seit 27 v. Chr. herrschte wieder ein Einzelner, der Kaiser. Auch Athen war eine Demokratie nur für einen Teil der Menschen: Frauen, Fremde und Sklaven durften nicht abstimmen.
+Rom wurde nacheinander auf verschiedene Arten regiert. Nach der Überlieferung, also nach dem, was die Römer weitererzählten, herrschten zuerst Könige.
 
-- **Republik**: Eine Ordnung ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit regierten.
+509 v. Chr. vertrieben die Römer den letzten König. Dann begann die **Republik**: Die Bürger wählten Beamte, die den Staat nur für eine bestimmte Zeit führten. Die Republik sollte verhindern, dass einer allein herrscht. Trotzdem gewann später ein Mann so viel Macht: Seit 27 v. Chr. herrschte wieder ein Einzelner, der Kaiser.
+
+Man könnte denken: In einer Demokratie bestimmen alle mit. Athen zeigt, dass das nicht stimmen muss. Auch dort durften Frauen, Fremde und Sklaven nicht abstimmen.
+
+- **Republik**: Ein Staat ohne König. Das lateinische Wort „res publica“ heißt „Sache des Volkes“. In Rom wählten die Bürger Beamte, die nur eine bestimmte Zeit im Amt waren.
 
 ### Übung
 
@@ -88,7 +96,7 @@ Rom durchlief mehrere Formen. Nach der Überlieferung herrschten zuerst Könige,
 - Aufgabe: Bringe die Zeiten Roms in die richtige Reihenfolge. Die früheste steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Königszeit, 2. Republik, 3. Kaiserzeit
-- Erklärung: Nach der Überlieferung endete die Königszeit 509 v. Chr. Die Republik dauerte bis 27 v. Chr. Dann begann die Kaiserzeit.
+- Erklärung: Nach der Überlieferung endete die Königszeit 509 v. Chr., weil die Römer den König vertrieben. Die Republik dauerte bis 27 v. Chr. Dann begann die Kaiserzeit.
 - Link: [../?via=tutor#rom-zeiten](../?via=tutor#rom-zeiten)
 
 ### Aufgabe athen-demokratie
@@ -96,21 +104,21 @@ Rom durchlief mehrere Formen. Nach der Überlieferung herrschten zuerst Könige,
 - Aufgabe: Athen um 430 v. Chr. nennt man eine Demokratie. Frauen und Sklaven durften aber nicht abstimmen. Wie passt das zusammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bürger entschieden selbst, aber nur ein Teil der Menschen war Bürger – So war es: Viele entschieden, aber nicht alle Menschen waren Bürger.
-  - ✗ Nur die reichsten Männer durften abstimmen, also war es eigentlich eine Aristokratie – Alle Bürger, auch ärmere, stimmten in der Volksversammlung ab.
-  - ✗ Demokratie heißt, dass alle Einwohner abstimmen, und Athen nutzte das Wort anders – Demokratie heißt, dass die Bürger entscheiden. Wer Bürger war, legten Regeln fest.
-- Lösung: Die Bürger entschieden selbst, aber nur ein Teil der Menschen war Bürger
-- Erklärung: Demokratie hieß dort: viele Bürger entscheiden. Wer Bürger war, legten Regeln fest, und diese Regeln schlossen viele aus.
+  - ✗ Frauen und Sklaven stimmten mit, aber in einer eigenen Versammlung – Frauen und Sklaven durften gar nicht abstimmen.
+  - ✗ Reiche Männer entschieden für die anderen, es war also eine Aristokratie – Auch ärmere Bürger stimmten in der Volksversammlung ab.
+  - ✓ Die Bürger entschieden selbst, doch viele Menschen galten nicht als Bürger – So war es: Viele entschieden, aber nicht alle Menschen waren Bürger.
+- Lösung: Die Bürger entschieden selbst, doch viele Menschen galten nicht als Bürger
+- Erklärung: Demokratie hieß dort: Viele Bürger entscheiden. Regeln legten fest, wer Bürger war, und diese Regeln schlossen viele Menschen aus.
 - Link: [../?via=tutor#athen-demokratie](../?via=tutor#athen-demokratie)
 
 ### Aufgabe aristokratie-einer
 
-- Aufgabe: In einer Stadt entscheiden fünf Adelsfamilien alles. Die übrigen Einwohner dürfen nicht mitreden. Welche Herrschaftsform ist das?
+- Aufgabe: In einer Stadt entscheiden fünf Adelsfamilien alles. Die übrigen Einwohner dürfen nicht mitbestimmen. Welche Herrschaftsform ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Aristokratie – Wenige Vornehme herrschen.
-  - ✗ Monarchie – In einer Monarchie herrscht ein Einzelner, nicht mehrere Familien.
   - ✗ Demokratie – In einer Demokratie entscheiden viele Bürger selbst.
+  - ✗ Monarchie – In einer Monarchie herrscht ein Einzelner, nicht mehrere Familien.
 - Lösung: Aristokratie
-- Erklärung: Die Zahl derer, die entscheiden, bestimmt die Form: einer, wenige oder viele.
+- Erklärung: Die Herrschaftsform hängt davon ab, wie viele entscheiden: einer, wenige oder viele.
 - Link: [../?via=tutor#aristokratie-einer](../?via=tutor#aristokratie-einer)

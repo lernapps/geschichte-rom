@@ -43,13 +43,17 @@ Explain what the limes was and how Romans and Germanic peoples lived and traded 
 
 ### Two letters from the border
 
-**On the limes, about the year 100.** Marcus Marcius (invented) writes to his sister Valeria (invented): “The nights are cold. Please send me warm socks. Yesterday a trader came from the north. He offered furs and amber. We gave him wine and salt. A watchtower burned last week; we do not know who did it.” This letter is invented. It is modelled on the letters found at Vindolanda in Britain.
+**On the limes, about the year AD 100.** The **limes** is the guarded border of the Roman Empire. Marcus now serves there. Marcus Marcius (invented) writes to his sister Valeria (invented): “The nights are cold. Please send me warm socks. Yesterday a trader came from the north. He offered furs and amber. We gave him wine and salt. A watchtower burned last week; we do not know who did it.” This letter is invented. Its model is real letters found at Vindolanda, a Roman fort in Britain.
+
+What did people on the border really write? A real letter from Vindolanda shows it.
 
 > On the third day before the Ides of September, dear Lepidina, I warmly invite you to my birthday. Do come, so that the day will be nicer for me. Greet your Cerialis. My Aelius and our little son greet you.
 >
 > – Claudia Severa, Vindolanda tablet 291 (own retelling), about 100
 
-Picture: Photo of a thin wooden tablet with lines of old ink writing. Caption: Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay on Hadrian's Wall in Britain, not on the Rhine.
+What do the names and words mean? For the Romans the “Ides” were the middle of a month, in September the 13th. So the day meant is 11 September. Lepidina is the friend, Cerialis is her husband. Aelius is the husband of Claudia Severa.
+
+Picture: Photo of a thin wooden tablet with lines of old ink writing. Caption: Vindolanda tablet 291 (British Museum): the birthday invitation of Claudia Severa, with her own greeting at the end. Vindolanda lay in Britain, not on the Rhine. From AD 122 the Romans built Hadrian's Wall there, a long border wall.
 
 Source card: the birthday invitation:
 - Question | Answer
@@ -57,22 +61,34 @@ Source card: the birthday invitation:
 - Who? | Claudia Severa (real), wife of a Roman commander, to Sulpicia Lepidina (real)
 - When? | about 100
 - For whom? | Only for Lepidina, wife of the commander of Vindolanda
-- Why? | She wanted to invite a friend to her birthday.
+- Why? | She wanted her friend to come to her birthday.
 - Remains (unintentional) or tradition (intentional)? | Unintentional: an everyday letter not meant for posterity. It survived in the damp soil.
 
 ### A border where people met
 
-The **limes** was the border of the Roman Empire, secured by watchtowers, forts, a ditch and a palisade or wall. The Upper German–Raetian limes ran from the Rhine to the Danube, about 550 kilometres. The Romans and the **Germanic peoples** beyond the border sometimes fought. In the year 9 the Roman general Varus lost three legions in the Teutoburg Forest against Germanic fighters under Arminius. Most of the time, though, there was everyday life: traders crossed the border, Germanic men served as soldiers in the Roman army, and Roman goods travelled far north. Map: the limes is drawn as a narrow strip.
+**The border:** Along the limes stood watchtowers and forts, that is, fortified camps for soldiers. There were also a ditch and a wall or a palisade, a fence of posts. In this way the Romans could see and control who came into their empire. The part between the Rhine and the Danube is called the Upper German–Raetian limes, after the provinces of Upper Germany and Raetia. Provinces are areas that Rome had conquered and governed. It was about 550 kilometres long.
+
+**Fighting:** Beyond the border lived the **Germanic peoples**. Rome wanted to rule over them too, but many resisted. In the year 9, before the limes was built, Germanic fighters under their leader Arminius defeated the Roman general Varus in the Teutoburg Forest. Varus lost three legions, large units of the army.
+
+**Everyday life:** Most of the time, though, things stayed peaceful, because each side wanted something from the other. Traders crossed the border, as there were sought-after goods on the other side. Some Germanic men even served as soldiers in the Roman army, because they earned money there.
+
+How did the Romans guard the border? The photo shows a reconstructed tower.
 
 Picture: Photo of a wooden tower on a meadow with a fence of posts beside it. Caption: A reconstructed wooden watchtower on the Raetian limes near Rainau-Buch (Baden-Württemberg).
 
+Where did the limes run? On the map it is drawn as a narrow strip. The Rhine flows from the Alps north to the North Sea. The Danube flows from southern Germany to the east. The limes began on the Rhine near Koblenz and ended on the Danube at Eining, near Regensburg. Cologne lies on the Rhine, north-west of where the limes began. Trier lies on the Moselle, west of the Rhine and so behind the border. Kalkriese lies near Osnabrück, outside the empire, north of the limes.
+
 Interactive: Map of the limes about 150: the limes runs from the Rhine near Koblenz over the Taunus, the Main and the Neckar to the Danube near Eining. East of the Rhine lies Roman land. Places: Cologne, Mainz, Trier, Xanten, Augsburg, Regensburg and Kalkriese.
 
-- **Limes**: The fortified border of the Roman Empire with watchtowers and forts.
+- **Limes**: The guarded border of the Roman Empire with watchtowers and forts.
 
 - **Germanic peoples**: The many peoples who lived north and east of the Roman Empire. The word “Germanic” comes from the Romans.
 
-**Two views (invented):** **Marcus** (officer): “The limes protects Rome. Whoever wants to trade here reports to us.” **Hrodo** (Germanic trader): “I sell furs and amber. Roman coins are welcome in my village.”
+What did people on both sides think about the border? The two voices below are invented.
+
+**Marcus** (officer): “My task is to protect the empire against attacks. So whoever wants to trade here reports to us.”
+
+**Hrodo** (Germanic trader): “I sell furs and amber to the Romans. I can buy a lot with their coins. That is why I make the journey to the border.”
 
 ### Practice
 
@@ -88,10 +104,10 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 
 ### Exercise limes-sicht
 
-- Task: Match who could say what.
+- Task: Who could say what about life on the border? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Marcus, officer – “The limes protects the empire, and we control the trade.”; Hrodo, trader – “Roman money helps me to sell furs and amber.”; Claudia Severa – “I invite you to my birthday.”
-- Explanation: Each person sees the border differently: as protection, as a market or as the place of their daily life.
+- Solution: Marcus, officer – “The limes protects the empire, and we control the trade.”; Hrodo, trader – “I get Roman coins there for my furs.”; Claudia Severa – “I live among the soldiers and wish my friend would visit me.”
+- Explanation: Each person experiences the border differently, because they have a different task there or want something different.
 - Link: [../?via=tutor#limes-sicht](../?via=tutor#limes-sicht)
 
 ### Exercise limes-brief
@@ -99,19 +115,19 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 - Task: Which statement about how Marcus and Hrodo see the limes is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Marcus sees protection and control, Hrodo sees mainly chances for trade – Both meet on the limes but for different reasons.
-  - ✗ Both see the limes mainly as an obstacle for their business – Marcus is an officer and wants to secure the border.
-  - ✗ Marcus sees chances for trade, Hrodo sees protection and control – The roles are swapped: the officer controls, the trader sells.
-- Solution: Marcus sees protection and control, Hrodo sees mainly chances for trade
-- Explanation: Whoever lives on the border sees it differently by role: as protection, control or market.
+  - ✗ Marcus wants to close the border to traders, Hrodo wants to attack it – Read again what the two of them say.
+  - ✓ Marcus wants to guard the border, Hrodo wants to trade at it – Both are on the limes, but for different reasons.
+  - ✗ Marcus wants to trade at the border, Hrodo wants to guard it – Think about what an officer's task is and what a trader wants.
+- Solution: Marcus wants to guard the border, Hrodo wants to trade at it
+- Explanation: What someone has to do or wants to do on the border shapes how they see it.
 - Link: [../?via=tutor#limes-brief](../?via=tutor#limes-brief)
 
 ### Exercise limes-waren
 
-- Task: Match each good to its origin and its way across the limes.
+- Task: Where did each good come from, and who wanted it? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: Wine – came from the Roman provinces and was desired by Germanic peoples; Furs – came from the north and were sold to Romans; Amber – came from the Baltic Sea and was desired by Romans
-- Explanation: People traded what the other side lacked: Roman goods went north, northern goods went south.
+- Explanation: Each side bought what it did not have itself. So goods crossed the border in both directions.
 - Link: [../?via=tutor#limes-waren](../?via=tutor#limes-waren)
 
 ### Exercise limes-laenge
@@ -119,7 +135,7 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 - Task: About how long was the Upper German–Raetian limes? Up to 50 kilometres off still counts as right.
 - Answer format: type a number (kilometres)
 - Solution: 550 kilometres (allowed difference: 50 kilometres)
-- Explanation: About 550 kilometres. Today the limes is a World Heritage Site.
+- Explanation: About 550 kilometres. Today the limes is a World Heritage Site: it is considered so valuable that it should be preserved for all people.
 - Link: [../?via=tutor#limes-laenge](../?via=tutor#limes-laenge)
 
 ### Exercise limes-nur-kampf
@@ -127,9 +143,9 @@ Interactive: Map of the limes about 150: the limes runs from the Rhine near Kobl
 - Task: Hrodo brings Roman coins to his Germanic village. What does that show about the border?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The border divided but also linked both sides through trade – Coins and goods crossed the limes.
-  - ✗ Hrodo was a Roman soldier and returned home – Hrodo is a Germanic trader.
-  - ✗ The Germanic village belonged to the Roman Empire – The village lay beyond the border.
-- Solution: The border divided but also linked both sides through trade
-- Explanation: On the limes fighting, trade and daily life mixed.
+  - ✗ The Romans forbade the people beyond the border to trade – Hrodo was allowed to trade if he reported.
+  - ✗ Germanic villages near the border belonged to the Roman Empire – Hrodo's village lay beyond the border.
+  - ✓ People on both sides traded with each other across the border – Coins came across the border with the traders.
+- Solution: People on both sides traded with each other across the border
+- Explanation: On the limes there were both: fighting and peaceful everyday life with trade.
 - Link: [../?via=tutor#limes-nur-kampf](../?via=tutor#limes-nur-kampf)

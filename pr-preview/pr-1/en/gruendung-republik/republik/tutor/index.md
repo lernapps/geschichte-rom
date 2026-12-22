@@ -43,11 +43,17 @@ Describe how the republic was built, with consuls, senate and assembly.
 
 ### A Greek on Rome
 
-**Rome, in the year 63 BC.** Gaius Marcius prepares the election of a friend. Marcia listens and asks who has anything to say in Rome at all. Gaius shows her what a Greek wrote about Rome's order.
+**Rome, in the year 63 BC.** Rome is a **republic**: it has no king, and the citizens elect men to the offices. Gaius Marcius is helping a friend who wants to be elected. Marcia listens and asks: “Who has any say in Rome at all?”
+
+Gaius shows her what the Greek Polybius wrote about this. You need three words for it: the two **consuls** held the highest offices. The **senate** was the council of the republic. “Aristocratic” means: a few nobles rule.
+
+Polybius asks about Rome's **order**, that is, how the state is built. An order is **mixed** if several forms of government appear in it at the same time.
 
 > If you look at the power of the consuls, the order seems wholly royal. If you look at the senate, it seems aristocratic. And if you look at the power of the people, it seems democratic.
 >
 > – Polybios, Histories 6,11 (own translation, in sense), about 150 BC
+
+What did he write it for? The source card answers this. A **tradition** is a source that was written on purpose for others. **Remains** were left over by chance.
 
 Source card: Polybius on Rome's order:
 - Question | Answer
@@ -55,22 +61,28 @@ Source card: Polybius on Rome's order:
 - Who? | Polybius, a Greek who lived in Rome for a long time (real)
 - When? | about 150 BC (describes the time about 216 BC)
 - For whom? | For Greek readers
-- Why? | He wanted to explain why Rome became so successful.
-- Remains (unintentional) or tradition (intentional)? | Intentional: written on purpose for readers
+- Why? | He wanted to explain to his readers why Rome became so successful.
+- Remains (unintentional) or tradition (intentional)? | Tradition: written on purpose for readers
 
 ### Who did what in the republic
 
-The diagram shows the republic in Gaius's time. The arrows say who elects or advises whom. Below, the arrows are written as sentences.
+Who elected whom, and who advised whom? The diagram shows this for the time of Gaius. Below the picture, the arrows are written as sentences. There you also find the **dictator**, an office for emergencies. In the time of Gaius this office was no longer used in its old form. That is why the arrow to the dictator is crossed out.
 
-Interactive: Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 600 men for life advises the consuls. In an emergency the consuls appoint a dictator for six months at most.
+Interactive: Diagram of the Roman Republic: The citizens form the assembly. The assembly elects the two consuls, who serve for one year and lead the army. The senate of about 600 men for life advises the consuls. In the past the consuls appointed a dictator for six months at most in an emergency. From about 200 BC this no longer happened.
 
-The two **consuls** led the state for one year and led the army. There were two so that neither became too powerful. The **senate** was the council of the experienced: about 600 men, mostly former officials, stayed members for life. The **assembly** elected the officials and passed laws. In the older republic the consuls appointed, in great danger, a **dictator**, who decided almost alone for six months at most. Later Sulla and Caesar made themselves dictators without this limit.
+The two **consuls** led the state and led the army. The Romans did not want a king any more. That is why there were always two consuls, and they stayed in office only one year. So neither was meant to become too powerful.
 
-- **Consul**: One of the two highest offices of the republic. Consuls were elected for one year.
+The **senate** advised the consuls. It had about 600 men with much experience, because most of them had held an office before. They stayed senators for life.
+
+The **assembly** was the meeting of the citizens. It elected the officials, the men in the offices, and passed laws.
+
+In great danger, decisions had to be made fast. So in the older republic the consuls appointed a **dictator**. He decided almost alone, but for six months at most. Later two powerful generals, leaders of armies, made themselves dictators and did not keep to this limit: Sulla in 82 BC and Caesar some decades after that.
+
+- **Consul**: One of the two highest officials of the republic. The consuls were elected for one year.
 
 - **Senate**: The council of the republic with about 600 experienced men who stayed members for life.
 
-- **Dictator**: In Rome an office for emergencies. It lasted six months at most.
+- **Dictator**: In Rome an office for emergencies. A dictator stayed in office for six months at most.
 
 ### Practice
 
@@ -84,30 +96,30 @@ The two **consuls** led the state for one year and led the army. There were two 
 
 ### Exercise organ-aufgabe
 
-- Task: Match each office or body of the Roman Republic to its task.
+- Task: Match each office, council or meeting of the Roman Republic to its task.
 - Answer format: match each item on the left with one on the right
-- Solution: Consuls – lead the army and run the state for one year; Senate – advises the consuls, members stay for life; Assembly – elects the officials and passes laws; Dictator – decides almost alone in an emergency for six months at most
-- Explanation: The tasks were shared out. So nobody was meant to rule alone for good.
+- Solution: Consuls – lead the army and lead the state for one year; Senate – advises the consuls, members stay for life; Assembly – elects the officials and passes laws; Dictator – decides almost alone in an emergency for six months at most
+- Explanation: The tasks were shared out so that nobody ruled alone for good.
 - Link: [../?via=tutor#organ-aufgabe](../?via=tutor#organ-aufgabe)
 
 ### Exercise polybios-senat
 
-- Task: Polybius calls Rome's order “mixed”: consuls seem royal, the senate aristocratic, the people democratic. What does he mean?
+- Task: Polybius calls Rome's order “mixed”: the consuls seem royal, the senate aristocratic, the people democratic. What does he mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Power is shared among one, a few and many, so nobody rules alone – So the parts balance each other. Polybius saw Rome's strength in this.
-  - ✗ Every year Rome switched between king, nobility and rule by the people – The parts existed side by side; they did not replace each other.
-  - ✗ The consuls were kings, the senate consisted of nobles, the people elected nothing – The people elected the officials, and consuls were not kings.
-- Solution: Power is shared among one, a few and many, so nobody rules alone
+  - ✗ The consuls ruled as kings, and senate and people advised them – The people elected the officials, and consuls were not kings.
+  - ✗ From year to year Rome switched between king, nobility and people – The parts existed side by side; they did not replace each other.
+  - ✓ Power is shared: consuls, senate and people each have a part – So each part keeps the others within limits. Polybius saw Rome's strength in this.
+- Solution: Power is shared: consuls, senate and people each have a part
 - Explanation: Polybius sees all three forms mixed in the republic: consuls, senate and people.
 - Link: [../?via=tutor#polybios-senat](../?via=tutor#polybios-senat)
 
 ### Exercise diktator-monate
 
-- Task: For how many months at most could a dictator stay in office?
+- Task: For how many months at most could a dictator stay in office in the older republic?
 - Answer format: type a number (months)
 - Solution: 6 months
-- Explanation: Six months. The office was for emergencies and was not meant to become permanent rule.
+- Explanation: Six months. The office was only for emergencies, so it was not meant to become permanent rule.
 - Link: [../?via=tutor#diktator-monate](../?via=tutor#diktator-monate)
 
 ### Exercise konsul-lebenslang
@@ -115,9 +127,9 @@ The two **consuls** led the state for one year and led the army. There were two 
 - Task: Why were there always two consuls who stayed in office only one year?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ So that nobody became too powerful and Rome did not get a king again – The Romans had driven out their kings and wanted to prevent sole rule.
-  - ✗ So that two armies could fight two wars at once – That was a result, but not the reason for the double head.
-  - ✗ So that the plebeians had a consul of their own beside the patricians' – That came only later through laws of the struggle of the orders.
-- Solution: So that nobody became too powerful and Rome did not get a king again
+  - ✓ So that power was shared and Rome did not get a king again – The Romans had driven out their kings and did not want one man to rule alone again.
+  - ✗ So that ordinary citizens had a consul of their own beside the nobles' – A consul from the plebeians, the citizens who were not nobles, came only much later.
+  - ✗ So that Rome could send two armies into different wars at once – Leading two armies was possible, but it was not the reason for two consuls.
+- Solution: So that power was shared and Rome did not get a king again
 - Explanation: Two consuls and one year in office were meant to prevent one man from ruling alone for good.
 - Link: [../?via=tutor#konsul-lebenslang](../?via=tutor#konsul-lebenslang)

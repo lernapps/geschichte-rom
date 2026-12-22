@@ -43,19 +43,25 @@ Describe how a Roman family was built and what role father, mother, children and
 
 ### In the senator's house
 
-**Rome, in the year 63 BC.** Many people live in the house of Gaius Marcius. All are invented, but drawn from sources. Here they speak about themselves:
+**Rome, in the year 63 BC.** Having a say is not only a question for the state. At home, too, not everyone had the same say. Many people live in the house of Gaius Marcius. They are invented, but described as sources show such people. Here they speak about themselves:
 
-**Gaius** (father, senator, invented): “I decide whom my children marry, and I manage our money.”
+**Gaius** (father, senator, invented; so he sits in the senate, the council of the republic): “I decide whom my children marry, and I manage our money.”
 
 **Fabia** (mother, invented): “I run the house and tell the slaves what to do.”
 
-**Lucius** (son, invented): “I practise speeches. Later I want to speak in the senate.”
+**Lucius** (son, invented): “I practise giving speeches. Later I want to speak in the senate.”
 
 **Philon** (slave, from Greece, invented): “I teach Lucius and Marcia. But I belong to Gaius.”
 
 ### The familia and the pater familias
 
-The Roman **familia** included not only parents and children but also the slaves of the house. The father was called **pater familias**, “father of the family”. He had power over everyone: over children, grandchildren and slaves. This power ended only with his death. The mother ran the household. But women could not vote or hold office. Sons learned to work later in the senate, in court or in the army. Daughters were married early. Slaves had no rights but were sometimes set free.
+Who belonged to a Roman family, and who decided in it?
+
+The Roman **familia** included not only parents and children but also the slaves of the house. The father was called **pater familias**, “father of the family”. He had power over children, grandchildren and slaves. This power ended only with his death.
+
+The mother ran the household. Yet like all women she could not vote or hold office.
+
+The sons were later to work in the senate, in court or in the army, and they learned for this. The daughters were married early. Slaves had no rights but were sometimes set free.
 
 - **familia**: The Roman household with parents, children and slaves.
 
@@ -71,18 +77,20 @@ The Roman **familia** included not only parents and children but also the slaves
 
 ### My answer to the key question
 
-At the start was the **key question: Who had a say in Rome, and how did that change?** A good judgement has an answer, evidence and a limit.
+At the start was the **key question: Who had a say in Rome, and how did that change?** A good judgement gives an answer, names evidence and says where the answer reaches its limits.
 
 - Exercise `urteil-belege` (below)
 
 - Exercise `urteil-art` (below)
 
+- Exercise `plebejer-lage-erklaeren` (below)
+
 ### Exercise person-rolle
 
 - Task: Match each person of the Marcii household to their role.
 - Answer format: match each item on the left with one on the right
-- Solution: Gaius – pater familias with power over everyone in the house; Fabia – runs the household but may not vote; Lucius – learns speaking for a later office; Philon – belongs to the familia but has no rights
-- Explanation: Every role had its place. The power lay with the father.
+- Solution: Gaius – pater familias with power over everyone in the house; Fabia – runs the household but may not vote; Lucius – practises speeches for a later office; Philon – belongs to the familia but has no rights
+- Explanation: Every person had a fixed role. The most power lay with the father.
 - Link: [../?via=tutor#person-rolle](../?via=tutor#person-rolle)
 
 ### Exercise wer-familia
@@ -91,8 +99,8 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Also Philon and the other slaves of the house – Right: everyone who lived in the house under the father's power belonged to the familia.
-  - ✗ Only relatives who live under his roof – That matches our word family. The Roman familia was wider.
-  - ✗ All free men who live in his street – Neighbours did not belong to the pater familias's house.
+  - ✗ Also uncles and aunts who live in other houses – The familia means the household under the father's power, not the wider relatives.
+  - ✗ Also the neighbours who live in his street – Neighbours did not belong to the pater familias's house.
 - Solution: Also Philon and the other slaves of the house
 - Explanation: The familia means the household under the father's power, including slaves.
 - Link: [../?via=tutor#wer-familia](../?via=tutor#wer-familia)
@@ -102,9 +110,9 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 - Task: Lucius is now 30, a soldier and married. His father Gaius is still alive. Who still has power over him in the family?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ He himself, because at 30 he counts as grown up – In Rome there was no age at which the father's power ended.
   - ✓ His father, because his power ends only at his death – Right: the pater familias's power did not depend on his sons' age.
-  - ✗ Nobody, because at 30 he is free and of age – In Rome there was no age at which the father's power ended.
-  - ✗ His wife, because she now runs the household – Women ran the household but had no legal power over their husbands.
+  - ✗ His wife, because she now runs his household – Women ran the household but had no legal power over their husbands.
 - Solution: His father, because his power ends only at his death
 - Explanation: The pater familias's power lasted until his death, even over grown-up sons.
 - Link: [../?via=tutor#macht-vater](../?via=tutor#macht-vater)
@@ -114,12 +122,12 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 - Task: Which pieces of evidence support an answer to the key question? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The plebeians got tribunes of their own. – So they had more of a say than before.
+  - ✓ Women and slaves could not vote. – That shows where having a say ended.
+  - ✗ Plebeians stayed shut out of the offices of the republic. – They won access to offices, at last to the consulship.
   - ✓ The assembly elected the consuls. – So the citizens had a voice.
-  - ✓ The plebeians gained tribunes and the consulship. – Their say grew.
-  - ✓ Women and slaves could not vote. – That shows the limits of having a say.
   - ✗ The senators appointed the consuls for life. – Consuls were elected and stayed in office only one year.
-  - ✗ Plebeians could never hold office in the republic. – They won access to offices, at last to the consulship.
-- Solution: The assembly elected the consuls.; The plebeians gained tribunes and the consulship.; Women and slaves could not vote.
+- Solution: The plebeians got tribunes of their own.; Women and slaves could not vote.; The assembly elected the consuls.
 - Explanation: Evidence shows who could have a say and who could not.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
@@ -128,9 +136,23 @@ At the start was the **key question: Who had a say in Rome, and how did that cha
 - Task: Which judgement fits the evidence best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded. – It names change and limit.
-  - ✗ From the start all citizens decided equally, and the plebeians had to win nothing because nobody was excluded. – That does not fit: patricians held the offices for long, and many people were excluded.
-  - ✗ The republic stayed unchanged throughout, because the patricians never had to share power with the plebeians. – The plebeians gained tribunes, laws and the consulship.
-- Solution: At first mostly nobles decided. The plebeians won more say, but women and slaves stayed excluded.
-- Explanation: A good judgement says what changed and who was still missing.
+  - ✗ At first nobles and plebeians decided together. Later the plebeians lost rights, and the nobles gained much more power. – That does not fit: the patricians held the offices for a long time, and the plebeians only gained rights step by step.
+  - ✗ The plebeians won more of a say. So in the end women and slaves could also vote in the assembly. – The plebeians gained rights, but women and slaves still could not vote.
+  - ✓ At first mostly nobles decided. Then the plebeians won more of a say, but women and slaves still had no vote. – It names what changed and where the limit was.
+- Solution: At first mostly nobles decided. Then the plebeians won more of a say, but women and slaves still had no vote.
+- Explanation: A good judgement says what changed and who still had no say.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)
+
+### Exercise plebejer-lage-erklaeren
+
+- Task: Describe in your own words what the situation of the plebeians was in the early republic and what led these people to leave the city.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The plebeians were the citizens who did not belong to the old nobility, for example farmers, craftsmen and traders. Source: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P2 (content) They had to serve in the army but had hardly any rights. Source: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P3 (content) Only the patricians could hold the high offices. Source: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P4 (content) By leaving, the plebeians wanted to make others listen to them, because Rome needed them as workers and soldiers. Source: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P5 (form) I write whole sentences and link them with “because” or “so”.
+- Model answer: The plebeians were the citizens who did not belong to the old nobility, for example farmers, craftsmen and traders. They had to fight for Rome in the army but had hardly any rights, because only the patricians could hold the high offices. So they were unhappy. According to tradition they left the city to make others listen to them. They knew that Rome needed them as workers and soldiers.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#plebejer-lage-erklaeren](../?via=tutor#plebejer-lage-erklaeren)

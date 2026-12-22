@@ -1,6 +1,6 @@
-# Die Expansion Roms – für deinen KI-Tutor
+# Die Ausdehnung Roms – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Rom: von der Stadt zum Weltreich“ von lernapps.net, gerade auf der Seite „Die Expansion Roms“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Rom: von der Stadt zum Weltreich“ von lernapps.net, gerade auf der Seite „Die Ausdehnung Roms“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -37,25 +37,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Die Expansion Roms“
+## Kontext: die Seite „Die Ausdehnung Roms“
 
-Beschreiben, wie Rom vom Stadtstaat zum Weltreich wurde, und die Etappen auf einer Karte zeigen.
+Beschreiben, wie aus der Stadt Rom ein Weltreich wurde, und die Etappen auf einer Karte zeigen.
 
 ### Leitfrage des Kapitels
 
 **Leitfrage: Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?**
 
-Der Zeitstrahl zeigt die Zeit dieses Kapitels: vom Kampf um Italien bis zur größten Ausdehnung des Reiches.
+Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: Es beginnt mit dem Kampf gegen Karthago und endet, als das Reich am größten war.
 
-Interaktiv: Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
+Interaktiv: Zeitstrahl der Antike: Das Weltreich Rom reicht in diesem Kapitel von 264 v. Chr. bis 117 n. Chr. Eingetragen sind die Zerstörung Karthagos 146 v. Chr., Caesars Ermordung 44 v. Chr. und die größte Ausdehnung des Reiches 117 n. Chr. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
 
 ### Philons Großvater
 
-**Rom, im Jahr 63 v. Chr.** Lucius fragt den Sklaven Philon, woher er kommt. Philon (erfunden) antwortet: „Aus Korinth. Mein Großvater wurde versklavt, als die Römer die Stadt zerstörten.“ Lucius schaut auf die Karte an der Wand. Wie kam Rom nach Griechenland?
+**Rom, im Jahr 63 v. Chr.** Lucius fragt den Sklaven Philon, woher er kommt. Philon (erfunden) antwortet: „Aus Korinth, einer Stadt in Griechenland. Die Römer haben sie zerstört. Dabei machten sie meinen Großvater zum Sklaven.“ Lucius schaut auf die Karte an der Wand. Wie kam Rom nach Griechenland?
 
 ### Die Karte wächst
 
-Schalte die Stände um. Was neu dazukommt, hat einen dicken Rand. Unter der Karte steht, was sich ändert. Zuerst herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es Italien. Dann kämpfte es gegen die Handelsstadt **Karthago** in Nordafrika. In drei **Punischen Kriegen** gewann Rom Sizilien, Sardinien, Teile Hispaniens und zuletzt Karthago selbst, das 146 v. Chr. zerstört wurde. Im selben Jahr nahm es Makedonien und Griechenland. Später folgten Gallien und der Osten.
+Am Anfang herrschte Rom nur über seine Stadt am Tiber und das Land darum. Bis 264 v. Chr. unterwarf es fast ganz Italien.
+
+Dann stieß Rom auf **Karthago**, eine reiche Handelsstadt in Nordafrika. Beide Städte wollten das Meer und seine Inseln beherrschen. Deshalb führten sie drei Kriege gegeneinander, die **Punischen Kriege**. Im ersten Krieg gewann Rom Sizilien und nahm kurz danach auch Sardinien. Später kamen Teile Hispaniens (heute Spanien und Portugal) dazu.
+
+146 v. Chr. zerstörte Rom Karthago, weil viele Römer fürchteten, die Stadt könnte wieder stark werden. Aus dem Land um Karthago wurde die Provinz **Africa** (heute vor allem Tunesien).
+
+Im selben Jahr nahm Rom Makedonien und Griechenland. Griechische Städte hatten sich gegen Rom gestellt. Um sie zu bestrafen und andere abzuschrecken, zerstörten die Römer die Stadt Korinth.
+
+Später folgten Gallien (etwa das heutige Frankreich) und Länder im Osten, zum Beispiel **Kleinasien** (heute vor allem die Türkei). 30 v. Chr. kam auch Ägypten dazu, nachdem Rom die ägyptische Königin Kleopatra besiegt hatte.
+
+Wo lagen diese Gebiete, und wann kamen sie dazu? Das zeigt die Karte. Schalte die Stände um: Was neu ist, hat einen dicken Rand. Unter der Karte steht, was sich ändert.
 
 Interaktiv: Karte des Römischen Reiches in vier Ständen. Um 500 v. Chr.: Rom mit Latium. 264 v. Chr.: ganz Italien südlich des Po-Tals. 146 v. Chr.: dazu Norditalien, Sizilien, Sardinien, Hispanien, Africa um Karthago, Makedonien und Griechenland. 44 v. Chr.: dazu Südgallien, Gallien, Kleinasien und Syrien.
 
@@ -63,7 +73,9 @@ Interaktiv: Karte des Römischen Reiches in vier Ständen. Um 500 v. Chr.: Rom m
 
 - **Provinz**: Ein erobertes Gebiet außerhalb Italiens, das ein römischer Statthalter verwaltete.
 
-Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren und um Sicherheit. Besiegte Menschen wurden oft versklavt, so wie Philons Großvater. Die eroberten Gebiete heißen **Provinzen**.
+Warum eroberte Rom so viel? Die Römer wollten Beute und neues Land. Ihre Feldherren (Anführer des Heeres) suchten den Krieg, weil ein Sieg ihnen Ehre und Ansehen brachte. Außerdem wollte Rom sicher sein. Deshalb bekämpfte es Nachbarn, die ihm gefährlich werden konnten.
+
+Die Besiegten wollten frei bleiben und ihr Land behalten. Trotzdem verloren viele alles: Die Römer machten sie oft zu Sklaven, so wie Philons Großvater. Die eroberten Gebiete außerhalb Italiens heißen **Provinzen**.
 
 ### Übung
 
@@ -77,18 +89,18 @@ Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren u
 
 ### Aufgabe karte-146
 
-- Aufgabe: Die Karte zeigt Gebiete, die Rom bis 146 v. Chr. erobert hatte. Ordne jedem Buchstaben das richtige Gebiet zu.
+- Aufgabe: Welche Gebiete hatte Rom bis 146 v. Chr. erobert? Ordne jeder Zahl auf der Karte das richtige Gebiet zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: A – Hispanien; B – Sizilien; C – Africa; D – Makedonien; E – Griechenland
-- Erklärung: Auf der Karte oben stehen alle Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland.
+- Lösung: 1 – Hispanien; 2 – Sizilien; 3 – Africa; 4 – Makedonien; 5 – Griechenland
+- Erklärung: Stelle die Karte oben auf 146 v. Chr., darunter stehen die Namen. Im Westen liegen Hispanien, Sizilien und Africa, im Osten Makedonien und Griechenland.
 - Link: [../?via=tutor#karte-146](../?via=tutor#karte-146)
 
 ### Aufgabe etappen
 
-- Aufgabe: Bringe die Etappen der römischen Ausdehnung in die richtige Reihenfolge. Die früheste steht oben.
+- Aufgabe: Bringe die Etappen der Ausdehnung Roms in die richtige Reihenfolge. Die früheste steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Rom unterwirft Italien., 2. Rom besiegt Karthago., 3. Caesar erobert Gallien., 4. Rom erhält Ägypten.
-- Erklärung: Italien war bis 264 v. Chr. erobert, Karthago fiel 146 v. Chr., Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu.
+- Erklärung: Fast ganz Italien war bis 264 v. Chr. erobert, Karthago wurde 146 v. Chr. zerstört, Gallien eroberte Caesar von 58 bis 50 v. Chr., Ägypten kam 30 v. Chr. dazu.
 - Link: [../?via=tutor#etappen](../?via=tutor#etappen)
 
 ### Aufgabe punische-dauer
@@ -96,7 +108,7 @@ Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren u
 - Aufgabe: Der erste Krieg gegen Karthago begann 264 v. Chr. Karthago wurde 146 v. Chr. zerstört. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 118 Jahre
-- Erklärung: 264 − 146 = 118. Die Kämpfe mit Karthago dauerten also mehr als ein Jahrhundert.
+- Erklärung: 264 − 146 = 118. Der Kampf zwischen Rom und Karthago dauerte also mit Pausen mehr als hundert Jahre.
 - Tipp der App: Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.
 - Typische Fehler und was die App sagt:
   - 410: Das ist die Summe. Gesucht ist der Abstand.
@@ -107,9 +119,9 @@ Warum eroberte Rom so viel? Es ging um Beute und Land, um Ehre für Feldherren u
 - Aufgabe: Was geschah oft mit Menschen in besiegten Städten, zum Beispiel in Korinth?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele wurden versklavt und auf Märkten verkauft – Kriegsgefangene wurden ein wichtiger Teil des Sklavenmarktes.
-  - ✗ Sie erhielten das Wahlrecht und durften in Rom abstimmen – Das Bürgerrecht kam meist erst viel später und nur für wenige.
-  - ✗ Sie behielten ihre Stadt und mussten nur Steuern zahlen – Korinth wurde sogar zerstört.
-- Lösung: Viele wurden versklavt und auf Märkten verkauft
-- Erklärung: Eroberung brachte Rom Beute, Land und Arbeitskräfte. Für Besiegte bedeutete es oft Verlust und Sklaverei.
+  - ✓ Viele wurden zu Sklaven gemacht und verkauft – Viele Sklaven, die man auf den Märkten kaufen konnte, waren Kriegsgefangene.
+  - ✗ Viele bekamen das Bürgerrecht und wurden Römer – Das Bürgerrecht, also die vollen Rechte eines Römers, kam meist erst viel später und nur für wenige.
+  - ✗ Viele blieben frei und zahlten Steuern an Rom – In Korinth war es anders, denn die Römer haben die Stadt zerstört.
+- Lösung: Viele wurden zu Sklaven gemacht und verkauft
+- Erklärung: Die Eroberungen brachten Rom Beute, Land und Arbeitskräfte. Für die Besiegten bedeuteten sie oft, dass sie alles verloren und Sklaven wurden.
 - Link: [../?via=tutor#expansion-folge](../?via=tutor#expansion-folge)

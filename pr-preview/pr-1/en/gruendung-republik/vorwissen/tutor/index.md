@@ -39,15 +39,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/quelle-und-darstellung/, https://lernapps.net/apps/map/geschichte/c/monarchie/, https://lernapps.net/apps/map/geschichte/c/attische-demokratie/
 
-A short reminder about sources, monarchy and democracy in Athens.
+A short reminder: sources, monarchy and democracy in Athens.
 
 ### Can you do this already?
 
-**Source and account:** I can tell a source from an account, for example a letter from the time from a text in a schoolbook. A source comes from the time itself. An account tells about it later.
+**Source and account:** I can tell a source from an account. A source comes from the time itself, for example a letter from back then. An account tells about that time only later, for example a text in a schoolbook.
 
-**Monarchy:** I can explain with the pharaoh what a monarchy is and how a ruler can justify his power. One person rules, often until death.
+**Monarchy:** I can use the pharaoh to explain what a monarchy is: one person rules, often until death. I can also explain how a ruler can justify his power.
 
-**Athenian democracy:** I can describe how democracy worked in Athens, for example with the assembly, the council and ostracism. There the citizens voted themselves. Women, foreigners and slaves could not take part.
+**Athenian democracy:** I can describe how democracy worked in Athens. It had the assembly, the council and ostracism, by which the citizens could send a man away from the city. In Athens the citizens voted themselves. But women, foreigners and slaves could not take part.
 
 Short test: A letter that a pharaoh dictated himself is for us …
 - a source. ✓: It comes from the time itself.

@@ -43,27 +43,35 @@ Tell monarchy, aristocracy and democracy apart and place the periods of Rome.
 
 ### Who actually rules?
 
-**Rome, in the year 63 BC.** In the evening the senator Gaius Marcius (invented) tells his children: “Rome used to have kings. Then we drove them out.” Marcia asks: “And who rules now?” He answers with a question: “Who decides here: one person, a few, or many?”
+**Rome, in the year 63 BC.** In the evening the senator Gaius Marcius (invented), a member of the senate, the council of the republic, tells his children: “Rome used to have kings. Then we drove them out.” Marcia asks: “And who rules now?” He answers with a question: “Who decides here: one person, a few, or many?”
 
 ### One, a few, many
 
-You can sort rulers by asking: **Who decides?** A **monarchy** is the rule of one person, for example a king or the pharaoh. An **aristocracy** is the rule of a few, usually noble families. In a **democracy** many decide, namely the citizens themselves.
+Gaius is asking about the **form of government**, the way a state is ruled. To sort the forms, you ask: **Who decides?**
+
+In a **monarchy** one person rules, for example a king or a pharaoh. In an **aristocracy** a few rule, usually noble families. In a **democracy** many decide, namely the citizens themselves.
+
+The table answers for each of the three forms: Who decides, and where was this the case?
 
 Who rules? Three forms compared:
-- Form | Who decides? | Example
-- Monarchy | one person | the pharaoh in Egypt
-- Aristocracy | a few nobles | noble families in many early cities
-- Democracy | many citizens | Athens about 430 BC
+- Form | Who? | Example
+- Monarchy | one | Egypt
+- Aristocracy | a few | early cities
+- Democracy | many | Athens
 
 - **Monarchy**: Rule by one person, for example a king.
 
 - **Aristocracy**: Rule by a few noble families.
 
-- **Democracy**: Rule by the citizens, who help decide themselves.
+- **Democracy**: Rule by the citizens, who have a say themselves.
 
-Rome went through several forms. According to tradition, kings ruled first, until 509 BC. Then came the **republic**: the citizens elected officials for a limited time. From 27 BC one person ruled again, the emperor. Athens was a democracy only for some of its people: women, foreigners and slaves could not vote.
+Rome was ruled in different ways, one after the other. According to tradition, that is, what the Romans passed on, kings ruled first.
 
-- **Republic**: An order without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who ruled only for a set time.
+In 509 BC the Romans drove out the last king. Then the **republic** began: the citizens elected officials who led the state only for a set time. The republic was meant to prevent one man from ruling alone. Yet later one man gained that much power: from 27 BC one person ruled again, the emperor.
+
+You might think that in a democracy everyone has a say. Athens shows that this need not be true. There, too, women, foreigners and slaves could not vote.
+
+- **Republic**: A state without a king. The Latin “res publica” means “the public thing”. In Rome the citizens elected officials who were in office only for a set time.
 
 ### Practice
 
@@ -88,7 +96,7 @@ Rome went through several forms. According to tradition, kings ruled first, unti
 - Task: Put the periods of Rome in the right order. The earliest comes first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Time of the kings, 2. Republic, 3. Imperial age
-- Explanation: According to tradition the time of the kings ended in 509 BC. The republic lasted until 27 BC. Then the imperial age began.
+- Explanation: According to tradition the time of the kings ended in 509 BC, because the Romans drove out the king. The republic lasted until 27 BC. Then the imperial age began.
 - Link: [../?via=tutor#rom-zeiten](../?via=tutor#rom-zeiten)
 
 ### Exercise athen-demokratie
@@ -96,11 +104,11 @@ Rome went through several forms. According to tradition, kings ruled first, unti
 - Task: Athens about 430 BC is called a democracy. Yet women and slaves could not vote. How does that fit?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The citizens decided themselves, but only part of the people were citizens – That is how it was: many decided, but not everyone was a citizen.
-  - ✗ Only the richest men could vote, so it was really an aristocracy – All citizens, also poorer ones, voted in the assembly.
-  - ✗ Democracy means all inhabitants vote, and Athens used the word differently – Democracy means that the citizens decide. Rules said who was a citizen.
-- Solution: The citizens decided themselves, but only part of the people were citizens
-- Explanation: Democracy there meant: many citizens decide. Rules said who was a citizen, and these rules excluded many.
+  - ✗ Women and slaves voted too, but in an assembly of their own – Women and slaves could not vote at all.
+  - ✗ Rich men decided for the others, so it was really an aristocracy – Poorer citizens voted in the assembly too.
+  - ✓ The citizens decided themselves, yet many people did not count as citizens – That is how it was: many decided, but not everyone was a citizen.
+- Solution: The citizens decided themselves, yet many people did not count as citizens
+- Explanation: Democracy there meant: many citizens decide. Rules said who was a citizen, and these rules excluded many people.
 - Link: [../?via=tutor#athen-demokratie](../?via=tutor#athen-demokratie)
 
 ### Exercise aristokratie-einer
@@ -109,8 +117,8 @@ Rome went through several forms. According to tradition, kings ruled first, unti
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Aristocracy – A few nobles rule.
-  - ✗ Monarchy – In a monarchy one person rules, not several families.
   - ✗ Democracy – In a democracy many citizens decide themselves.
+  - ✗ Monarchy – In a monarchy one person rules, not several families.
 - Solution: Aristocracy
-- Explanation: The number of those who decide gives the form: one, a few or many.
+- Explanation: The form of government depends on how many decide: one, a few or many.
 - Link: [../?via=tutor#aristokratie-einer](../?via=tutor#aristokratie-einer)

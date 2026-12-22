@@ -43,23 +43,43 @@ Explain the struggle between patricians and plebeians and how the plebeians won 
 
 ### Two groups in Rome
 
-**Rome, in the year 63 BC.** Marcia hears guests of her father talk about “old families”. Gaius explains: “We Marcii are plebeians. Our ancestors were once not allowed any high office. Today I sit in the senate.” How did that come about?
+**Rome, in the year 63 BC.** Marcia hears guests of her father talk about “old families”. Gaius explains: “We Marcii are plebeians, so we do not belong to the old nobility. Our ancestors were once not allowed any high office. Today I sit in the senate, the council of the republic.” How did that come about?
 
 ### The struggle for rights
 
-The **patricians** were the old noble families. For a long time only they held the high offices and the priesthoods. The **plebeians** were all other citizens: farmers, craftsmen, traders. They had to serve in the army but had hardly any rights.
+The citizens of Rome formed two groups. The **patricians** were the old noble families. For a long time only they could hold the high offices and the priesthoods.
 
-According to tradition the plebeians left the city for a hill in 494 BC and refused to work or to serve in the army. Livy tells the fable of Menenius Agrippa: the limbs of the body went on strike against the stomach, which only ate. Soon they were all weak. So Menenius showed that rich and poor need each other. (Own retelling after Livy 2,32. Livy wrote centuries later; it is tradition.)
+The **plebeians** were all other citizens, for example farmers, craftsmen and traders. They had to fight for Rome in the army but had hardly any rights. So many of them were unhappy.
 
-With such actions the plebeians gained more and more: they elected **tribunes of the people**, who protected them and could stop decisions (veto). About 450 BC the laws were written down so that everyone could read them. In 367 BC one consul could be a plebeian. In 287 BC decisions of the plebeians counted for all citizens.
+According to tradition the plebeians left the city for a hill in 494 BC. They would not work or serve in the army any more until someone listened to them.
 
-- **Patricians**: The old noble families of Rome. For a long time they held all the high offices.
+So the senate, the council of the republic, sent a Roman to them, Menenius Agrippa. He was to bring them back. The Roman writer Livy tells how he did it.
 
-- **Plebeians**: The other citizens of Rome, for example farmers, craftsmen and traders.
+Menenius told a **fable**, a short invented story with a lesson: the limbs of a body went on strike against the stomach, because it only ate. Soon the limbs were weak themselves. In this way Menenius wanted to show that the two groups need each other.
+
+In the end the plebeians returned. In return the patricians gave in: the plebeians could now elect officials of their own. (Own retelling after Livy 2,32–33. Livy wrote centuries later; it is a tradition, written down on purpose for later readers.)
+
+These new officials were called **tribunes of the people**. They were to protect the plebeians and could stop decisions by objecting. This objection is called a **veto**.
+
+Later, too, the patricians gave in step by step, because they needed the plebeians, above all as soldiers.
+
+First it was about the law. Mostly patricians knew it, and judges could decide as they liked. This is called **arbitrary** treatment: people are treated unfairly because there is no fixed rule they can point to. So about 450 BC the laws were written down so that people could read them.
+
+From 367 BC a plebeian could become consul, that is, hold one of the two highest offices.
+
+The plebeians also met in an assembly of their own and made decisions there. At first these counted for the plebeians. From 287 BC they counted for all citizens.
+
+- **Patricians**: The old noble families of Rome. For a long time only they held the high offices.
+
+- **Plebeians**: All citizens of Rome who were not patricians, for example farmers, craftsmen and traders.
 
 - **Tribune of the people**: An official elected by the plebeians. He protected them and could stop decisions by objecting (veto).
 
-**Two views (invented, based on the sources):** **Aulus** (patrician): “For generations our families have led the state. Why should that change?” **Titus** (plebeian, shoemaker): “I fight in the army for Rome. Then I also want a say.”
+What did the two sides want in **Rome, about 494 BC**? Two men say it (invented, based on the sources).
+
+**Aulus** (patrician): “For generations our families have led the state, and we know how to do it. We do not want to share our offices.”
+
+**Titus** (plebeian, shoemaker): “I risk my life in the army for Rome. So I also want a say, and protection from unfair decisions.”
 
 ### Practice
 
@@ -73,18 +93,18 @@ With such actions the plebeians gained more and more: they elected **tribunes of
 
 ### Exercise rechte-reihenfolge
 
-- Task: Put the steps of the plebeians in the order in which they happened according to tradition. The earliest comes first.
+- Task: Put the events in the order in which they happened according to tradition. The earliest comes first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The plebeians leave the city for a hill., 2. The laws are written down and put up in public., 3. A plebeian may become consul., 4. Decisions of the plebeians count for all citizens.
-- Explanation: In 494 BC the plebeians left. About 450 BC the laws were written down, in 367 BC the consulship was opened and in 287 BC their decisions counted for all.
+- Explanation: In 494 BC the plebeians left the city. About 450 BC the laws were written down. From 367 BC a plebeian could become consul, and from 287 BC their decisions counted for all.
 - Link: [../?via=tutor#rechte-reihenfolge](../?via=tutor#rechte-reihenfolge)
 
 ### Exercise gruppe-merkmal
 
 - Task: Match: what belongs to whom?
 - Answer format: match each item on the left with one on the right
-- Solution: Patricians – old noble families that long held all high offices; Plebeians – the other citizens who served in the army but had hardly any rights; Tribune of the people – protected the plebeians and could stop decisions by veto
-- Explanation: The struggle was about who could hold offices and help decide.
+- Solution: Patricians – old noble families that for a long time alone held the high offices; Plebeians – the other citizens who served in the army but had hardly any rights; Tribune of the people – protected the plebeians and could stop decisions by veto
+- Explanation: The struggle was about who could hold offices and have a say.
 - Link: [../?via=tutor#gruppe-merkmal](../?via=tutor#gruppe-merkmal)
 
 ### Exercise plebejer-druck
@@ -92,11 +112,11 @@ With such actions the plebeians gained more and more: they elected **tribunes of
 - Task: How, according to tradition, did the plebeians push through their demands?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Together they refused to work and to serve in the army – Without them Rome stood still. That put pressure on the patricians.
   - ✗ They offered the patricians money so that they would give up offices – The sources tell of a walk-out, not of buying.
-  - ✗ They elected consuls of their own and ignored the senate – First they received tribunes. The consulship came much later.
+  - ✓ Together they refused to work and to serve in the army – Without them Rome lacked workers and soldiers. That put pressure on the patricians.
+  - ✗ They elected consuls of their own and stopped listening to the senate – First they got tribunes. The consulship, the office of consul, came much later.
 - Solution: Together they refused to work and to serve in the army
-- Explanation: The plebeians mattered for Rome, especially as soldiers. That is why their strike could achieve something.
+- Explanation: Rome needed the plebeians, especially as soldiers. That is why their strike could achieve something.
 - Link: [../?via=tutor#plebejer-druck](../?via=tutor#plebejer-druck)
 
 ### Exercise plebejer-rechte
@@ -104,10 +124,10 @@ With such actions the plebeians gained more and more: they elected **tribunes of
 - Task: Which of these rights did the plebeians win? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Tribunes of their own with a veto – They protected the plebeians and stopped decisions.
-  - ✓ Written laws for everyone – So judges could no longer bend the law at will.
-  - ✓ Access to the office of consul – Later one consul could be a plebeian.
+  - ✓ Written laws that people could read – Everyone could read what applied, so judges could no longer twist the law so easily.
   - ✗ The right to dissolve the senate – The senate remained. The plebeians won protection and offices, not its dissolution.
-- Solution: Tribunes of their own with a veto; Written laws for everyone; Access to the office of consul
-- Explanation: The plebeians won protection, legal certainty and access to offices.
+  - ✓ Tribunes of their own with a veto – They protected the plebeians and stopped decisions.
+  - ✓ Access to the office of consul – Later one consul could be a plebeian.
+- Solution: Written laws that people could read; Tribunes of their own with a veto; Access to the office of consul
+- Explanation: The plebeians won protection, laws that everyone could know and access to offices.
 - Link: [../?via=tutor#plebejer-rechte](../?via=tutor#plebejer-rechte)

@@ -39,15 +39,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Römische Republik“
 
-Aufbau der Republik mit Konsuln, Senat und Volksversammlung beschreiben.
+Beschreiben, wie die Republik mit Konsuln, Senat und Volksversammlung aufgebaut war.
 
 ### Ein Grieche über Rom
 
-**Rom, im Jahr 63 v. Chr.** Gaius Marcius bereitet die Wahl eines Freundes vor. Marcia hört zu und fragt, wer in Rom überhaupt etwas zu sagen hat. Gaius zeigt ihr, was ein Grieche über Roms Ordnung geschrieben hat.
+**Rom, im Jahr 63 v. Chr.** Rom ist eine **Republik**: Es hat keinen König, und die Bürger wählen Männer in die Ämter. Gaius Marcius hilft einem Freund, der gewählt werden will. Marcia hört zu und fragt: „Wer hat in Rom überhaupt etwas zu sagen?“
+
+Gaius zeigt ihr, was der Grieche Polybios darüber geschrieben hat. Drei Wörter brauchst du dafür: Die zwei **Konsuln** hatten die höchsten Ämter. Der **Senat** war der Rat der Republik. „Aristokratisch“ heißt: Wenige Vornehme herrschen.
+
+Polybios fragt nach Roms **Ordnung**, also danach, wie der Staat aufgebaut ist. **Gemischt** wäre eine Ordnung, in der mehrere Herrschaftsformen zugleich vorkommen.
 
 > Blickt man auf die Macht der Konsuln, so erscheint die Ordnung ganz königlich. Blickt man auf den Senat, erscheint sie aristokratisch. Und blickt man auf die Macht des Volkes, erscheint sie demokratisch.
 >
 > – Polybios, Historien 6,11 (eigene Übersetzung, sinngemäß), um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)
+
+Wozu schrieb er? Das Quellenkärtchen beantwortet es. Eine **Tradition** ist eine Quelle, die absichtlich für andere geschrieben wurde. Ein **Überrest** ist zufällig übrig geblieben.
 
 Quellenkärtchen: Polybios über Roms Ordnung:
 - Frage | Antwort
@@ -55,22 +61,28 @@ Quellenkärtchen: Polybios über Roms Ordnung:
 - Wer? | Polybios, ein Grieche, der lange in Rom lebte (echt)
 - Wann? | um 150 v. Chr. (beschreibt die Zeit um 216 v. Chr.)
 - Für wen? | Für griechische Leser
-- Warum? | Er wollte erklären, warum Rom so erfolgreich wurde.
+- Warum? | Er wollte seinen Lesern erklären, warum Rom so erfolgreich wurde.
 - Überrest oder Tradition? | Tradition: absichtlich für Leser geschrieben
 
 ### Wer was in der Republik tat
 
-Das Schaubild zeigt die Republik zur Zeit von Gaius. Die Pfeile sagen, wer wen wählt oder berät. Darunter stehen die Pfeile als Sätze.
+Wer wählte wen, und wer beriet wen? Das zeigt das Schaubild für die Zeit von Gaius. Unter dem Bild stehen die Pfeile als Sätze. Dort kommt auch der **Diktator** vor, ein Amt für Notzeiten. Zur Zeit von Gaius nutzte man dieses Amt in der alten Form nicht mehr. Deshalb ist der Pfeil zum Diktator durchgestrichen.
 
-Interaktiv: Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 600 Männern auf Lebenszeit berät die Konsuln. In einer Notlage ernennen die Konsuln einen Diktator für höchstens sechs Monate.
+Interaktiv: Schaubild der Römischen Republik: Die Bürger bilden die Volksversammlung. Die Volksversammlung wählt die zwei Konsuln, die ein Jahr im Amt sind und das Heer führen. Der Senat mit etwa 600 Männern auf Lebenszeit berät die Konsuln. Früher ernannten die Konsuln in einer Notlage einen Diktator für höchstens sechs Monate. Seit etwa 200 v. Chr. geschah das nicht mehr.
 
-Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwei waren es, damit keiner zu mächtig wurde. Der **Senat** war der Rat der Erfahrenen: Etwa 600 Männer, meist frühere Beamte, blieben es ihr Leben lang. Die **Volksversammlung** wählte die Beamten und beschloss Gesetze. In der älteren Republik ernannten die Konsuln in großer Gefahr einen **Diktator**, der höchstens sechs Monate lang fast allein entschied. Später machten sich Sulla und Caesar zu Diktatoren, ohne diese Frist.
+Die zwei **Konsuln** leiteten den Staat und führten das Heer. Die Römer wollten keinen König mehr. Deshalb gab es immer zwei Konsuln, und sie blieben nur ein Jahr im Amt. So sollte keiner zu mächtig werden.
 
-- **Konsul**: Eines der zwei höchsten Ämter der Republik. Konsuln wurden für ein Jahr gewählt.
+Der **Senat** beriet die Konsuln. In ihm saßen etwa 600 Männer, die viel Erfahrung hatten, weil die meisten von ihnen früher selbst ein Amt gehabt hatten. Senatoren blieben sie ihr Leben lang.
+
+Die **Volksversammlung** war die Versammlung der Bürger. Sie wählte die Beamten, also die Männer in den Ämtern, und beschloss Gesetze.
+
+In großer Gefahr musste schnell entschieden werden. Deshalb ernannten die Konsuln in der älteren Republik einen **Diktator**. Er entschied fast allein, aber höchstens sechs Monate lang. Später machten sich zwei mächtige Feldherren, also Anführer von Heeren, selbst zu Diktatoren und hielten diese Frist nicht ein: Sulla im Jahr 82 v. Chr. und einige Jahrzehnte danach Caesar.
+
+- **Konsul**: Einer der zwei höchsten Beamten der Republik. Die Konsuln wurden für ein Jahr gewählt.
 
 - **Senat**: Der Rat der Republik mit etwa 600 erfahrenen Männern, die auf Lebenszeit Mitglied blieben.
 
-- **Diktator**: In Rom ein Amt für Notzeiten. Es dauerte höchstens sechs Monate.
+- **Diktator**: In Rom ein Amt für Notzeiten. Ein Diktator blieb höchstens sechs Monate im Amt.
 
 ### Übung
 
@@ -84,30 +96,30 @@ Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwe
 
 ### Aufgabe organ-aufgabe
 
-- Aufgabe: Ordne jedes Amt oder Gremium der Römischen Republik seiner Aufgabe zu.
+- Aufgabe: Ordne jedem Amt, Rat oder jeder Versammlung der Römischen Republik die passende Aufgabe zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Konsuln – führen das Heer und leiten den Staat ein Jahr lang; Senat – berät die Konsuln, Mitglieder bleiben auf Lebenszeit; Volksversammlung – wählt die Beamten und beschließt Gesetze; Diktator – entscheidet in Not für höchstens sechs Monate fast allein
-- Erklärung: Die Aufgaben waren verteilt. So sollte niemand dauerhaft allein herrschen.
+- Erklärung: Die Aufgaben waren verteilt, damit niemand auf Dauer allein herrschte.
 - Link: [../?via=tutor#organ-aufgabe](../?via=tutor#organ-aufgabe)
 
 ### Aufgabe polybios-senat
 
-- Aufgabe: Polybios nennt die Ordnung Roms „gemischt“: Konsuln wirken königlich, der Senat aristokratisch, das Volk demokratisch. Was meint er damit?
+- Aufgabe: Polybios nennt die Ordnung Roms „gemischt“: Die Konsuln wirken königlich, der Senat aristokratisch, das Volk demokratisch. Was meint er damit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Macht ist auf einen, wenige und viele verteilt, keiner herrscht allein – So gleichen sich die Teile aus. Darin sah Polybios die Stärke Roms.
-  - ✗ Rom wechselte jedes Jahr zwischen König, Adel und Volksherrschaft – Die Teile bestanden nebeneinander, sie lösten einander nicht ab.
-  - ✗ Die Konsuln waren Könige, der Senat bestand aus Adligen, das Volk wählte nichts – Das Volk wählte die Beamten, und Konsuln waren keine Könige.
-- Lösung: Die Macht ist auf einen, wenige und viele verteilt, keiner herrscht allein
+  - ✗ Die Konsuln herrschten als Könige, Senat und Volk berieten sie dabei – Das Volk wählte die Beamten, und Konsuln waren keine Könige.
+  - ✗ Rom wechselte von Jahr zu Jahr zwischen König, Adel und Volksherrschaft – Die Teile bestanden nebeneinander, sie lösten einander nicht ab.
+  - ✓ Die Macht ist verteilt: Konsuln, Senat und Volk haben jeweils einen Teil – So hält jeder Teil die anderen in Grenzen. Darin sah Polybios die Stärke Roms.
+- Lösung: Die Macht ist verteilt: Konsuln, Senat und Volk haben jeweils einen Teil
 - Erklärung: Polybios sieht in der Republik alle drei Formen gemischt: Konsuln, Senat und Volk.
 - Link: [../?via=tutor#polybios-senat](../?via=tutor#polybios-senat)
 
 ### Aufgabe diktator-monate
 
-- Aufgabe: Wie viele Monate durfte ein Diktator höchstens im Amt bleiben?
+- Aufgabe: Wie viele Monate durfte ein Diktator in der älteren Republik höchstens im Amt bleiben?
 - Antwortformat: eine Zahl eintippen (Monate)
 - Lösung: 6 Monate
-- Erklärung: Sechs Monate. Das Amt war für Notzeiten gedacht und sollte nicht zur Dauerherrschaft werden.
+- Erklärung: Sechs Monate. Das Amt war nur für Notzeiten gedacht, deshalb sollte daraus keine dauerhafte Herrschaft werden.
 - Link: [../?via=tutor#diktator-monate](../?via=tutor#diktator-monate)
 
 ### Aufgabe konsul-lebenslang
@@ -115,9 +127,9 @@ Die zwei **Konsuln** leiteten den Staat für ein Jahr und führten das Heer. Zwe
 - Aufgabe: Warum gab es immer zwei Konsuln, die nur ein Jahr im Amt blieben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit keiner zu mächtig wurde und Rom nicht wieder einen König bekam – Die Römer hatten ihre Könige vertrieben und wollten Alleinherrschaft verhindern.
-  - ✗ Damit zwei Heere zugleich in zwei Kriegen kämpfen konnten – Das war eine Folge, aber nicht der Grund für die Doppelspitze.
-  - ✗ Damit die Plebejer einen eigenen Konsul neben dem der Patrizier hatten – Das kam erst später durch Gesetze der Ständekämpfe.
-- Lösung: Damit keiner zu mächtig wurde und Rom nicht wieder einen König bekam
-- Erklärung: Zwei Konsuln und ein Jahr im Amt sollten verhindern, dass einer dauerhaft allein herrschte.
+  - ✓ Damit die Macht geteilt war und Rom nicht wieder einen König bekam – Die Römer hatten ihre Könige vertrieben und wollten nicht, dass wieder einer allein herrschte.
+  - ✗ Damit die einfachen Bürger einen Konsul neben dem der Adligen hatten – Ein Konsul aus den Reihen der Plebejer, also der nicht adligen Bürger, kam erst viel später.
+  - ✗ Damit Rom zwei Heere zugleich in verschiedene Kriege schicken konnte – Zwei Heere zu führen war möglich, aber nicht der Grund für zwei Konsuln.
+- Lösung: Damit die Macht geteilt war und Rom nicht wieder einen König bekam
+- Erklärung: Zwei Konsuln und nur ein Jahr im Amt sollten verhindern, dass einer auf Dauer allein herrschte.
 - Link: [../?via=tutor#konsul-lebenslang](../?via=tutor#konsul-lebenslang)

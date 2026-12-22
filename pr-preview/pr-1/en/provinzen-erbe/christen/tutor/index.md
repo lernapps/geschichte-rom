@@ -43,11 +43,15 @@ Describe how Christians in the Roman Empire were first persecuted and Christiani
 
 ### A letter to the emperor
 
-**Bithynia, about the year 112.** Pliny, a Roman governor, does not know how to deal with Christians. He writes to Emperor Trajan. Marcus Marcius (invented) hears of it and wonders who these people are who do not pray to the Roman gods.
+**Bithynia, about the year AD 112.** Pliny is governor of Bithynia: he runs this province, an area of the Roman Empire, for the emperor. Christians live there. They believe in Jesus Christ. Jesus was a Jew who told people about God and whom the Romans had executed. Christians believe that he is the Son of God and rose from the dead. Pliny does not know how to deal with them, so he writes to Emperor Trajan. Marcus Marcius (invented) hears of it. He wonders why these people do not pray to the Roman gods.
+
+What did a governor do with people who were Christians? Pliny tells us himself.
 
 > I asked them whether they were Christians. Whoever admitted it, I asked a second and third time and threatened with punishment. Whoever persisted, I had led away.
 >
 > – Plinius der Jüngere, Letters 10,96 (own translation, shortened), about 112
+
+What does this mean? The “punishment” Pliny threatened them with was execution, that is, death. “Led away” here means: the people were taken away to be executed.
 
 Source card: Pliny's letter:
 - Question | Answer
@@ -55,16 +59,26 @@ Source card: Pliny's letter:
 - Who? | Pliny the Younger, Roman governor (real)
 - When? | about 112
 - For whom? | For Emperor Trajan
-- Why? | He needed instructions on how to proceed.
+- Why? | He was unsure and wanted to know how to proceed.
 - Remains (unintentional) or tradition (intentional)? | Unintentional: an official letter (it stands in a collection of letters published later). It shows the Romans' view, not that of the Christians.
 
 ### From persecution to state religion
 
-**Christianity** began in the province of Judaea. It spread along roads and through cities in the empire. Many Romans thought Christians suspicious, because they refused to sacrifice to the Roman gods and to the emperor. There were rumours about their meetings. After the fire of Rome in 64, Emperor Nero blamed the Christians. About 303 the last great persecution began under Diocletian.
+**Spread:** **Christianity**, the faith in Jesus Christ, began in the province of Judaea. From there it travelled along the roads of the empire to many cities.
 
-In 313 Emperor Constantine gave the Christians freedom of religion. He supported them. In 380 Emperor Theodosius made Christianity the **state religion**. The empire was now officially Christian.
+**The Roman view:** The Romans sacrificed to their gods, that is, they offered them gifts. They believed that in return the gods protected the empire. People were also to sacrifice to the emperor and so show that they were loyal to the state.
 
-- **State religion**: The religion that a state officially prescribes and supports.
+**The Christian view:** The Christians believed in only one God. So they sacrificed neither to the Roman gods nor to the emperor. They kept to this even in danger, because they hoped for a life with God after death.
+
+**Suspicion:** Because they did not sacrifice, many Romans thought the Christians suspicious. There were also rumours about their meetings.
+
+**Persecution:** In AD 64 Rome burned. Many suspected Emperor Nero of having started the fire. To turn suspicion away from himself, Nero blamed the Christians. About 303 the last great persecution began under Emperor Diocletian. Diocletian wanted to strengthen the empire. He thought that for this people had to honour the old gods.
+
+**Why there were still more and more:** Anyone could become a Christian, women and slaves too. The Christians helped the poor and the sick. And their faith gave hope of a life after death.
+
+**The turning point:** In 313 Emperor Constantine granted the Christians freedom of religion: they could now live their faith openly. Constantine also supported them. He hoped that their God would give him victories and secure his rule. In 380 Emperor Theodosius made Christianity the **state religion**. He was a Christian himself. A shared faith was also meant to hold the empire together and end quarrels.
+
+- **State religion**: The religion that a state declares to be its own and supports. People are expected to follow it.
 
 ### Practice
 
@@ -80,6 +94,8 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 
 - Exercise `christen-313` (below)
 
+- Exercise `christen-lage` (below)
+
 ### Exercise christen-folge
 
 - Task: Put the events in the right order. The earliest comes first.
@@ -90,22 +106,22 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 
 ### Exercise plinius-vorgehen
 
-- Task: Pliny asks the emperor how to treat Christians. What does that show about the Christians' situation?
+- Task: The governor Pliny asks the emperor how to treat Christians. What does that show about the Christians' situation?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ There was no fixed rule, and governors decided case by case – Whoever kept to their faith could be punished.
-  - ✗ Christianity was allowed and under the emperor's protection – Pliny had Christians questioned and led away.
-  - ✗ The emperor had ordered all Christians to be arrested at once – Pliny had to ask first; there was no such order.
-- Solution: There was no fixed rule, and governors decided case by case
-- Explanation: Admitting to be a Christian could be punished. The letter shows the view of a Roman official.
+  - ✗ There was a law that expressly protected the Christians – Pliny had Christians questioned and led away.
+  - ✗ There was an order to arrest the Christians at once – Then Pliny would not have had to ask.
+  - ✓ There was no clear rule for how governors should act – Pliny had to work out for himself what to do.
+- Solution: There was no clear rule for how governors should act
+- Explanation: Whoever admitted to being a Christian could be punished. The letter shows what a Roman official thought about it.
 - Link: [../?via=tutor#plinius-vorgehen](../?via=tutor#plinius-vorgehen)
 
 ### Exercise kaiser-massnahme
 
-- Task: Match each emperor to his measure.
+- Task: What did the emperors do? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: Nero – made the Christians responsible for the fire of Rome; Diocletian – had the Christians persecuted throughout the empire; Constantine – granted the Christians freedom of religion; Theodosius – made Christianity the state religion
-- Explanation: Persecution became toleration and then precedence for Christianity.
+- Explanation: First the Christians were persecuted, then they could believe freely, and finally their faith became the state religion.
 - Link: [../?via=tutor#kaiser-massnahme](../?via=tutor#kaiser-massnahme)
 
 ### Exercise christen-verdacht
@@ -113,12 +129,12 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 - Task: Why did many Romans distrust Christians? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They refused to sacrifice to the Roman gods. – That counted as a danger to peace with the gods.
   - ✓ They refused the sacrifice for the emperor. – It looked like disobedience against the state.
-  - ✓ There were rumours about their meetings. – Whoever did not celebrate in public was suspected.
-  - ✗ They refused to pay taxes. – There is no evidence for that. It was about sacrifice and obedience.
-- Solution: They refused to sacrifice to the Roman gods.; They refused the sacrifice for the emperor.; There were rumours about their meetings.
-- Explanation: It was about religion and obedience, not about taxes.
+  - ✓ There were rumours about their meetings. – Whoever did not celebrate in public made others suspicious.
+  - ✗ They refused to pay taxes. – This chapter reports no quarrel about taxes.
+  - ✓ They refused to sacrifice to the Roman gods. – The Romans feared that the gods would then stop protecting the empire.
+- Solution: They refused the sacrifice for the emperor.; There were rumours about their meetings.; They refused to sacrifice to the Roman gods.
+- Explanation: The Romans were worried about their gods and about loyalty to the state.
 - Link: [../?via=tutor#christen-verdacht](../?via=tutor#christen-verdacht)
 
 ### Exercise christen-jahre
@@ -126,7 +142,7 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 - Task: Constantine granted the Christians freedom of religion in 313. Theodosius made Christianity the state religion in 380. How many years lie between?
 - Answer format: type a number (years)
 - Solution: 67 years
-- Explanation: 380 − 313 = 67. The way from toleration to state religion took decades.
+- Explanation: 380 − 313 = 67. So it took decades to get from freedom of religion to state religion.
 - The app's hint: Subtract the smaller number from the larger.
 - Typical mistakes and what the app says:
   - 693: That is the sum. You need the gap between them.
@@ -137,9 +153,22 @@ In 313 Emperor Constantine gave the Christians freedom of religion. He supported
 - Task: Which sentence describes the difference between the years 313 and 380 correctly?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In 313 Christians could believe freely, in 380 Christianity became the state religion – Toleration became an official privileged position.
-  - ✗ In 313 Christianity became the state religion, in 380 it received freedom of religion – The order is reversed.
-  - ✗ In 313 the last great persecution began, in 380 Theodosius ended it – The great persecution began about 303 under Diocletian.
-- Solution: In 313 Christians could believe freely, in 380 Christianity became the state religion
+  - ✓ In 313 the faith was allowed, in 380 it became the state religion – First the faith was allowed, later it became the religion of the state.
+  - ✗ In 313 it became the state religion, in 380 the faith was allowed – Think about what must come first: one faith for the whole empire or the permission.
+  - ✗ In 313 the faith was banned, in 380 it was allowed again – The great persecution had already begun about 303.
+- Solution: In 313 the faith was allowed, in 380 it became the state religion
 - Explanation: In 313 Constantine granted freedom of religion. It became the state religion only in 380 under Theodosius.
 - Link: [../?via=tutor#christen-313](../?via=tutor#christen-313)
+
+### Exercise christen-lage
+
+- Task: Describe in your own words what the situation of the Christians in the Roman Empire was before the year 313 and what led these people to keep to their faith all the same.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I say that Christians were suspected, persecuted or executed. Source: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P2 (content) I explain that many Romans distrusted them because they did not sacrifice to the gods and the emperor. Source: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P3 (content) I explain that the Christians believed in only one God and hoped for a life after death. Source: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P4 (form) I write whole sentences and give reasons with “because” or “therefore”.
+- Model answer: The Christians were in danger because they did not sacrifice to the Roman gods and the emperor. Many Romans believed that in return for sacrifices the gods protected the empire. So they distrusted the Christians. Some Christians were executed, and several times they were persecuted. Still, many kept to their faith, because they believed in only one God and hoped for a life with him after death.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#christen-lage](../?via=tutor#christen-lage)

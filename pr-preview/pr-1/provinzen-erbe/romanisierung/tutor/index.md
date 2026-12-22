@@ -45,36 +45,48 @@ Erklären, wie die Römer das Leben in den Provinzen prägten, auch im heutigen 
 
 **Leitfrage: Wie veränderte Rom die Länder, die es beherrschte, und was blieb davon?**
 
-Der Zeitstrahl zeigt die Kaiserzeit, in der dieses Kapitel spielt.
+Wann spielt dieses Kapitel? Der Zeitstrahl zeigt es: in der Kaiserzeit. So heißt die Zeit, in der Kaiser das Römische Reich regierten. Sie begann 27 v. Chr. mit Augustus. Im Westen endete sie 476 n. Chr.
 
-Interaktiv: Zeitstrahl der Antike: Die römische Kaiserzeit läuft in diesem Kapitel von 14 bis 476. Eingetragen sind die größte Ausdehnung des Reiches 117, das Christentum als Staatsreligion 380 und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
+Interaktiv: Zeitstrahl der Antike: Die römische Kaiserzeit läuft von 27 v. Chr. bis 476 n. Chr. Eingetragen sind drei Ereignisse: 117 n. Chr. war das Reich am größten. 380 wurde das Christentum Staatsreligion, also die offizielle Religion des Reiches. 476 endete das Weströmische Reich. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
 
 ### Marcus an der Grenze
 
-**Am Rhein, um das Jahr 100.** Etwa 160 Jahre nach Gaius lebt sein Nachfahre Marcus Marcius (erfunden). Er ist Offizier und soll in der Provinz Obergermanien dienen. Er staunt: In Köln und Trier gibt es Straßen, Marktplätze und Bäder wie in Rom.
+**Am Rhein, um das Jahr 100 n. Chr.** Etwa 160 Jahre nach Gaius lebt sein Nachfahre Marcus Marcius (erfunden). Er ist Offizier und soll in der Provinz Obergermanien dienen. Eine **Provinz** ist ein erobertes Gebiet außerhalb Italiens, das Rom verwaltet. Marcus staunt: Köln und Trier liegen weit weg von Rom. Trotzdem gibt es dort Straßen, Marktplätze und Bäder wie in Rom.
 
 ### Römisch werden
 
-**Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles Römische. Die Römer bauten Straßen, Städte und Kastelle. Sie brachten die lateinische Sprache, römisches Recht und Münzgeld. Römische Händler brachten Wein und Öl. Wer lange als Soldat gedient hatte, bekam oft das Bürgerrecht. Ab 212 waren fast alle freien Menschen im Reich römische Bürger. Die Menschen vor Ort mischten Römisches mit Eigenem.
+**Romanisierung** heißt: Die Menschen in den Provinzen übernahmen vieles von den Römern. Dabei gaben sie nicht alles Eigene auf, sondern mischten beides.
+
+**Was die Römer brachten:** Rom wollte die eroberten Länder beherrschen. Deshalb baute es Straßen und Kastelle, also befestigte Lager für Soldaten. Die Römer gründeten auch Städte, zum Beispiel Köln, Trier und Augsburg. Sie brachten ihre Sprache Latein, ihr Recht und ihre Münzen mit. Händler wollten verdienen und brachten Wein und Öl.
+
+**Warum die Menschen mitmachten:** Wer Latein konnte, kam leichter mit Verwaltung und Händlern zurecht. Manche wollten auch so angesehen leben wie die Römer. Viele wünschten sich das **Bürgerrecht**: Damit war man römischer Bürger und hatte mehr Rechte. Wer lange als Soldat gedient hatte, bekam es oft. Ab 212 n. Chr. waren fast alle freien Menschen im Reich römische Bürger.
+
+Was ist von den römischen Städten heute noch zu sehen?
 
 Bild: Foto eines großen dunklen Stadttores aus Steinquadern mit zwei Türmen und mehreren Stockwerken mit Rundbögen. Bildunterschrift: Die Porta Nigra in Trier, ein römisches Stadttor aus der Zeit um 170. Römische Bauten wie dieses stehen in Deutschland noch heute.
+
+Wie weit reichte das Römische Reich, und wo lagen Köln und Trier? Die Karte zeigt zwei Zeitpunkte. Köln liegt am Rhein. Trier liegt südwestlich von Köln an der Mosel. Rhein und Donau waren um 14 n. Chr. die Grenze im Norden. Der Limes entstand später rechts des Rheins, zwischen Rhein und Donau.
 
 Interaktiv: Karte des Römischen Reiches in zwei Ständen. 14: Das Reich reicht um das Mittelmeer bis zu Rhein und Donau. 117: dazu Britannien, Dakien, Arabien, Mauretanien und das Land rechts des Rheins.
 
 - **Romanisierung**: Die Menschen in eroberten Gebieten übernehmen römische Sprache, Bauten, Recht und Lebensweise.
 
+Fanden alle die neue Lebensweise gut? Der römische Geschichtsschreiber Tacitus schreibt darüber, wie die Menschen in Britannien römisch lebten.
+
 > Allmählich verfiel man auf die Reize des Lasters: Säulenhallen, Bäder und üppige Gastmähler. Das nannten die Unerfahrenen Bildung, während es doch Teil ihrer Knechtschaft war.
 >
 > – Tacitus, Agricola 21 (eigene Übersetzung, über Britannien), um 98
 
+Was meint Tacitus? Ein „Laster“ ist eine schlechte Gewohnheit. „Säulenhallen“ sind überdachte Gänge mit Säulen. „Gastmähler“ sind große Essen mit Gästen. „Knechtschaft“ heißt, nicht frei zu sein. Mit „man“ meint Tacitus die Britannier, also die Menschen in Britannien.
+
 Quellenkärtchen: Tacitus über Britannien:
 - Frage | Antwort
-- Was? | Ein Abschnitt aus einem Lebensbericht über Agricola, den Statthalter von Britannien
+- Was? | Ein Abschnitt aus einem Lebensbericht über Agricola. Agricola war Statthalter von Britannien, er regierte also die Provinz für Rom.
 - Wer? | Tacitus, ein römischer Geschichtsschreiber (echt), der Schwiegersohn Agricolas
 - Wann? | um 98
 - Für wen? | Für römische Leser
-- Warum? | Er lobt Agricola, übt aber auch Kritik an der römischen Herrschaft.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Briten.
+- Warum? | Er will Agricola loben. Dabei kritisiert er auch die römische Herrschaft.
+- Überrest oder Tradition? | Tradition: absichtlich geschrieben. Wir hören hier nur den Römer, nicht die Britannier.
 
 ### Übung
 
@@ -88,34 +100,34 @@ Quellenkärtchen: Tacitus über Britannien:
 
 ### Aufgabe romanisierung-zeichen
 
-- Aufgabe: Ordne jedes römische Mittel seiner Wirkung in den Provinzen zu.
+- Aufgabe: Was brachten die Römer in die Provinzen, und wie wirkte es dort? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Straßen – verbanden die Provinzen für Heer und Handel; Latein – wurde die gemeinsame Sprache von Verwaltung und Handel; Bürgerrecht – machte Menschen aus den Provinzen zu Römern; Thermen – brachten die römische Badekultur in die Städte
-- Erklärung: Alles zusammen machte das Reich zu einem Raum mit ähnlichen Regeln, Wörtern und Bauten.
+- Lösung: Straßen – verbanden die Provinzen, damit Heer und Händler vorankamen; Latein – wurde die gemeinsame Sprache von Verwaltung und Handel; Bürgerrecht – stellte Menschen aus den Provinzen den Römern gleich; Thermen (Badehäuser) – gaben den Städtern einen Ort zum Waschen und Treffen
+- Erklärung: Deshalb ähnelten sich Regeln, Wörter und Bauten bald im ganzen Reich.
 - Link: [../?via=tutor#romanisierung-zeichen](../?via=tutor#romanisierung-zeichen)
 
 ### Aufgabe tacitus-sicht
 
-- Aufgabe: Wie bewertet Tacitus, dass die Briten Bäder und Gastmähler übernahmen?
+- Aufgabe: Die Britannier übernahmen Bäder und Gastmähler von den Römern. Was hält Tacitus davon?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung – Tacitus sieht die Kehrseite der Romanisierung.
-  - ✗ Er lobt, dass die Briten durch Bäder und Gastmähler endlich zivilisiert wurden – Er spottet vielmehr über die „Bildung“.
-  - ✗ Er schreibt, die Briten hätten alles Römische von Anfang an bekämpft und abgelehnt – Er schreibt, sie übernahmen es allmählich.
-- Lösung: Er meint, die Briten hielten es für Bildung, doch es gehörte zu ihrer Unterwerfung
-- Erklärung: Romanisierung hatte zwei Seiten: Neues für die Menschen vor Ort, aber auch Unterwerfung.
+  - ✓ Er meint, die neue Lebensweise habe die Britannier unfreier gemacht – Er nennt die neue Lebensweise einen Teil ihrer Knechtschaft.
+  - ✗ Er meint, die neue Lebensweise habe die Britannier gebildeter gemacht – „Bildung“ nannten es die Unerfahrenen, schreibt Tacitus. Er selbst sieht es anders.
+  - ✗ Er meint, die neue Lebensweise habe die Britannier kämpferischer gemacht – Vom Kämpfen ist in diesem Abschnitt keine Rede.
+- Lösung: Er meint, die neue Lebensweise habe die Britannier unfreier gemacht
+- Erklärung: Romanisierung hatte zwei Seiten: Sie brachte den Menschen Neues. Sie half Rom aber auch, über sie zu herrschen.
 - Link: [../?via=tutor#tacitus-sicht](../?via=tutor#tacitus-sicht)
 
 ### Aufgabe alle-roemer
 
-- Aufgabe: Ein junger Mann aus Gallien will römischer Bürger werden. Welcher Weg war damals üblich?
+- Aufgabe: Ein junger Mann aus Gallien will römischer Bürger werden. Welchen Weg gingen damals viele?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er diente viele Jahre im römischen Heer und erhielt danach oft das Bürgerrecht – Das Bürgerrecht kam Schritt für Schritt, oft durch Dienst im Heer.
-  - ✗ Er erhielt es sofort, weil Rom sein Land erobert hatte – Die Eroberung machte niemanden automatisch zum Bürger.
-  - ✗ Er zog nach Rom und kaufte dort ein hohes Staatsamt – Ämter waren nicht der übliche Weg zum Bürgerrecht.
-- Lösung: Er diente viele Jahre im römischen Heer und erhielt danach oft das Bürgerrecht
-- Erklärung: Erst ab 212 hatten fast alle freien Menschen im Reich das Bürgerrecht. Davor kam es schrittweise.
+  - ✗ Er handelt viele Jahre lang mit Wein und Öl aus Italien – Handel brachte Geld, war aber nicht der übliche Weg zum Bürgerrecht.
+  - ✓ Er dient viele Jahre als Soldat im römischen Heer – Rom belohnte so den langen Dienst im Heer.
+  - ✗ Er lernt Latein und lebt wie die Menschen in der Stadt Rom – Latein half im Alltag, machte aber noch niemanden zum Bürger.
+- Lösung: Er dient viele Jahre als Soldat im römischen Heer
+- Erklärung: Erst ab 212 hatten fast alle freien Menschen im Reich das Bürgerrecht. Davor bekamen es nach und nach immer mehr Menschen.
 - Link: [../?via=tutor#alle-roemer](../?via=tutor#alle-roemer)
 
 ### Aufgabe roemische-staedte
@@ -123,10 +135,10 @@ Quellenkärtchen: Tacitus über Britannien:
 - Aufgabe: Welche heutigen Städte in Deutschland gehen auf römische Gründungen zurück? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Köln – Köln hieß bei den Römern Colonia.
-  - ✓ Trier – Trier war eine römische Stadt an der Mosel.
   - ✓ Augsburg – Augsburg wurde als römisches Lager gegründet.
-  - ✗ Berlin – Berlin entstand viel später, im Mittelalter.
-- Lösung: Köln; Trier; Augsburg
-- Erklärung: Viele Städte am Rhein und an der Donau waren römisch. Berlin lag weit außerhalb des Reiches.
+  - ✓ Trier – Trier war eine römische Stadt an der Mosel.
+  - ✗ Hamburg – Hamburg entstand viel später, im Mittelalter.
+  - ✓ Köln – Köln hieß bei den Römern Colonia.
+- Lösung: Augsburg; Trier; Köln
+- Erklärung: Viele Städte am Rhein und an der Donau haben die Römer gegründet. Hamburg lag weit außerhalb ihres Reiches.
 - Link: [../?via=tutor#roemische-staedte](../?via=tutor#roemische-staedte)

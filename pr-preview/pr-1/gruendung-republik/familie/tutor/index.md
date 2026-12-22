@@ -43,19 +43,25 @@ Beschreiben, wie eine römische Familie aufgebaut war und welche Rolle Vater, Mu
 
 ### Im Haus des Senators
 
-**Rom, im Jahr 63 v. Chr.** Im Haus von Gaius Marcius leben viele Menschen. Alle erfunden, aber nach Quellen gezeichnet. Hier sprechen sie über sich:
+**Rom, im Jahr 63 v. Chr.** Mitbestimmen ist nicht nur eine Frage für den Staat. Auch zu Hause hatten nicht alle gleich viel zu sagen. Im Haus von Gaius Marcius leben viele Menschen. Sie sind erfunden, aber so beschrieben, wie Quellen es zeigen. Hier sprechen sie über sich:
 
-**Gaius** (Vater, Senator, erfunden): „Ich entscheide, wen meine Kinder heiraten, und ich verwalte unser Geld.“
+**Gaius** (Vater, Senator, erfunden; er sitzt also im Senat, dem Rat der Republik): „Ich entscheide, wen meine Kinder heiraten, und ich verwalte unser Geld.“
 
 **Fabia** (Mutter, erfunden): „Ich führe das Haus und sage den Sklaven, was zu tun ist.“
 
-**Lucius** (Sohn, erfunden): „Ich übe Reden. Später will ich im Senat sprechen.“
+**Lucius** (Sohn, erfunden): „Ich übe, Reden zu halten. Später will ich im Senat sprechen.“
 
 **Philon** (Sklave, aus Griechenland, erfunden): „Ich unterrichte Lucius und Marcia. Aber ich gehöre Gaius.“
 
 ### Die familia und der pater familias
 
-Zur römischen **familia** gehörten nicht nur Eltern und Kinder, sondern auch die Sklaven des Hauses. Der Vater hieß **pater familias**, „Vater der Familie“. Er hatte die Macht über alle: über Kinder, Enkel und Sklaven. Diese Macht endete erst mit seinem Tod. Die Mutter führte den Haushalt. Frauen durften aber nicht wählen und kein Amt übernehmen. Söhne lernten, später im Senat, vor Gericht oder im Heer zu arbeiten. Töchter wurden früh verheiratet. Sklaven hatten keine Rechte, wurden aber manchmal freigelassen.
+Wer gehörte zu einer römischen Familie, und wer bestimmte darin?
+
+Zur römischen **familia** gehörten nicht nur Eltern und Kinder, sondern auch die Sklaven des Hauses. Der Vater hieß **pater familias**, „Vater der Familie“. Er hatte die Macht über Kinder, Enkel und Sklaven. Diese Macht endete erst mit seinem Tod.
+
+Die Mutter führte den Haushalt. Trotzdem durfte sie wie alle Frauen nicht wählen und kein Amt übernehmen.
+
+Die Söhne sollten später im Senat, vor Gericht oder im Heer arbeiten, und dafür lernten sie. Die Töchter wurden früh verheiratet. Sklaven hatten keine Rechte, wurden aber manchmal freigelassen.
 
 - **familia**: Der römische Haushalt mit Eltern, Kindern und Sklaven.
 
@@ -71,18 +77,20 @@ Zur römischen **familia** gehörten nicht nur Eltern und Kinder, sondern auch d
 
 ### Meine Antwort auf die Leitfrage
 
-Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?** Ein gutes Urteil hat eine Antwort, Belege und eine Einschränkung.
+Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?** Ein gutes Urteil gibt eine Antwort, nennt Belege und sagt, wo die Antwort an Grenzen stößt.
 
 - Aufgabe `urteil-belege` (unten)
 
 - Aufgabe `urteil-art` (unten)
 
+- Aufgabe `plebejer-lage-erklaeren` (unten)
+
 ### Aufgabe person-rolle
 
 - Aufgabe: Ordne jede Person aus dem Haus der Marcier ihrer Rolle zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Gaius – pater familias mit Macht über alle im Haus; Fabia – führt den Haushalt, darf aber nicht wählen; Lucius – lernt Reden für ein späteres Amt; Philon – gehört zur familia, hat aber keine Rechte
-- Erklärung: Jede Rolle hatte ihren Platz. Die Macht lag beim Vater.
+- Lösung: Gaius – pater familias mit Macht über alle im Haus; Fabia – führt den Haushalt, darf aber nicht wählen; Lucius – übt Reden für ein späteres Amt; Philon – gehört zur familia, hat aber keine Rechte
+- Erklärung: Jede Person hatte ihre feste Rolle. Die größte Macht lag beim Vater.
 - Link: [../?via=tutor#person-rolle](../?via=tutor#person-rolle)
 
 ### Aufgabe wer-familia
@@ -91,8 +99,8 @@ Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie ändert
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Auch Philon und die übrigen Sklaven des Hauses – So war es: Alle, die unter der Macht des Vaters im Haus lebten, zählten zur familia.
-  - ✗ Nur Verwandte, die unter seinem Dach wohnen – Das entspricht unserem Wort Familie. Die römische familia war weiter gefasst.
-  - ✗ Alle freien Männer, die in seiner Straße wohnen – Nachbarn gehörten nicht zum Haus des pater familias.
+  - ✗ Auch Onkel und Tanten, die in anderen Häusern wohnen – Die familia meint den Haushalt unter der Macht des Vaters, nicht die weite Verwandtschaft.
+  - ✗ Auch die Nachbarn, die in seiner Straße wohnen – Nachbarn gehörten nicht zum Haus des pater familias.
 - Lösung: Auch Philon und die übrigen Sklaven des Hauses
 - Erklärung: Die familia meint den Haushalt unter der Macht des Vaters, mit Sklaven.
 - Link: [../?via=tutor#wer-familia](../?via=tutor#wer-familia)
@@ -102,9 +110,9 @@ Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie ändert
 - Aufgabe: Lucius ist inzwischen 30, Soldat und verheiratet. Sein Vater Gaius lebt noch. Wer hat in der Familie weiter die Macht über ihn?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er selbst, denn mit 30 Jahren gilt er als erwachsen – In Rom gab es kein Alter, in dem die Macht des Vaters endete.
   - ✓ Sein Vater, denn dessen Macht endet erst mit dem Tod – So war es: Die Macht des pater familias hing nicht vom Alter der Söhne ab.
-  - ✗ Niemand, denn mit 30 Jahren ist er frei und volljährig – In Rom gab es kein Alter, in dem die Macht des Vaters endete.
-  - ✗ Seine Frau, denn sie führt inzwischen den Haushalt – Frauen führten den Haushalt, hatten aber keine rechtliche Macht über ihren Mann.
+  - ✗ Seine Frau, denn sie führt nun seinen Haushalt – Frauen führten den Haushalt, hatten aber keine rechtliche Macht über ihren Mann.
 - Lösung: Sein Vater, denn dessen Macht endet erst mit dem Tod
 - Erklärung: Die Macht des pater familias dauerte bis zu seinem Tod, auch über erwachsene Söhne.
 - Link: [../?via=tutor#macht-vater](../?via=tutor#macht-vater)
@@ -114,12 +122,12 @@ Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie ändert
 - Aufgabe: Welche Belege stützen eine Antwort auf die Leitfrage? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Plebejer bekamen eigene Volkstribunen. – Sie konnten also mehr mitbestimmen als früher.
+  - ✓ Frauen und Sklaven durften nicht abstimmen. – Das zeigt, wo die Mitbestimmung endete.
+  - ✗ Plebejer blieben von den Ämtern der Republik ausgeschlossen. – Sie erkämpften Zugang zu den Ämtern, zuletzt zum Konsulat.
   - ✓ Die Volksversammlung wählte die Konsuln. – Die Bürger hatten also eine Stimme.
-  - ✓ Die Plebejer erreichten Volkstribunen und das Konsulat. – Ihre Mitsprache wuchs.
-  - ✓ Frauen und Sklaven durften nicht abstimmen. – Das zeigt die Grenzen der Mitsprache.
   - ✗ Die Senatoren ernannten die Konsuln auf Lebenszeit. – Konsuln wurden gewählt und blieben nur ein Jahr im Amt.
-  - ✗ Plebejer durften nie ein Amt in der Republik haben. – Sie erkämpften Zugang zu den Ämtern, zuletzt zum Konsulat.
-- Lösung: Die Volksversammlung wählte die Konsuln.; Die Plebejer erreichten Volkstribunen und das Konsulat.; Frauen und Sklaven durften nicht abstimmen.
+- Lösung: Die Plebejer bekamen eigene Volkstribunen.; Frauen und Sklaven durften nicht abstimmen.; Die Volksversammlung wählte die Konsuln.
 - Erklärung: Belege zeigen, wer mitbestimmen durfte und wer nicht.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
@@ -128,9 +136,23 @@ Am Anfang stand die **Leitfrage: Wer durfte in Rom mitbestimmen, und wie ändert
 - Aufgabe: Welches Urteil passt am besten zu den Belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zuerst bestimmten vor allem Adlige. Die Plebejer erkämpften mehr Mitsprache, aber Frauen und Sklaven blieben ausgeschlossen. – Es nennt Veränderung und Grenze.
-  - ✗ Von Anfang an bestimmten alle Bürger gleich, und die Plebejer mussten nichts erkämpfen, weil niemand ausgeschlossen war. – Das passt nicht: Patrizier hatten lange die Ämter, und viele Menschen waren ausgeschlossen.
-  - ✗ Die Republik blieb durchgehend unverändert, weil die Patrizier ihre Macht nie mit den Plebejern teilen mussten. – Die Plebejer erreichten Volkstribunen, Gesetze und das Konsulat.
-- Lösung: Zuerst bestimmten vor allem Adlige. Die Plebejer erkämpften mehr Mitsprache, aber Frauen und Sklaven blieben ausgeschlossen.
-- Erklärung: Ein gutes Urteil sagt, was sich änderte, und wer weiter fehlte.
+  - ✗ Zuerst bestimmten Adlige und Plebejer gemeinsam. Später verloren die Plebejer Rechte, und der Adel gewann viel mehr Macht. – Das passt nicht: Lange hatten die Patrizier die Ämter, und die Plebejer gewannen erst nach und nach Rechte.
+  - ✗ Die Plebejer erkämpften mehr Mitsprache. Am Ende durften deshalb auch Frauen und Sklaven in der Volksversammlung abstimmen. – Die Plebejer gewannen Rechte, aber Frauen und Sklaven durften weiterhin nicht abstimmen.
+  - ✓ Zuerst bestimmten vor allem Adlige. Dann erkämpften die Plebejer mehr Mitsprache, Frauen und Sklaven blieben aber ohne Stimme. – Es nennt, was sich änderte, und wo die Grenze lag.
+- Lösung: Zuerst bestimmten vor allem Adlige. Dann erkämpften die Plebejer mehr Mitsprache, Frauen und Sklaven blieben aber ohne Stimme.
+- Erklärung: Ein gutes Urteil sagt, was sich änderte und wer weiter nicht mitbestimmen durfte.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)
+
+### Aufgabe plebejer-lage-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Plebejer in der frühen Republik war und was die Menschen dazu brachte, aus der Stadt zu ziehen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Plebejer waren die Bürger, die nicht zum alten Adel gehörten, zum Beispiel Bauern, Handwerker und Händler. Quelle: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P2 (Inhalt) Sie mussten im Heer dienen, hatten aber kaum Rechte. Quelle: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P3 (Inhalt) Nur die Patrizier durften die hohen Ämter besetzen. Quelle: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P4 (Inhalt) Die Plebejer wollten durch den Auszug erreichen, dass man auf sie hörte, weil Rom sie als Arbeiter und Soldaten brauchte. Quelle: [/gruendung-republik/patrizier-plebejer/#erklaerung](../../../gruendung-republik/patrizier-plebejer/#erklaerung)
+  - P5 (Form) Ich schreibe ganze Sätze und verbinde sie mit „weil“ oder „deshalb“.
+- Musterantwort: Die Plebejer waren die Bürger, die nicht zum alten Adel gehörten, zum Beispiel Bauern, Handwerker und Händler. Sie mussten im Heer für Rom kämpfen, hatten aber kaum Rechte, weil nur die Patrizier die hohen Ämter besetzen durften. Deshalb waren sie unzufrieden. Nach der Überlieferung zogen sie aus der Stadt, damit man auf sie hörte. Sie wussten: Rom brauchte sie als Arbeiter und Soldaten.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#plebejer-lage-erklaeren](../?via=tutor#plebejer-lage-erklaeren)

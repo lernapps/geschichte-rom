@@ -45,17 +45,27 @@ Describe how Rome grew from a city-state to a world empire and show the stages o
 
 **Key question: How did the city of Rome become a world empire, and what did that do to the city?**
 
-The timeline shows the time of this chapter: from the fight for Italy to the greatest extent of the empire.
+When does this chapter take place? The timeline shows it: it begins with the fight against Carthage and ends when the empire was at its largest.
 
 Interactive: Timeline of ancient times: in this chapter the Roman world empire runs from 264 BC to AD 117. Marked are the destruction of Carthage in 146 BC, Caesar's murder in 44 BC and the greatest extent of the empire in AD 117. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
 
 ### Philon's grandfather
 
-**Rome, in the year 63 BC.** Lucius asks the slave Philon where he comes from. Philon (invented) answers: “From Corinth. My grandfather was made a slave when the Romans destroyed the city.” Lucius looks at the map on the wall. How did Rome get to Greece?
+**Rome, in the year 63 BC.** Lucius asks the slave Philon where he comes from. Philon (invented) answers: “From Corinth, a city in Greece. The Romans destroyed it. That is when they made my grandfather a slave.” Lucius looks at the map on the wall. How did Rome get to Greece?
 
 ### The map grows
 
-Switch between the stages. What is new has a thick border. Under the map it says what changes. At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered Italy. Then it fought the trading city of **Carthage** in North Africa. In three **Punic Wars** Rome won Sicily, Sardinia, parts of Hispania and finally Carthage itself, which was destroyed in 146 BC. In the same year it took Macedonia and Greece. Later followed Gaul and the East.
+At first Rome ruled only its city on the Tiber and the land around it. By 264 BC it had conquered almost all of Italy.
+
+Then Rome clashed with **Carthage**, a rich trading city in North Africa. Both cities wanted to rule the sea and its islands. So they fought three wars against each other, the **Punic Wars**. In the first war Rome won Sicily and shortly afterwards it also took Sardinia. Later parts of Hispania (today Spain and Portugal) were added.
+
+In 146 BC Rome destroyed Carthage because many Romans feared that the city could become strong again. The land around Carthage became the province of **Africa** (today mainly Tunisia).
+
+In the same year Rome took Macedonia and Greece. Greek cities had turned against Rome. To punish them and to warn others, the Romans destroyed the city of Corinth.
+
+Later followed Gaul (roughly today's France) and lands in the East, for example **Asia Minor** (today mainly Turkey). In 30 BC Egypt was added too, after Rome had defeated the Egyptian queen Cleopatra.
+
+Where were these areas, and when were they added? The map shows it. Switch between the stages: what is new has a thick border. Under the map it says what changes.
 
 Interactive: Map of the Roman Empire in four stages. About 500 BC: Rome with Latium. 264 BC: all of Italy south of the Po valley. 146 BC: also Northern Italy, Sicily, Sardinia, Hispania, Africa around Carthage, Macedonia and Greece. 44 BC: also Southern Gaul, Gaul, Asia Minor and Syria.
 
@@ -63,7 +73,9 @@ Interactive: Map of the Roman Empire in four stages. About 500 BC: Rome with Lat
 
 - **Province**: A conquered area outside Italy that a Roman governor ran.
 
-Why did Rome conquer so much? It was about loot and land, about honour for generals and about safety. Defeated people were often made slaves, like Philon's grandfather. The conquered areas are called **provinces**.
+Why did Rome conquer so much? The Romans wanted loot and new land. Their generals (leaders of the army) sought war because a victory brought them honour and standing. Rome also wanted to be safe. So it fought neighbours that could become a danger.
+
+The defeated wanted to stay free and keep their land. Still, many lost everything: the Romans often made them slaves, like Philon's grandfather. The conquered areas outside Italy are called **provinces**.
 
 ### Practice
 
@@ -77,10 +89,10 @@ Why did Rome conquer so much? It was about loot and land, about honour for gener
 
 ### Exercise karte-146
 
-- Task: The map shows areas that Rome had conquered by 146 BC. Match each letter to the right area.
+- Task: Which areas had Rome conquered by 146 BC? Match each number on the map to the right area.
 - Answer format: match each item on the left with one on the right
-- Solution: A – Hispania; B – Sicily; C – Africa; D – Macedonia; E – Greece
-- Explanation: On the map above all names are written. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece.
+- Solution: 1 – Hispania; 2 – Sicily; 3 – Africa; 4 – Macedonia; 5 – Greece
+- Explanation: Set the map above to 146 BC, the names are listed under it. In the west lie Hispania, Sicily and Africa, in the east Macedonia and Greece.
 - Link: [../?via=tutor#karte-146](../?via=tutor#karte-146)
 
 ### Exercise etappen
@@ -88,7 +100,7 @@ Why did Rome conquer so much? It was about loot and land, about honour for gener
 - Task: Put the stages of Roman expansion in the right order. The earliest comes first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Rome conquers Italy., 2. Rome defeats Carthage., 3. Caesar conquers Gaul., 4. Rome gains Egypt.
-- Explanation: Italy was conquered by 264 BC, Carthage fell in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC.
+- Explanation: Almost all of Italy was conquered by 264 BC, Carthage was destroyed in 146 BC, Caesar conquered Gaul from 58 to 50 BC, Egypt was added in 30 BC.
 - Link: [../?via=tutor#etappen](../?via=tutor#etappen)
 
 ### Exercise punische-dauer
@@ -96,7 +108,7 @@ Why did Rome conquer so much? It was about loot and land, about honour for gener
 - Task: The first war against Carthage began in 264 BC. Carthage was destroyed in 146 BC. How many years lie between?
 - Answer format: type a number (years)
 - Solution: 118 years
-- Explanation: 264 − 146 = 118. So the struggles with Carthage lasted more than a century.
+- Explanation: 264 − 146 = 118. So the struggle between Rome and Carthage lasted, with breaks, more than a hundred years.
 - The app's hint: Both years are before Christ. Subtract the smaller number from the larger.
 - Typical mistakes and what the app says:
   - 410: That is the sum. You need the gap between them.
@@ -107,9 +119,9 @@ Why did Rome conquer so much? It was about loot and land, about honour for gener
 - Task: What often happened to people in defeated cities, for example in Corinth?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many were enslaved and sold on markets – Prisoners of war became an important part of the slave market.
-  - ✗ They received the vote and could vote in Rome – Citizenship usually came much later and only for a few.
-  - ✗ They kept their city and had to pay only taxes – Corinth was even destroyed.
+  - ✓ Many were enslaved and sold on markets – Many slaves for sale at the markets were prisoners of war.
+  - ✗ Many received citizenship and became Romans – Citizenship, the full rights of a Roman, usually came much later and only for a few.
+  - ✗ Many stayed free and paid taxes to Rome – In Corinth it was different, because the Romans destroyed the city.
 - Solution: Many were enslaved and sold on markets
-- Explanation: Conquest brought Rome loot, land and labour. For the defeated it often meant loss and slavery.
+- Explanation: The conquests brought Rome loot, land and workers. For the defeated they often meant losing everything and becoming slaves.
 - Link: [../?via=tutor#expansion-folge](../?via=tutor#expansion-folge)

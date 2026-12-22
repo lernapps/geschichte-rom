@@ -43,11 +43,15 @@ Beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das C
 
 ### Ein Brief an den Kaiser
 
-**Bithynien, um das Jahr 112.** Plinius, ein römischer Statthalter, weiß nicht, wie er mit Christen umgehen soll. Er schreibt an Kaiser Trajan. Marcus Marcius (erfunden) hört davon und fragt sich, wer diese Menschen sind, die nicht zu den römischen Göttern beten.
+**Bithynien, um das Jahr 112 n. Chr.** Plinius ist Statthalter in Bithynien: Er regiert diese Provinz, ein Gebiet des Römischen Reiches, für den Kaiser. Dort leben Christen. Sie glauben an Jesus Christus. Jesus war ein Jude, der von Gott erzählte und den die Römer hinrichten ließen. Die Christen glauben, dass er Gottes Sohn ist und vom Tod auferstanden ist. Plinius weiß nicht, wie er mit ihnen umgehen soll, und schreibt deshalb an Kaiser Trajan. Marcus Marcius (erfunden) hört davon. Er fragt sich, warum diese Menschen nicht zu den römischen Göttern beten.
+
+Was tat ein Statthalter mit Menschen, die Christen waren? Plinius berichtet es selbst.
 
 > Ich habe sie gefragt, ob sie Christen seien. Wer es zugab, den fragte ich ein zweites und drittes Mal und drohte mit der Strafe. Wer dabei blieb, ließ ich abführen.
 >
 > – Plinius der Jüngere, Briefe 10,96 (eigene Übersetzung, gekürzt), um 112
+
+Was bedeutet das? Die „Strafe“, mit der Plinius drohte, war die Hinrichtung, also der Tod. „Abführen“ heißt hier: Die Menschen wurden weggebracht, um sie hinzurichten.
 
 Quellenkärtchen: Der Brief des Plinius:
 - Frage | Antwort
@@ -55,16 +59,26 @@ Quellenkärtchen: Der Brief des Plinius:
 - Wer? | Plinius der Jüngere, römischer Statthalter (echt)
 - Wann? | um 112
 - Für wen? | Für Kaiser Trajan
-- Warum? | Er brauchte eine Anweisung, wie er vorgehen sollte.
+- Warum? | Er war unsicher und wollte wissen, wie er vorgehen sollte.
 - Überrest oder Tradition? | Überrest: ein Amtsbrief (er steht in einer später herausgegebenen Briefsammlung). Er zeigt die Sicht der Römer, nicht die der Christen.
 
 ### Von der Verfolgung zur Staatsreligion
 
-Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Straßen und Städte im Reich aus. Viele Römer hielten Christen für verdächtig, denn sie weigerten sich, den römischen Göttern und dem Kaiser zu opfern. Über ihre Treffen gab es Gerüchte. Nach dem Brand Roms 64 gab Kaiser Nero den Christen die Schuld. Um 303 begann unter Diokletian die letzte große Verfolgung.
+**Ausbreitung:** Das **Christentum**, der Glaube an Jesus Christus, entstand in der Provinz Judäa. Von dort gelangte es auf den Straßen des Reiches in viele Städte.
 
-313 gewährte Kaiser Konstantin den Christen Religionsfreiheit. Er unterstützte sie. 380 machte Kaiser Theodosius das Christentum zur **Staatsreligion**. Das Reich war nun offiziell christlich.
+**Die Sicht der Römer:** Die Römer opferten ihren Göttern, brachten ihnen also Gaben. Sie glaubten, dass die Götter dafür das Reich schützen. Auch dem Kaiser sollte man opfern und so zeigen, dass man treu zum Staat stand.
 
-- **Staatsreligion**: Die Religion, die ein Staat offiziell vorschreibt und fördert.
+**Die Sicht der Christen:** Die Christen glaubten nur an einen Gott. Deshalb opferten sie weder den römischen Göttern noch dem Kaiser. Sie blieben auch in Gefahr dabei, weil sie auf ein Leben nach dem Tod bei Gott hofften.
+
+**Verdacht:** Weil sie nicht opferten, hielten viele Römer die Christen für verdächtig. Über ihre Treffen gab es außerdem Gerüchte.
+
+**Verfolgung:** Im Jahr 64 brannte Rom. Viele verdächtigten Kaiser Nero, das Feuer gelegt zu haben. Um von sich abzulenken, gab Nero den Christen die Schuld. Um 303 begann unter Kaiser Diokletian die letzte große Verfolgung. Diokletian wollte das Reich stärken. Er meinte, dafür müssten die Menschen die alten Götter verehren.
+
+**Warum es trotzdem mehr wurden:** Jeder konnte Christ werden, auch Frauen und Sklaven. Die Christen halfen Armen und Kranken. Und ihr Glaube gab Hoffnung auf ein Leben nach dem Tod.
+
+**Die Wende:** 313 gewährte Kaiser Konstantin den Christen Religionsfreiheit: Sie durften nun offen ihren Glauben leben. Konstantin unterstützte sie auch. Er hoffte, ihr Gott werde ihm Siege schenken und seine Herrschaft sichern. 380 machte Kaiser Theodosius das Christentum zur **Staatsreligion**. Er war selbst Christ. Ein gemeinsamer Glaube sollte außerdem das Reich zusammenhalten und Streit beenden.
+
+- **Staatsreligion**: Die Religion, die ein Staat zu seiner eigenen erklärt und fördert. Die Menschen sollen ihr folgen.
 
 ### Übung
 
@@ -80,6 +94,8 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 
 - Aufgabe `christen-313` (unten)
 
+- Aufgabe `christen-lage` (unten)
+
 ### Aufgabe christen-folge
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben.
@@ -90,22 +106,22 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 
 ### Aufgabe plinius-vorgehen
 
-- Aufgabe: Plinius fragt den Kaiser, wie er mit Christen umgehen soll. Was zeigt das über die Lage der Christen?
+- Aufgabe: Der Statthalter Plinius fragt den Kaiser, wie er mit Christen umgehen soll. Was zeigt das über die Lage der Christen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es gab keine feste Regel, und Statthalter entschieden im Einzelfall – Wer bei seinem Glauben blieb, konnte bestraft werden.
-  - ✗ Das Christentum war erlaubt und stand unter dem Schutz des Kaisers – Plinius ließ Christen verhören und abführen.
-  - ✗ Der Kaiser hatte befohlen, alle Christen sofort zu verhaften – Plinius musste erst nachfragen, es gab keinen solchen Befehl.
-- Lösung: Es gab keine feste Regel, und Statthalter entschieden im Einzelfall
-- Erklärung: Das Bekenntnis zum Christentum konnte bestraft werden. Der Brief zeigt die Sicht eines römischen Beamten.
+  - ✗ Es gab ein Gesetz, das die Christen ausdrücklich schützte – Plinius ließ Christen verhören und abführen.
+  - ✗ Es gab den Befehl, die Christen sofort zu verhaften – Dann hätte Plinius nicht nachfragen müssen.
+  - ✓ Es gab keine klare Regel, wie Statthalter vorgehen sollten – Plinius musste selbst überlegen, was er tat.
+- Lösung: Es gab keine klare Regel, wie Statthalter vorgehen sollten
+- Erklärung: Wer sich als Christ bekannte, konnte bestraft werden. Der Brief zeigt, wie ein römischer Beamter darüber dachte.
 - Link: [../?via=tutor#plinius-vorgehen](../?via=tutor#plinius-vorgehen)
 
 ### Aufgabe kaiser-massnahme
 
-- Aufgabe: Ordne jedem Kaiser seine Maßnahme zu.
+- Aufgabe: Was taten die Kaiser? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Nero – machte die Christen für den Brand Roms verantwortlich; Diokletian – ließ die Christen im ganzen Reich verfolgen; Konstantin – gewährte den Christen Religionsfreiheit; Theodosius – machte das Christentum zur Staatsreligion
-- Erklärung: Aus Verfolgung wurde Duldung und dann Vorrang des Christentums.
+- Erklärung: Erst wurden die Christen verfolgt, dann durften sie frei glauben, und schließlich wurde ihr Glaube Staatsreligion.
 - Link: [../?via=tutor#kaiser-massnahme](../?via=tutor#kaiser-massnahme)
 
 ### Aufgabe christen-verdacht
@@ -113,12 +129,12 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 - Aufgabe: Warum misstrauten viele Römer den Christen? Wähle alle passenden Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie weigerten sich, den römischen Göttern zu opfern. – Das galt als Gefahr für den Frieden mit den Göttern.
   - ✓ Sie lehnten das Opfer für den Kaiser ab. – Das wirkte wie Ungehorsam gegen den Staat.
-  - ✓ Über ihre Treffen gab es Gerüchte. – Wer nicht öffentlich feierte, wurde beargwöhnt.
-  - ✗ Sie weigerten sich, Steuern zu zahlen. – Dafür gibt es keinen Beleg. Es ging um Opfer und Gehorsam.
-- Lösung: Sie weigerten sich, den römischen Göttern zu opfern.; Sie lehnten das Opfer für den Kaiser ab.; Über ihre Treffen gab es Gerüchte.
-- Erklärung: Es ging um Religion und Gehorsam, nicht um Steuern.
+  - ✓ Über ihre Treffen gab es Gerüchte. – Wer nicht öffentlich feierte, machte andere misstrauisch.
+  - ✗ Sie weigerten sich, Steuern zu zahlen. – Von einem Streit um Steuern berichtet dieses Kapitel nichts.
+  - ✓ Sie weigerten sich, den römischen Göttern zu opfern. – Die Römer fürchteten, dass die Götter dann das Reich nicht mehr schützen.
+- Lösung: Sie lehnten das Opfer für den Kaiser ab.; Über ihre Treffen gab es Gerüchte.; Sie weigerten sich, den römischen Göttern zu opfern.
+- Erklärung: Die Römer sorgten sich um ihre Götter und um die Treue zum Staat.
 - Link: [../?via=tutor#christen-verdacht](../?via=tutor#christen-verdacht)
 
 ### Aufgabe christen-jahre
@@ -126,7 +142,7 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 - Aufgabe: Konstantin gewährte den Christen 313 Religionsfreiheit. Theodosius machte das Christentum 380 zur Staatsreligion. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 67 Jahre
-- Erklärung: 380 − 313 = 67. Der Weg von der Duldung zur Staatsreligion dauerte also Jahrzehnte.
+- Erklärung: 380 − 313 = 67. Von der Religionsfreiheit zur Staatsreligion dauerte es also Jahrzehnte.
 - Tipp der App: Zieh die kleinere Zahl von der größeren ab.
 - Typische Fehler und was die App sagt:
   - 693: Das ist die Summe. Gesucht ist der Abstand.
@@ -137,9 +153,22 @@ Das **Christentum** entstand in der Provinz Judäa. Es breitete sich über Stra�
 - Aufgabe: Welcher Satz beschreibt den Unterschied zwischen den Jahren 313 und 380 richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 313 durften Christen frei glauben, 380 wurde das Christentum Staatsreligion – Aus Duldung wurde offizielle Vorrangstellung.
-  - ✗ 313 wurde das Christentum Staatsreligion, 380 erhielt es Religionsfreiheit – Die Reihenfolge ist vertauscht.
-  - ✗ 313 begann die letzte große Verfolgung, 380 endete sie durch Theodosius – Die große Verfolgung begann um 303 unter Diokletian.
-- Lösung: 313 durften Christen frei glauben, 380 wurde das Christentum Staatsreligion
-- Erklärung: 313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde es erst 380 unter Theodosius.
+  - ✓ 313 wurde der Glaube erlaubt, 380 wurde er Staatsreligion – Zuerst wurde der Glaube erlaubt, später wurde er zur Religion des Staates.
+  - ✗ 313 wurde er Staatsreligion, 380 wurde der Glaube erlaubt – Überlege, was zuerst kommen muss: ein Glaube für das ganze Reich oder die Erlaubnis.
+  - ✗ 313 wurde der Glaube verboten, 380 wurde er wieder erlaubt – Die große Verfolgung begann schon um 303.
+- Lösung: 313 wurde der Glaube erlaubt, 380 wurde er Staatsreligion
+- Erklärung: 313 gewährte Konstantin Religionsfreiheit. Staatsreligion wurde das Christentum erst 380 unter Theodosius.
 - Link: [../?via=tutor#christen-313](../?via=tutor#christen-313)
+
+### Aufgabe christen-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Christen im Römischen Reich vor dem Jahr 313 war und was die Menschen dazu brachte, trotzdem bei ihrem Glauben zu bleiben.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich sage, dass Christen verdächtigt, verfolgt oder hingerichtet wurden. Quelle: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P2 (Inhalt) Ich erkläre, dass viele Römer ihnen misstrauten, weil sie den Göttern und dem Kaiser nicht opferten. Quelle: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P3 (Inhalt) Ich erkläre, dass die Christen nur an einen Gott glaubten und auf ein Leben nach dem Tod hofften. Quelle: [/provinzen-erbe/christen/#erklaerung](../../../provinzen-erbe/christen/#erklaerung)
+  - P4 (Form) Ich schreibe ganze Sätze und begründe mit „weil“ oder „deshalb“.
+- Musterantwort: Die Christen waren in Gefahr, weil sie den römischen Göttern und dem Kaiser nicht opferten. Viele Römer glaubten, dass die Götter dafür das Reich schützen. Deshalb misstrauten sie den Christen. Manche Christen wurden hingerichtet, und mehrmals wurden sie verfolgt. Trotzdem blieben viele bei ihrem Glauben, weil sie nur an einen Gott glaubten und auf ein Leben nach dem Tod bei ihm hofften.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#christen-lage](../?via=tutor#christen-lage)

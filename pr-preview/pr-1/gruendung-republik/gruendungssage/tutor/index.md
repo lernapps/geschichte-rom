@@ -39,25 +39,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Gründungssage Roms“
 
-Die Sage von Romulus und Remus erzählen und erklären, warum sie keine sichere Geschichte ist.
+Die Sage von Romulus und Remus erzählen und erklären, warum sie kein sicherer Geschichtsbericht ist.
 
 ### Leitfrage des Kapitels
 
 **Leitfrage: Wer durfte in Rom mitbestimmen, und wie änderte sich das?**
 
-Der Zeitstrahl zeigt, wann Rom bestand: von der Gründung nach der Sage bis zum Ende des Weströmischen Reiches. Davor liegen schon Ägypten und Griechenland.
+Um diese Frage geht es im ganzen Kapitel. Am Anfang steht eine andere: Wann gab es Rom überhaupt?
 
-Interaktiv: Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
+Der Zeitstrahl beantwortet das. Rom bestand von der Gründung, wie die Sage sie erzählt, bis zum Ende des Weströmischen Reiches. Später wurde das Reich geteilt, und der westliche Teil heißt Weströmisches Reich. Ägypten und Griechenland gab es schon vor Rom. Eingetragen ist auch der Beginn der Republik, also der Zeit, in der Rom keinen König mehr hatte.
+
+Interaktiv: Zeitstrahl der Antike: Rom besteht von 753 v. Chr. (Gründung nach der Sage) bis 476 n. Chr. (Ende des Weströmischen Reiches). Eingetragen sind der Beginn der Republik 509 v. Chr. und das Ende des Weströmischen Reiches 476. Davor liegen Ägypten (um 3000 v. Chr.) und Griechenland (um 800 v. Chr.).
 
 ### Eine Frage in Rom
 
-**Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator. Heute zeigt er ihr und ihrem Bruder Lucius ein Bild der Wölfin mit den Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
+**Rom, im Jahr 63 v. Chr.** Marcia ist elf Jahre alt. Sie ist erfunden, wie ihre ganze Familie. Ihr Vater Gaius Marcius ist Senator, also Mitglied im Senat, dem Rat der Republik. Heute zeigt er Marcia und ihrem Bruder Lucius ein Bild: eine Wölfin mit Zwillingen. „Jedes Kind in Rom kennt diese Geschichte“, sagt er. Marcia fragt: „Ist sie wirklich passiert?“
 
-Bild: Foto einer Bronzestatue: Eine Wölfin steht mit gesenktem Kopf, unter ihr trinken zwei Kleinkinder. Bildunterschrift: Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt, die Zwillinge kamen erst in der Renaissance dazu, um 1471. Das Bild zeigt die Sage, nicht eine Quelle für ihre Wahrheit.
+Bild: Foto einer Bronzestatue: Eine Wölfin steht mit gesenktem Kopf, unter ihr trinken zwei Kleinkinder. Bildunterschrift: Die Kapitolinische Wölfin (Bronze, Musei Capitolini, Rom). Die Wölfin ist sehr alt. Die Zwillinge kamen erst um 1471 n. Chr. dazu, in der Renaissance. So heißt eine Zeit, in der Künstler die Kunst der Antike neu entdeckten. Die Statue zeigt, was die Sage erzählt. Sie beweist aber nicht, dass die Sage wahr ist.
 
 ### Sage oder Geschichte?
 
-Die **Sage** von der Gründung Roms geht so: Zwei Brüder, Romulus und Remus, wurden als Babys am Fluss Tiber ausgesetzt. Eine Wölfin säugte sie, ein Hirte zog sie auf. Als sie groß waren, wollten sie eine Stadt gründen. Sie stritten, wer herrschen sollte. Romulus erschlug Remus und wurde der erste König von Rom. Das soll 753 v. Chr. gewesen sein. (Eigene Nacherzählung.)
+Was erzählt die **Sage** über die Gründung Roms?
+
+Zwei Brüder, Romulus und Remus, wurden als Babys am Fluss Tiber ausgesetzt. Trotzdem überlebten sie, weil eine Wölfin sie säugte. Dann zog ein Hirte sie auf.
+
+Als die Brüder groß waren, wollten sie eine Stadt gründen. Beide wollten aber bestimmen, wer herrschen sollte, und deshalb stritten sie. Romulus erschlug Remus und wurde der erste König von Rom. Das soll 753 v. Chr. gewesen sein. (Eigene Nacherzählung.)
+
+Der römische Schriftsteller Titus Livius erzählt, wie ein Hirte die Kinder fand. Zwei Stellen erklären wir vorher. An den **Zitzen** trinken junge Tiere die Milch. Das Vieh heißt „königlich“, weil es einem König gehörte: In der Gegend herrschte damals laut Livius schon ein anderer König, Amulius. Die ungewohnten Formen „sei“ und „habe“ stehen so im Zitat. Sie zeigen, dass Livius weitergibt, was man sich erzählte.
 
 - **Sage**: Eine Erzählung darüber, wie etwas entstand. Götter, Wunder und Helden kommen oft vor. Man gab sie lange mündlich weiter, und sie veränderte sich dabei.
 
@@ -65,18 +73,24 @@ Die **Sage** von der Gründung Roms geht so: Zwei Brüder, Romulus und Remus, wu
 >
 > – Titus Livius, Ab urbe condita 1,4,6 (eigene Übersetzung), um 27 v. Chr.
 
+Wie sicher ist, was Livius schreibt? Das Quellenkärtchen hilft beim Prüfen.
+
+Die letzte Zeile fragt nach der Art der Quelle. Ein **Überrest** ist zufällig übrig geblieben. Eine **Tradition** wurde absichtlich aufgeschrieben, damit andere davon erfahren.
+
 Quellenkärtchen: Livius über die Gründung Roms:
 - Frage | Antwort
 - Was? | Ein Geschichtswerk über Rom: „Seit der Gründung der Stadt“.
 - Wer? | Titus Livius, ein römischer Schriftsteller (echt).
 - Wann? | Er schrieb ab etwa 27 v. Chr.
 - Für wen? | Für gebildete Römer, die lesen konnten.
-- Warum? | Er wollte die Taten des römischen Volkes festhalten und zeigen, was Rom groß machte.
-- Überrest oder Tradition? | Tradition (absichtlich geschrieben): Livius erzählt weiter, was man sich erzählte. Er war nicht dabei.
+- Warum? | Er wollte festhalten, was die Römer geleistet hatten, und zeigen, was Rom groß machte.
+- Überrest oder Tradition? | Tradition: Livius hat absichtlich aufgeschrieben, was man sich erzählte. Er war nicht dabei.
 
-Livius lebte rund 700 Jahre nach dem Jahr, das er beschreibt. Für ihn sind die Zwillinge Söhne des Kriegsgottes Mars. Ein Geschichtsbericht dagegen versucht zu sagen, was wirklich geschah, und stützt sich auf Quellen. Archäologen fanden auf dem Palatin, einem Hügel Roms, Reste von Hütten aus dem 8. Jahrhundert v. Chr. Dort lebten also früh Menschen. Für Romulus und Remus gibt es keinen Beleg.
+Livius lebte rund 700 Jahre nach 753 v. Chr. Er konnte also nicht selbst erlebt haben, was er erzählt. Bei ihm sind die Zwillinge sogar Söhne des Kriegsgottes Mars.
 
-Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des Augustus ihre eigene Herkunft sehen wollten.
+Ein Geschichtsbericht versucht dagegen zu sagen, was wirklich geschah, und stützt sich dafür auf Quellen. Auch Funde helfen: Archäologen haben auf dem Palatin, einem Hügel in Rom, Reste von Hütten aus dem 8. Jahrhundert v. Chr. ausgegraben. Dort lebten also schon früh Menschen. Für Romulus und Remus gibt es aber keinen Beleg.
+
+Trotzdem ist das Buch von Livius wertvoll. Es zeigt nämlich, wie die Römer zur Zeit des Augustus, des ersten Kaisers, ihre eigene Herkunft sehen wollten.
 
 ### Übung
 
@@ -92,14 +106,14 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 
 ### Aufgabe livius-dabei
 
-- Aufgabe: Livius erzählt von Romulus und Remus, obwohl er nicht dabei war. Wofür ist sein Bericht für Historiker trotzdem wertvoll?
+- Aufgabe: Livius war nicht dabei, als Rom gegründet wurde. Wofür ist seine Erzählung für Historiker trotzdem wertvoll?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten – Als Tradition sagt er viel über seine eigene Zeit.
-  - ✗ Er gibt Aussagen von Zeugen wieder, die 753 v. Chr. lebten – Livius schrieb rund 700 Jahre später und nennt keine Zeugen seiner Zeit.
+  - ✓ Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten – Eine Tradition sagt viel über die Zeit, in der sie aufgeschrieben wurde.
   - ✗ Er beweist durch Funde, dass Romulus die Stadt gegründet hat – Funde gibt es nur für Hütten auf dem Palatin, nicht für Romulus.
+  - ✗ Er gibt Aussagen von Zeugen wieder, die 753 v. Chr. lebten – Livius schrieb rund 700 Jahre später und nennt keine Zeugen seiner Zeit.
 - Lösung: Er zeigt, wie die Römer um 27 v. Chr. ihre Herkunft sehen wollten
-- Erklärung: Eine Tradition zeigt oft das Selbstbild ihrer Zeit, auch wenn sie als Bericht über die Vergangenheit nicht sicher ist.
+- Erklärung: Eine Tradition zeigt oft, wie sich die Menschen zur Zeit des Schreibers selbst sehen wollten, auch wenn sie über die Vergangenheit nicht sicher berichtet.
 - Link: [../?via=tutor#livius-dabei](../?via=tutor#livius-dabei)
 
 ### Aufgabe sage-aussage
@@ -107,11 +121,11 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 - Aufgabe: Ein Mitschüler sagt: „Romulus hat Rom gegründet, denn Livius schreibt es.“ Was fehlt in dieser Begründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Livius schrieb rund 700 Jahre später und war nicht dabei – Ohne Zeitgenossen und Funde ist die Sage kein sicherer Beleg.
-  - ✗ Livius schrieb auf Griechisch, und das galt in Rom nicht – Livius schrieb auf Latein, der Sprache Roms.
-  - ✗ Livius war Archäologe und hatte noch nichts ausgegraben – Livius war Schriftsteller. Archäologie gab es damals nicht.
+  - ✗ Livius schrieb auf Griechisch und war in Rom wenig bekannt – Livius schrieb auf Latein, der Sprache Roms.
+  - ✓ Livius schrieb rund 700 Jahre später und war nicht dabei – Weil niemand aus der Zeit davon berichtet und Funde fehlen, ist die Sage kein sicherer Beleg.
+  - ✗ Livius erzählt von der Wölfin, aber kaum etwas über Romulus – Livius erzählt auch von Romulus. Daran fehlt es nicht.
 - Lösung: Livius schrieb rund 700 Jahre später und war nicht dabei
-- Erklärung: Wer eine Aussage belegen will, fragt, wann und warum die Quelle entstand.
+- Erklärung: Wer eine Aussage belegen will, muss fragen, wann und warum die Quelle entstand.
 - Link: [../?via=tutor#sage-aussage](../?via=tutor#sage-aussage)
 
 ### Aufgabe livius-abstand
@@ -122,7 +136,7 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 - Erklärung: 753 − 27 = 726. Bei Jahren vor Christus ist das Spätere die kleinere Zahl.
 - Tipp der App: Beide Zahlen sind vor Christus. Das Spätere hat die kleinere Zahl.
 - Typische Fehler und was die App sagt:
-  - 780: Das ist die Summe. Beide Jahre liegen vor Christus, also rechne den Unterschied.
+  - 780: Das ist die Summe. Beide Jahre liegen vor Christus, deshalb rechnest du den Unterschied aus.
 - Link: [../?via=tutor#livius-abstand](../?via=tutor#livius-abstand)
 
 ### Aufgabe sage-reihenfolge
@@ -130,18 +144,18 @@ Das Buch von Livius ist trotzdem wertvoll: Es zeigt, wie die Römer zur Zeit des
 - Aufgabe: Bringe die Sage in die Reihenfolge, in der sie erzählt wird. Das Erste steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Zwillinge werden am Tiber ausgesetzt., 2. Eine Wölfin säugt sie., 3. Ein Hirte zieht die Jungen auf., 4. Romulus erschlägt Remus., 5. Romulus wird der erste König von Rom.
-- Erklärung: Die Sage folgt dem Leben der Brüder. Erst am Ende steht die Stadt: Sie soll 753 v. Chr. entstanden sein.
+- Erklärung: Die Sage folgt dem Leben der Brüder. Erst am Ende steht die Stadt mit ihrem König: Sie soll 753 v. Chr. entstanden sein.
 - Link: [../?via=tutor#sage-reihenfolge](../?via=tutor#sage-reihenfolge)
 
 ### Aufgabe sage-zweifel
 
-- Aufgabe: Welche Überlegungen zeigen, dass die Gründungssage kein sicherer Geschichtsbericht ist? Wähle alle passenden Antworten.
+- Aufgabe: Warum ist die Gründungssage kein sicherer Geschichtsbericht? Wähle alle passenden Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Livius schrieb rund 700 Jahre nach 753 v. Chr. – Er war nicht dabei und kannte nur, was man erzählte.
-  - ✓ Livius wollte zeigen, was Rom groß gemacht hat. – Wer so schreibt, wählt aus und deutet.
   - ✓ Livius erzählt weiter, was man sich erzählte. – Das ist Tradition, kein Überrest.
-  - ✗ Auf dem Palatin fand man Hütten, also stimmt die Sage. – Die Hütten zeigen nur, dass dort früh Menschen lebten. Für Zwillinge und Wölfin gibt es keinen Beleg.
-- Lösung: Livius schrieb rund 700 Jahre nach 753 v. Chr.; Livius wollte zeigen, was Rom groß gemacht hat.; Livius erzählt weiter, was man sich erzählte.
-- Erklärung: Der große Zeitabstand und die Absicht des Schreibers sind Warnzeichen. Funde belegen nur, was sie selbst zeigen.
+  - ✗ Auf dem Palatin fand man keine Spuren früher Menschen. – Man fand dort Reste von Hütten. Für Zwillinge und Wölfin sind sie aber kein Beleg.
+  - ✓ Livius schrieb rund 700 Jahre nach 753 v. Chr. – Er war nicht dabei und kannte nur, was man sich erzählte.
+  - ✓ Livius wollte zeigen, was Rom groß gemacht hat. – Wer so ein Ziel hat, wählt aus und deutet.
+- Lösung: Livius erzählt weiter, was man sich erzählte.; Livius schrieb rund 700 Jahre nach 753 v. Chr.; Livius wollte zeigen, was Rom groß gemacht hat.
+- Erklärung: Der große Zeitabstand und das Ziel des Schreibers mahnen zur Vorsicht. Funde belegen nur, was sie selbst zeigen.
 - Link: [../?via=tutor#sage-zweifel](../?via=tutor#sage-zweifel)

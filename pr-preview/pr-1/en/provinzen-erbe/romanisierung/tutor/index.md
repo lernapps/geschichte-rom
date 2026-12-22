@@ -45,35 +45,47 @@ Explain how the Romans shaped life in the provinces, including in present-day Ge
 
 **Key question: How did Rome change the lands it ruled, and what remained of it?**
 
-The timeline shows the imperial age in which this chapter is set.
+When is this chapter set? The timeline shows it: in the imperial age. This is the name of the time when emperors ruled the Roman Empire. It began in 27 BC with Augustus. In the west it ended in AD 476.
 
-Interactive: Timeline of ancient times: the Roman imperial age runs from AD 14 to 476 in this chapter. Marked are the greatest extent of the empire in 117, Christianity as state religion in 380 and the end of the Western Roman Empire in 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
+Interactive: Timeline of ancient times: the Roman imperial age runs from 27 BC to AD 476. Three events are marked: in AD 117 the empire was at its largest. In 380 Christianity became the state religion, that is, the official religion of the empire. In 476 the Western Roman Empire ended. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
 
 ### Marcus on the border
 
-**On the Rhine, about the year 100.** About 160 years after Gaius lives his descendant Marcus Marcius (invented). He is an officer and is to serve in the province of Upper Germany. He is amazed: in Cologne and Trier there are streets, market places and baths as in Rome.
+**On the Rhine, about the year AD 100.** About 160 years after Gaius lives his descendant Marcus Marcius (invented). He is an officer and is to serve in the province of Upper Germany. A **province** is a conquered area outside Italy that Rome governs. Marcus is amazed: Cologne and Trier are far from Rome. Yet there are streets, market places and baths as in Rome.
 
 ### Becoming Roman
 
-**Romanisation** means: the people in the provinces took over much that was Roman. The Romans built roads, towns and forts. They brought the Latin language, Roman law and coined money. Roman traders brought wine and oil. Whoever had served long as a soldier often received citizenship. From 212 almost all free people in the empire were Roman citizens. The local people mixed Roman things with their own.
+**Romanisation** means: the people in the provinces took over many things from the Romans. They did not give up everything of their own, but mixed the two.
+
+**What the Romans brought:** Rome wanted to rule the conquered lands. So it built roads and forts, that is, fortified camps for soldiers. The Romans also founded towns, for example Cologne, Trier and Augsburg. They brought their language Latin, their law and their coins. Traders wanted to earn money and brought wine and oil.
+
+**Why people joined in:** Whoever knew Latin got on more easily with officials and traders. Some also wanted to live as respected as the Romans. Many wished for **citizenship**: with it you were a Roman citizen and had more rights. Whoever had served long as a soldier often received it. From AD 212 almost all free people in the empire were Roman citizens.
+
+What can still be seen of the Roman towns today?
 
 Picture: Photo of a large dark city gate of stone blocks with two towers and several floors with round arches. Caption: The Porta Nigra in Trier, a Roman city gate from about 170. Roman buildings like this still stand in Germany today.
+
+How far did the Roman Empire reach, and where were Cologne and Trier? The map shows two points in time. Cologne lies on the Rhine. Trier lies south-west of Cologne on the Moselle. Around AD 14 the Rhine and the Danube were the border in the north. The limes was built later east of the Rhine, between the Rhine and the Danube.
 
 Interactive: Map of the Roman Empire in two stages. 14: The empire surrounds the Mediterranean up to the Rhine and the Danube. 117: also Britain, Dacia, Arabia, Mauretania and the land east of the Rhine.
 
 - **Romanisation**: People in conquered areas take over Roman language, buildings, law and way of life.
 
+Did everyone think the new way of life was good? The Roman historian Tacitus writes about how the people in Britain came to live like Romans.
+
 > Gradually they were drawn to the charms of vice: colonnades, baths and lavish dinners. The inexperienced called this education, when it was really part of their slavery.
 >
 > – Tacitus, Agricola 21 (own translation, about Britain), about 98
 
+What does Tacitus mean? A “vice” is a bad habit. “Colonnades” are covered walks with columns. “Lavish dinners” are large meals with guests. “Slavery” here means not being free. With “they” Tacitus means the Britons, the people of Britain.
+
 Source card: Tacitus on Britain:
 - Question | Answer
-- What? | A passage from a life of Agricola, governor of Britain
+- What? | A passage from a life of Agricola. Agricola was governor of Britain, that is, he ran the province for Rome.
 - Who? | Tacitus, a Roman historian (real), son-in-law of Agricola
 - When? | about 98
 - For whom? | For Roman readers
-- Why? | He praises Agricola but also criticises Roman rule.
+- Why? | He wants to praise Agricola. In doing so he also criticises Roman rule.
 - Remains (unintentional) or tradition (intentional)? | Intentional: written on purpose. We hear only the Roman here, not the Britons.
 
 ### Practice
@@ -88,34 +100,34 @@ Source card: Tacitus on Britain:
 
 ### Exercise romanisierung-zeichen
 
-- Task: Match each Roman means to its effect in the provinces.
+- Task: What did the Romans bring to the provinces, and what effect did it have there? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Roads – linked the provinces for army and trade; Latin – became the common language of administration and trade; Citizenship – made people from the provinces into Romans; Baths – brought Roman bathing culture to the towns
-- Explanation: Together all this made the empire a space with similar rules, words and buildings.
+- Solution: Roads – linked the provinces so that army and traders could travel; Latin – became the common language of administration and trade; Citizenship – put people from the provinces on a level with Romans; Thermae (bath houses) – gave townspeople a place to wash and to meet
+- Explanation: As a result, rules, words and buildings soon became similar all over the empire.
 - Link: [../?via=tutor#romanisierung-zeichen](../?via=tutor#romanisierung-zeichen)
 
 ### Exercise tacitus-sicht
 
-- Task: How does Tacitus judge that the Britons took over baths and dinners?
+- Task: The Britons took over baths and dinners from the Romans. What does Tacitus think of this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He says the Britons took it for education, but it belonged to their subjection – Tacitus sees the other side of romanisation.
-  - ✗ He praises that the Britons were at last civilised by baths and dinners – On the contrary, he mocks the “education”.
-  - ✗ He writes that the Britons fought and refused everything Roman from the start – He writes that they took it over gradually.
-- Solution: He says the Britons took it for education, but it belonged to their subjection
-- Explanation: Romanisation had two sides: new things for the local people, but also subjection.
+  - ✓ He thinks the new way of life made the Britons less free – He calls the new way of life part of their slavery.
+  - ✗ He thinks the new way of life made the Britons better educated – The inexperienced called it “education”, Tacitus writes. He sees it differently.
+  - ✗ He thinks the new way of life made the Britons more warlike – This passage says nothing about fighting.
+- Solution: He thinks the new way of life made the Britons less free
+- Explanation: Romanisation had two sides: it brought people new things. But it also helped Rome to rule over them.
 - Link: [../?via=tutor#tacitus-sicht](../?via=tutor#tacitus-sicht)
 
 ### Exercise alle-roemer
 
-- Task: A young man from Gaul wants to become a Roman citizen. Which way was usual then?
+- Task: A young man from Gaul wants to become a Roman citizen. Which way did many take then?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He served many years in the Roman army and often received citizenship afterwards – Citizenship came step by step, often through army service.
-  - ✗ He received it at once, because Rome had conquered his land – Conquest did not make anyone a citizen automatically.
-  - ✗ He moved to Rome and bought a high state office there – Offices were not the usual way to citizenship.
-- Solution: He served many years in the Roman army and often received citizenship afterwards
-- Explanation: Only from 212 did almost all free people in the empire have citizenship. Before, it came step by step.
+  - ✗ He trades for many years in wine and oil from Italy – Trade brought money but was not the usual way to citizenship.
+  - ✓ He serves for many years as a soldier in the Roman army – In this way Rome rewarded long service in the army.
+  - ✗ He learns Latin and lives like the people in the city of Rome – Latin helped in daily life but did not make anyone a citizen.
+- Solution: He serves for many years as a soldier in the Roman army
+- Explanation: Only from 212 did almost all free people in the empire have citizenship. Before that, more and more people gradually received it.
 - Link: [../?via=tutor#alle-roemer](../?via=tutor#alle-roemer)
 
 ### Exercise roemische-staedte
@@ -123,10 +135,10 @@ Source card: Tacitus on Britain:
 - Task: Which of today's cities in Germany go back to Roman foundations? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Cologne – The Romans called Cologne Colonia.
-  - ✓ Trier – Trier was a Roman city on the river Moselle.
   - ✓ Augsburg – Augsburg began as a Roman camp.
-  - ✗ Berlin – Berlin arose much later, in the Middle Ages.
-- Solution: Cologne; Trier; Augsburg
-- Explanation: Many cities on the Rhine and the Danube were Roman. Berlin lay far outside the empire.
+  - ✓ Trier – Trier was a Roman city on the river Moselle.
+  - ✗ Hamburg – Hamburg arose much later, in the Middle Ages.
+  - ✓ Cologne – The Romans called Cologne Colonia.
+- Solution: Augsburg; Trier; Cologne
+- Explanation: The Romans founded many cities on the Rhine and the Danube. Hamburg lay far outside their empire.
 - Link: [../?via=tutor#roemische-staedte](../?via=tutor#roemische-staedte)

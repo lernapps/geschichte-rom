@@ -43,7 +43,7 @@ Show traces of Greek and Roman antiquity in our culture, for example in language
 
 ### Traces around you
 
-Marcus Marcius (invented) has no idea that his world will leave traces. You may know some already: words, names, buildings. In this part you look for traces of antiquity in your own everyday life.
+Marcus Marcius (invented) has no idea that his world will leave traces. You may know some of them already: words, names, buildings. Here the question is which traces of antiquity you find in your everyday life. Antiquity is the time of the ancient Greeks and Romans.
 
 **Remember: Task: go looking for traces**
 
@@ -51,7 +51,19 @@ Look in your town or village for three traces of the Romans. Look at place names
 
 ### What the Greeks and Romans left us
 
-**Language:** Many words come from Latin: street (strata), wall (murus), window (fenestra), emperor (German Kaiser, from Caesar). **Places:** Cologne (Colonia), Trier, Augsburg and Regensburg were Roman cities. **Buildings:** Roman roads, bridges, baths and aqueducts have shaped many cities. **Law:** Roman law, written down and ordered, still works on in many of today's laws. **Politics:** Terms like republic and senate come from Rome. Democracy, in which citizens decide themselves, you know from Athens. **Calendar:** The months July and August are named after Caesar and Augustus.
+What of the Greeks and Romans is still part of our lives today?
+
+**Language:** Many words come from Latin, the language of the Romans. German words show this well: Straße (strata, street), Mauer (murus, wall), Fenster (fenestra, window) and Kaiser (from Caesar, emperor).
+
+**Places:** Cologne (Colonia), Trier, Augsburg and Regensburg were Roman cities.
+
+**Buildings:** The Romans built roads, bridges, baths and aqueducts. These structures have shaped many cities.
+
+**Law:** The Romans wrote down their law and put it in order. That is why people could read it later. Many of today's laws build on it.
+
+**Politics:** The words republic (a state without a king) and senate come from Rome. The senate, the council of the republic, had great influence there. Democracy, in which the citizens decide themselves, comes from Athens in Greece.
+
+**Calendar:** The months July and August are named after Caesar and Augustus.
 
 ### Practice
 
@@ -65,7 +77,7 @@ Look in your town or village for three traces of the Romans. Look at place names
 
 ### My answer to the key question
 
-The **key question** was: **How did Rome change the lands it ruled, and what remained of it?** Marcus's world came to an end: the Western empire fell apart in 476. But its traces remain.
+The **key question** was: **How did Rome change the lands it ruled, and what remained of it?** Marcus's world came to an end: in AD 476 the western part of the empire fell apart. Still, many traces have remained.
 
 - Exercise `urteil-erbe-belege` (below)
 
@@ -76,7 +88,7 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Task: Match each German word to the Latin word it comes from.
 - Answer format: match each item on the left with one on the right
 - Solution: Straße (street) – strata; Mauer (wall) – murus; Fenster (window) – fenestra; Kaiser (emperor) – Caesar
-- Explanation: The Romans brought these words with buildings and rule to the Germanic peoples.
+- Explanation: The Germanic peoples, neighbours of the Romans, saw houses with stone walls and windows and paved roads there. With these things they took over the words. “Kaiser” comes from the name Caesar, which the Roman rulers carried as a title.
 - Link: [../?via=tutor#erbe-woerter](../?via=tutor#erbe-woerter)
 
 ### Exercise erbe-ort
@@ -84,11 +96,11 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Task: The Latin word “colonia” meant “settlement of Roman citizens”. Which present-day place name goes back to it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Mainz – The Romans called Mainz Mogontiacum.
   - ✓ Cologne – The Romans called Cologne Colonia.
-  - ✗ Kiel – Kiel lies far north of the limes and has another origin.
-  - ✗ Karlsruhe – Karlsruhe was newly founded in 1715 and named after Margrave Karl Wilhelm.
+  - ✗ Koblenz – Koblenz comes from the Latin word for “confluence”: the Moselle joins the Rhine there.
 - Solution: Cologne
-- Explanation: Places on the Rhine and the Danube were Roman. Their names often still sound Latin.
+- Explanation: Many places on the Rhine and the Danube were Roman. Some names still contain the Latin word.
 - Link: [../?via=tutor#erbe-ort](../?via=tutor#erbe-ort)
 
 ### Exercise erbe-gebiete
@@ -97,11 +109,11 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Words like street and wall – They come from Latin.
+  - ✗ The idea of democracy – This idea does not come from Rome. In Rome the senate, the council of the republic, and the consuls, the highest officials, had great influence.
   - ✓ The month names July and August – They recall Caesar and Augustus.
   - ✓ Ideas of Roman law – They live on in many laws.
-  - ✗ Democracy as rule by the citizens – The idea comes from Athens. Rome was a republic with senate and consuls.
 - Solution: Words like street and wall; The month names July and August; Ideas of Roman law
-- Explanation: The Romans' legacy is in language, names, law and buildings.
+- Explanation: The Romans' legacy, that is, what they left to us, is in language, names, law and buildings.
 - Link: [../?via=tutor#erbe-gebiete](../?via=tutor#erbe-gebiete)
 
 ### Exercise erbe-demokratie
@@ -109,24 +121,24 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Task: Where does the idea come from that citizens decide themselves in an assembly?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ From Egypt, where officials advised the pharaoh on questions – The pharaoh ruled as one person. Egypt was a monarchy, that is, it had a single ruler.
+  - ✗ From Rome, where the senators debated in their assembly – In the senate, the council of the republic, sat not the citizens themselves but selected men.
   - ✓ From Athens, where the citizens voted in the assembly – The word democracy comes from there too.
-  - ✗ From Rome, where the plebeians replaced the senate – The senate remained in Rome. Rome was a republic with senate and consuls.
-  - ✗ From Egypt, where the pharaoh asked the people for advice – The pharaoh ruled as one person. Egypt was a monarchy.
 - Solution: From Athens, where the citizens voted in the assembly
-- Explanation: Democracy comes from Athens. From Rome we have terms like republic and senate and much law.
+- Explanation: Democracy comes from Athens. From Rome we have words like republic and senate and many rules of law.
 - Link: [../?via=tutor#erbe-demokratie](../?via=tutor#erbe-demokratie)
 
 ### Exercise urteil-erbe-belege
 
-- Task: Which pieces of evidence support your answer? Choose all that fit.
+- Task: Which pieces of evidence help you to answer the key question? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Roman cities like Cologne and Trier still exist. – That shows lasting traces.
-  - ✓ Latin became the language of administration and many words stayed. – So Rome changed language.
-  - ✓ Tacitus saw subjection in Roman education as well. – The change had two sides.
-  - ✗ With the end of the Western empire in 476 everything Roman vanished. – Words, places and law lasted.
-- Solution: Roman cities like Cologne and Trier still exist.; Latin became the language of administration and many words stayed.; Tacitus saw subjection in Roman education as well.
-- Explanation: Evidence shows change and duration.
+  - ✓ Many of our words come from the language of the Romans. – That shows what Rome changed in language.
+  - ✓ Roman cities like Cologne and Trier still exist today. – That shows lasting traces.
+  - ✗ The idea of democracy comes from the city of Athens. – The sentence is true but says nothing about Rome.
+  - ✓ Tacitus saw subjection in the new way of life. – The change had two sides.
+- Solution: Many of our words come from the language of the Romans.; Roman cities like Cologne and Trier still exist today.; Tacitus saw subjection in the new way of life.
+- Explanation: Good evidence shows what Rome changed and which of it lasted.
 - Link: [../?via=tutor#urteil-erbe-belege](../?via=tutor#urteil-erbe-belege)
 
 ### Exercise urteil-erbe
@@ -134,9 +146,9 @@ The **key question** was: **How did Rome change the lands it ruled, and what rem
 - Task: Which judgement fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Rome changed language, cities and law in the provinces but also brought subjection. Much of it remains today. – It names effect, other side and lasting result.
-  - ✗ Rome changed the provinces only to their advantage, because all people there were treated equally and benefited. – That overlooks the subjection that Tacitus describes.
-  - ✗ Rome changed only how cities looked; language and law stayed as before in the provinces. – Latin and Roman law shaped the provinces.
-- Solution: Rome changed language, cities and law in the provinces but also brought subjection. Much of it remains today.
-- Explanation: A good judgement shows what Rome changed, who it affected and what remains. How the empire fell and what came of it you learn in other explainers.
+  - ✓ Rome brought new things and at the same time ruled over people. Much of it still has an effect today. – It names the change, the rule and what remained.
+  - ✗ Rome brought new things and at the same time ruled over people. Little of it can be seen today. – Think of words, city names and laws.
+  - ✗ Rome brought new things and so made people freer. Much of it still has an effect today. – Compare this with what Tacitus describes.
+- Solution: Rome brought new things and at the same time ruled over people. Much of it still has an effect today.
+- Explanation: A good judgement shows what Rome changed, who it affected and what remains. How the empire fell and what came of it you learn in other learning apps.
 - Link: [../?via=tutor#urteil-erbe](../?via=tutor#urteil-erbe)

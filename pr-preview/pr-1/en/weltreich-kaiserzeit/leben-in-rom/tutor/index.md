@@ -43,32 +43,38 @@ Describe daily life in the big city of Rome: housing, baths, forum and bread and
 
 ### A walk through the city
 
-**Rome, in the year 10 BC.** Philon (invented) has been set free. Today he leads the boy next door through the city. Estimates say: about a million people live here. On the **forum**, the square in the centre, stand temples, courts and market stalls. But most people live very differently from Gaius.
+**Rome, in the year 10 BC.** Philon (invented) is free now: the Marcius family has set him free. Today he leads the boy next door through the city. Estimates say that about a million people live here. On the **forum**, the square in the centre, stand temples, courts and market stalls. But most people live very differently from the Marcius family.
 
 ### Housing, bathing, bread and games
 
-Most Romans rented a flat in an **insula**, a block of flats with several floors. Shops lay on the ground floor. Higher up the rooms became smaller, hotter and cheaper. There was hardly any running water: people fetched it from the fountain. Fire was a great danger. Rich people like Gaius lived in a house of their own with a courtyard.
+**Housing.** The city was full and space was short. So most Romans rented a flat in an **insula**, a block of flats with several floors. Shops lay on the ground floor. Higher up the rooms became smaller, hotter and cheaper. There was hardly any running water, people fetched it from the fountain. Fire was a great danger. Rich people like the Marcius family lived in a house of their own with a courtyard.
 
-In the **baths** (thermae), the public bathhouses, Romans washed, did sport and met friends. Entry was cheap.
+**Bathing.** Because the flats had hardly any baths, Romans went to the **baths** (thermae), the public bathhouses. There they washed, did sport and met friends. Entry was cheap.
 
-The emperor cared for the city: he had grain handed out and gave games: chariot races in the Circus Maximus and later fights in the Colosseum. A poet mocked this.
+**Bread and games.** Many people in Rome were poor. The emperor wanted them to stay content and not turn against him. So he had grain handed out and put on games: chariot races in the Circus Maximus, later also fights in the Colosseum. A poet mocked this.
+
+What did an insula look like inside? The drawing shows it.
 
 Picture: Drawing of a block of flats in cross-section with five floors. At the bottom, at marker 1, are three shops. At marker 2 are the larger flats of the lower floors. At marker 3 are the small rooms right at the top. At marker 4 a fountain stands in front of the house. Caption: Drawing: an insula (block of flats) in cross-section Labels: 1 Shops on the ground floor, 2 larger flats below, 3 small, hot rooms at the top, 4 fountain in the street
 
 - **Insula**: A Roman block of rented flats with several floors. Fires were frequent, and people fetched water at the fountain.
 
+What did the poet Juvenal think of bread and games?
+
 > The people, who once gave out armies, offices and everything, now hold back and wish for only two things: bread and games.
 >
-> – Juvenal, Satire 10, lines 78 to 81 (own translation, in sense), about 110 to 130
+> – Juvenal, Satire 10, lines 78 to 81 (own translation, in sense), about AD 110 to 130
+
+Can we believe everything Juvenal says? Look at what kind of text this is and why he wrote it.
 
 Source card: Juvenal on bread and games:
 - Question | Answer
 - What? | A mocking poem (satire)
 - Who? | Juvenal, a Roman poet (real)
-- When? | about 110 to 130
+- When? | about AD 110 to 130
 - For whom? | For educated readers in Rome
-- Why? | He mocks: the people are content with gifts and no longer want a say. He exaggerates.
-- Remains (unintentional) or tradition (intentional)? | Intentional: written on purpose
+- Why? | He mocks because the people are content with gifts and no longer want a say. In doing so he exaggerates.
+- Remains (unintentional) or tradition (intentional)? | Tradition (intentional): written on purpose for readers
 
 ### Practice
 
@@ -82,18 +88,20 @@ Source card: Juvenal on bread and games:
 
 ### My answer to the key question
 
-The **key question** of this chapter was: **How did the city of Rome become a world empire, and what did that do to the city?** Choose evidence and a judgement.
+The **key question** of this chapter was: **How did the city of Rome become a world empire, and what did that do to the city?** First choose the evidence, the facts that answer the question. Then choose a judgement.
 
 - Exercise `urteil-weltreich-belege` (below)
 
 - Exercise `urteil-weltreich` (below)
 
+- Exercise `land-streit-erklaeren` (below)
+
 ### Exercise insula-teile
 
-- Task: The drawing shows an insula. Match each marker to its meaning.
+- Task: The drawing shows an insula. What is found where? Match each marker to the right thing.
 - Answer format: match each item on the left with one on the right
 - Solution: A – Shops; B – larger flats; C – small, hot rooms; D – water source
-- Explanation: Shops below, better flats in the middle, small rooms at the top. Water was fetched in the street.
+- Explanation: Shops lay at the bottom, larger flats above them and small, hot rooms right at the top. Water was fetched at the fountain in the street.
 - Link: [../?via=tutor#insula-teile](../?via=tutor#insula-teile)
 
 ### Exercise juvenal-brot
@@ -101,11 +109,11 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Task: Juvenal writes that the people wish only for “bread and games”. What does he mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people can be kept quiet with food and entertainment and no longer have a say – That is mockery of the people of the imperial age.
-  - ✗ The people demand bakeries and theatres from the emperor in protest – It is about gifts from above, not about protests.
-  - ✗ The people think food and games more important than any war and praise the emperor – Juvenal mocks. He does not praise.
-- Solution: The people can be kept quiet with food and entertainment and no longer have a say
-- Explanation: The poet exaggerates, but he shows: the emperor bought contentment with grain and games.
+  - ✓ People are content with food and fun and no longer have a say – With this Juvenal mocks the people of the imperial age.
+  - ✗ People are hungry and demand more rights in the state from the emperor – Read again what the people do in the quote.
+  - ✗ The poet praises the emperor for taking good care of the people – Juvenal mocks. He does not praise.
+- Solution: People are content with food and fun and no longer have a say
+- Explanation: The poet exaggerates. Still, he shows something: the emperor gave people grain and games so that they stayed content.
 - Link: [../?via=tutor#juvenal-brot](../?via=tutor#juvenal-brot)
 
 ### Exercise thermen
@@ -114,9 +122,9 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ To wash and bathe – Flats had hardly any baths.
+  - ✗ To fetch drinking water for the household – Water was fetched at the fountain in the street.
   - ✓ To do sport – There were courtyards and rooms for it.
   - ✓ To meet friends and talk – The baths were a meeting place.
-  - ✗ To fetch drinking water for the household – Water was fetched at the fountain in the street.
 - Solution: To wash and bathe; To do sport; To meet friends and talk
 - Explanation: The baths were bathhouse, sports ground and meeting place in one.
 - Link: [../?via=tutor#thermen](../?via=tutor#thermen)
@@ -126,9 +134,9 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Task: Where did most residents of an insula get their water?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ From the fountain in the street – There was hardly any running water in the flats.
   - ✗ From pipes in the stairwell – Water pipes did not lead to the floors.
-  - ✗ From the courtyard as with rich families – Insulae had no courtyard with water of their own.
+  - ✓ From the fountain in the street – There was hardly any running water in the flats.
+  - ✗ From a fountain in their own courtyard – An insula had no courtyard with water of its own.
 - Solution: From the fountain in the street
 - Explanation: Water was fetched in the street. Only the rich had water in their own house.
 - Link: [../?via=tutor#wasser-wohnung](../?via=tutor#wasser-wohnung)
@@ -138,12 +146,12 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Task: Which pieces of evidence fit the key question? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Rich Romans bought land and slaves, small farmers grew poor. – That shows what the conquests set off in Rome.
   - ✓ Rome conquered Carthage, Greece and Gaul. – That is how the empire grew.
-  - ✓ Rich Romans bought land and slaves, farmers grew poor. – That shows what success set off in Rome.
-  - ✓ Professional armies followed their generals, and Augustus became princeps. – The republic became an empire.
-  - ✗ The loot of the conquests benefited all citizens equally. – The rich gained much, poor farmers lost.
-- Solution: Rome conquered Carthage, Greece and Gaul.; Rich Romans bought land and slaves, farmers grew poor.; Professional armies followed their generals, and Augustus became princeps.
-- Explanation: Evidence shows the growth of the empire and its results for the city.
+  - ✗ Thanks to the victories small farmers got bigger farms than before. – The rich gained much, many small farmers lost their land.
+  - ✓ Professional armies followed their generals, and Augustus became princeps. – This is how the republic turned into the imperial age.
+- Solution: Rich Romans bought land and slaves, small farmers grew poor.; Rome conquered Carthage, Greece and Gaul.; Professional armies followed their generals, and Augustus became princeps.
+- Explanation: The key question has two parts. So we need evidence for how the empire grew and for what that did to the city.
 - Link: [../?via=tutor#urteil-weltreich-belege](../?via=tutor#urteil-weltreich-belege)
 
 ### Exercise urteil-weltreich
@@ -151,9 +159,22 @@ The **key question** of this chapter was: **How did the city of Rome become a wo
 - Task: Which judgement fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The conquests made Rome rich and large, and the people in the city gained land, work and peace from them. – Many small farmers and slaves suffered.
+  - ✗ The conquests made Rome larger, but little changed in the city, as politics and army stayed as before. – They changed politics, army and everyday life.
   - ✓ The conquests made Rome rich and large but brought quarrels, civil war and in the end rule by one man. – It names gain and price.
-  - ✗ The conquests were a gain for everyone in Rome, because they brought wealth and peace to every citizen. – Poor farmers and slaves suffered.
-  - ✗ The conquests changed only the borders; in Rome itself politics and army stayed unchanged. – They changed politics, army and everyday life.
 - Solution: The conquests made Rome rich and large but brought quarrels, civil war and in the end rule by one man.
-- Explanation: A good judgement weighs up: what did Rome gain, and what did it cost?
+- Explanation: A good judgement weighs up, which means it looks at both sides: what did Rome gain, and what did it cost?
 - Link: [../?via=tutor#urteil-weltreich](../?via=tutor#urteil-weltreich)
+
+### Exercise land-streit-erklaeren
+
+- Task: Describe in your own words what the situation in Rome was at the time of the Gracchi and what led people to quarrel over the land.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Rich Romans owned huge estates worked by slaves, and many small farmers had lost their land. Source: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P2 (content) The Gracchi wanted to help the poor citizens and give them state land. Source: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P3 (content) Many rich Romans had been using the state land for a long time and wanted to keep it. Source: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P4 (form) I have written whole sentences and given reasons with “because” or “so”.
+- Model answer: Because of the conquests, rich Romans bought more and more land and had slaves work on it. Many small farmers had served in the army for a long time, so their farms had fallen into ruin. They lost their land and lived in Rome as poor people. The Gracchi wanted to help them and give them state land. But many rich Romans had been using this land for a long time and wanted to keep it. So there was a quarrel, and both brothers were killed.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#land-streit-erklaeren](../?via=tutor#land-streit-erklaeren)

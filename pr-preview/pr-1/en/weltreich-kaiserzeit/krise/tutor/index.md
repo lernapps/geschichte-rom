@@ -43,11 +43,13 @@ Explain how the conquests led to conflicts in Rome and threw the republic into c
 
 ### A speech to the people
 
-**Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. His father Gaius Marcius gives him an old speech to read.
+**Rome, in the year 63 BC.** Philon (invented) tells Lucius about his brother. He works as a slave on a huge estate. Once the land belonged to free farmers. Lucius asks how that came about. His father Gaius Marcius gives him an old speech to read. It was given by Tiberius Gracchus, a politician who wanted to help the poor.
 
 > The wild animals in Italy each have a den and a lair. But the men who fight and die for Italy have nothing but air and light. Without a house and without a fixed place they wander about with wife and children.
 >
 > – Plutarch, Tiberius Gracchus 9 (own translation, shortened; speech of Tiberius Gracchus), about AD 100
+
+How exactly do we know the words of this speech? The source card tells us.
 
 Source card: speech of Tiberius Gracchus in Plutarch:
 - Question | Answer
@@ -56,15 +58,27 @@ Source card: speech of Tiberius Gracchus in Plutarch:
 - When? | Speech 133 BC, text about AD 100
 - For whom? | For readers in the Roman Empire
 - Why? | Plutarch wanted to show famous men as models or warnings.
-- Remains (unintentional) or tradition (intentional)? | Intentional (tradition): Plutarch wrote about 230 years later. The words may not be exactly those of the speech.
+- Remains (unintentional) or tradition (intentional)? | Tradition (intentional): Plutarch wrote about 230 years later. The words may not be exactly those of the speech.
 
 ### How victories became conflict
 
-The conquests brought loot and many slaves. Rich Romans bought land and had slaves farm it on huge estates. Small farmers were in the army for a long time. Their farms fell into ruin, they lost them and moved to Rome poor.
+**Land in few hands.** The conquests brought loot and many slaves to Rome. Rich Romans bought more and more land. So huge estates arose on which slaves had to work.
 
-In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state land to poor citizens. He was killed in the quarrel, and later so was his brother Gaius Gracchus. About 107 BC the general (leader of the army) Marius turned the army into a **professional army**: soldiers served for pay and hoped for land from their general. Now they followed him and no longer the state. So generals like Sulla could march on Rome with their soldiers. From 73 to 71 BC the slave Spartacus rose with many slaves. The republic slid into civil wars.
+**Farmers without farms.** Many small farmers (farmers with little land) served in the army for a long time. Because they were away, their farms fell into ruin. In the end they lost their land and moved to the city of Rome as poor people.
 
-- **Professional army**: An army whose soldiers receive pay and serve many years. It often obeys its general.
+**Quarrel over land.** In 133 BC Tiberius Gracchus wanted to help them. He was a **tribune of the people**, an official who was meant to protect ordinary citizens. He wanted to give state land (land that belonged to the state) to poor citizens.
+
+**The opponents.** Many senators were among the rich landowners. (The **senate** was the council of the republic.) They had been using state land for a long time and wanted to keep it. In the quarrel senators and their followers beat Tiberius to death.
+
+**The second brother.** Later his brother Gaius Gracchus carried on. He too wanted to share out land. In addition, poorer citizens in Rome were to get cheap grain. In 121 BC he lost his life in the fight with his opponents. The two brothers together are called **the Gracchi**.
+
+**A new army.** About 107 BC the general (leader of the army) Marius needed more soldiers. So he took in poor men as well and turned the army into a **professional army**. The soldiers served for pay and hoped for land. They expected both from their general. So they followed him more than the state. This is how the general Sulla, an opponent of Marius, could even march on Rome with his soldiers in 88 BC. His opponents had wanted to take the command in a war away from him and give it to Marius.
+
+**Revolt of the slaves.** The slaves suffered too. They wanted to be free. From 73 to 71 BC many of them fought against Rome under the slave Spartacus. In the end the Roman army defeated them. Spartacus fell in battle, and many prisoners were executed on the cross.
+
+**Civil wars.** It was not only slaves who took up arms. Romans also fought each other because powerful men with their armies struggled for power. The republic, the state without a king, could no longer settle its quarrels peacefully. It was in a crisis.
+
+- **Professional army**: An army whose soldiers receive pay and serve many years. It often obeys its general more than the state.
 
 ### Practice
 
@@ -82,8 +96,8 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
 
 - Task: Put the chain of causes in the right order. The earliest cause comes first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Rome conquers many lands., 2. Rich men buy land and have slaves work on it., 3. Small farmers lose their farms and move to the city., 4. Tiberius Gracchus wants to give land to the poor.
-- Explanation: The conquests led to the farmers' hardship, and that led to the struggle over land.
+- Solution: 1. Rome conquers many lands., 2. Rich men buy land and have slaves work on it., 3. Small farmers lose their farms and move to the city., 4. Tiberius Gracchus wants to give land to poor citizens.
+- Explanation: The conquests made the rich richer. Many small farmers, however, fell into hardship, and that is why there was a quarrel over land.
 - Link: [../?via=tutor#krise-kette](../?via=tutor#krise-kette)
 
 ### Exercise krise-personen
@@ -91,7 +105,7 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
 - Task: Match each person or group to their role in the crisis.
 - Answer format: match each item on the left with one on the right
 - Solution: Tiberius Gracchus – wanted to give land to poor citizens; Marius – made the army a professional army; Sulla – marched on Rome with his army; Spartacus – led a revolt of slaves
-- Explanation: All four show that the old order could no longer hold the tensions.
+- Explanation: All four show that the republic could no longer settle its quarrels peacefully.
 - Link: [../?via=tutor#krise-personen](../?via=tutor#krise-personen)
 
 ### Exercise berufsheer-gefahr
@@ -99,11 +113,11 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
 - Task: Why was a professional army dangerous for the republic?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The soldiers followed the general who promised them pay and land, even against the state – Loyalty passed from the state to the general.
-  - ✗ Professional soldiers were less trained than farmers and lost battles – They were well trained. The problem was their loyalty.
-  - ✗ Professional soldiers demanded so much pay that the state went bankrupt – The conquests brought much loot. Money was not the problem.
-- Solution: The soldiers followed the general who promised them pay and land, even against the state
-- Explanation: Whoever paid and provided for soldiers had their loyalty. That weakened the republic.
+  - ✗ Professional soldiers demanded so much pay that the state ran out of money – The conquests brought much loot. Money was not the problem.
+  - ✓ The soldiers followed their general rather than the state, even in a fight against Rome – They hoped for pay and land from the general. So they were loyal to him.
+  - ✗ The soldiers were badly trained and therefore often lost important battles – They were well trained. The problem was their loyalty.
+- Solution: The soldiers followed their general rather than the state, even in a fight against Rome
+- Explanation: Soldiers followed whoever paid them and provided for them. That weakened the republic.
 - Link: [../?via=tutor#berufsheer-gefahr](../?via=tutor#berufsheer-gefahr)
 
 ### Exercise krise-ursachen
@@ -111,22 +125,22 @@ In 133 BC the **tribune of the people** Tiberius Gracchus wanted to give state l
 - Task: What was among the causes of the crisis? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Huge estates farmed by slaves – Free farmers lost their work and land.
   - ✓ Soldiers who followed their general – Civil wars arose from that.
-  - ✓ Quarrel over the sharing of land – The Gracchi and their opponents fought over it.
-  - ✗ A lack of slaves, because Rome hardly fought wars any more – Rome fought many wars, and there were more slaves than ever.
-- Solution: Huge estates farmed by slaves; Soldiers who followed their general; Quarrel over the sharing of land
-- Explanation: The crisis grew from the results of success: wealth, slavery and powerful generals.
+  - ✓ Huge estates on which slaves worked – Small farmers lost their land in the process.
+  - ✗ Lost wars through which Rome had to give up much land – Rome gained much land at that time. The trouble came from the results of the victories.
+  - ✓ Quarrel over the sharing of land – The Gracchi (the brothers Tiberius and Gaius Gracchus) and their opponents fought over it.
+- Solution: Soldiers who followed their general; Huge estates on which slaves worked; Quarrel over the sharing of land
+- Explanation: The crisis arose because Rome had conquered so much. The victories brought wealth for a few, many slaves and powerful generals.
 - Link: [../?via=tutor#krise-ursachen](../?via=tutor#krise-ursachen)
 
 ### Exercise gracchen-ende
 
-- Task: Why did Tiberius and Gaius Gracchus become opponents of many senators?
+- Task: Why did many senators (members of the senate, the council of the republic) become opponents of Tiberius and Gaius Gracchus?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They wanted to give state land to poor citizens, land that rich Romans used – Rich landowners would lose land and power.
-  - ✗ They wanted to abolish the senate and become kings themselves – There is no evidence of plans for kingship. It was about land.
-  - ✗ They demanded that Rome no longer be allowed to wage wars – Their reforms were about land, not about wars.
-- Solution: They wanted to give state land to poor citizens, land that rich Romans used
-- Explanation: The Gracchi attacked the interests of rich landowners. That is why they died in the quarrel.
+  - ✗ The brothers wanted Rome to wage fewer wars against others – Their reforms were about land, not about wars.
+  - ✗ The brothers wanted to abolish the senate and become kings – There is no evidence of plans for kingship. It was about land.
+  - ✓ The brothers wanted to give the poor state land the rich used – Rich landowners would lose land and power.
+- Solution: The brothers wanted to give the poor state land the rich used
+- Explanation: The Gracchi wanted to take from the rich something the rich wanted to keep. So their opponents fought back, and both brothers lost their lives in the quarrel.
 - Link: [../?via=tutor#gracchen-ende](../?via=tutor#gracchen-ende)

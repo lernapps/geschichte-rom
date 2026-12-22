@@ -43,23 +43,43 @@ Den Streit zwischen Patriziern und Plebejern erklären und beschreiben, wie die 
 
 ### Zwei Gruppen in Rom
 
-**Rom, im Jahr 63 v. Chr.** Marcia hört, wie Gäste ihres Vaters über „alte Familien“ reden. Gaius erklärt: „Wir Marcier sind Plebejer. Unsere Vorfahren durften früher kein hohes Amt haben. Heute sitze ich im Senat.“ Wie kam es dazu?
+**Rom, im Jahr 63 v. Chr.** Marcia hört, wie Gäste ihres Vaters über „alte Familien“ reden. Gaius erklärt: „Wir Marcier sind Plebejer, gehören also nicht zum alten Adel. Unsere Vorfahren durften früher kein hohes Amt haben. Heute sitze ich im Senat, dem Rat der Republik.“ Wie kam es dazu?
 
 ### Der Streit um Rechte
 
-Die **Patrizier** waren die alten Adelsfamilien. Lange besetzten nur sie die hohen Ämter und die Priesterämter. Die **Plebejer** waren alle anderen Bürger: Bauern, Handwerker, Händler. Sie mussten im Heer dienen, hatten aber kaum Rechte.
+Die Bürger Roms bildeten zwei Gruppen. Die **Patrizier** waren die alten Adelsfamilien. Lange durften nur sie die hohen Ämter und die Priesterämter besetzen.
 
-Nach der Überlieferung zogen die Plebejer 494 v. Chr. aus der Stadt auf einen Berg und verweigerten ihre Arbeit und den Dienst im Heer. Livius erzählt dazu die Fabel des Menenius Agrippa: Die Glieder des Körpers streikten gegen den Magen, der nur esse. Bald waren sie alle schwach. So zeigte Menenius, dass Reiche und Arme einander brauchen. (Eigene Nacherzählung nach Livius 2,32. Livius schrieb Jahrhunderte später; es ist Tradition.)
+Die **Plebejer** waren alle anderen Bürger, zum Beispiel Bauern, Handwerker und Händler. Sie mussten im Heer für Rom kämpfen, hatten aber kaum Rechte. Deshalb waren viele von ihnen unzufrieden.
 
-Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **Volkstribunen**, die sie schützten und Entscheidungen stoppen konnten (Veto). Um 450 v. Chr. wurden die Gesetze aufgeschrieben, sodass alle sie lesen konnten. 367 v. Chr. durfte ein Konsul Plebejer sein. 287 v. Chr. galten Beschlüsse der Plebejer für alle Bürger.
+Nach der Überlieferung zogen die Plebejer 494 v. Chr. aus der Stadt auf einen Berg. Sie wollten nicht mehr arbeiten und nicht mehr im Heer dienen, bis man auf sie hörte.
 
-- **Patrizier**: Die alten Adelsfamilien Roms. Sie hatten lange alle hohen Ämter.
+Der Senat, der Rat der Republik, schickte deshalb einen Römer zu ihnen, Menenius Agrippa. Er sollte sie zurückholen. Wie er das machte, erzählt der römische Schriftsteller Livius.
 
-- **Plebejer**: Die übrigen Bürger Roms, zum Beispiel Bauern, Handwerker und Händler.
+Menenius erzählte eine **Fabel**, also eine kurze erfundene Geschichte mit einer Lehre: Die Glieder eines Körpers streikten gegen den Magen, weil er nur esse. Bald waren die Glieder selbst schwach. So wollte Menenius zeigen, dass die beiden Gruppen einander brauchen.
 
-- **Volkstribun**: Ein von den Plebejern gewählter Beamter. Er schützte sie und konnte Beschlüsse durch Einspruch (Veto) stoppen.
+Am Ende kehrten die Plebejer zurück. Dafür gaben die Patrizier nach: Die Plebejer durften nun eigene Beamte wählen. (Eigene Nacherzählung nach Livius 2,32–33. Livius schrieb Jahrhunderte später; es ist eine Tradition, also absichtlich für spätere Leser aufgeschrieben.)
 
-**Zwei Sichten (erfunden, nach den Quellen):** **Aulus** (Patrizier): „Seit Generationen führen unsere Familien den Staat. Warum soll sich das ändern?“ **Titus** (Plebejer, Schuhmacher): „Ich kämpfe im Heer für Rom. Dann will ich auch mitbestimmen.“
+Diese neuen Beamten hießen **Volkstribunen**. Sie sollten die Plebejer schützen und konnten Beschlüsse durch ihren Einspruch stoppen. Der Einspruch heißt **Veto**.
+
+Auch später gaben die Patrizier Schritt für Schritt nach, weil sie die Plebejer brauchten, vor allem als Soldaten.
+
+Zuerst ging es um das Recht. Vor allem Patrizier kannten es, und Richter konnten nach Belieben entscheiden. Das nennt man **Willkür**: Menschen werden unfair behandelt, weil sie sich auf keine feste Regel berufen können. Um 450 v. Chr. wurden die Gesetze deshalb aufgeschrieben, sodass man sie lesen konnte.
+
+Seit 367 v. Chr. durfte ein Plebejer Konsul werden, also eines der beiden höchsten Ämter bekommen.
+
+Die Plebejer trafen sich außerdem in einer eigenen Versammlung und fassten dort Beschlüsse. Zuerst galten diese für die Plebejer. Seit 287 v. Chr. galten sie für alle Bürger.
+
+- **Patrizier**: Die alten Adelsfamilien Roms. Lange hatten nur sie die hohen Ämter.
+
+- **Plebejer**: Alle Bürger Roms, die keine Patrizier waren, zum Beispiel Bauern, Handwerker und Händler.
+
+- **Volkstribun**: Ein Beamter, den die Plebejer wählten. Er schützte sie und konnte Beschlüsse durch seinen Einspruch (Veto) stoppen.
+
+Was wollten die beiden Seiten in **Rom, um 494 v. Chr.**? Zwei Männer sagen es (erfunden, nach den Quellen).
+
+**Aulus** (Patrizier): „Seit Generationen führen unsere Familien den Staat, und wir wissen, wie das geht. Unsere Ämter wollen wir nicht teilen.“
+
+**Titus** (Plebejer, Schuhmacher): „Ich riskiere im Heer mein Leben für Rom. Dann will ich auch mitbestimmen und vor Willkür geschützt sein.“
 
 ### Übung
 
@@ -73,18 +93,18 @@ Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **
 
 ### Aufgabe rechte-reihenfolge
 
-- Aufgabe: Bringe die Schritte der Plebejer in die Reihenfolge, in der sie nach der Überlieferung geschahen. Das Früheste steht oben.
+- Aufgabe: Bringe die Ereignisse in die Reihenfolge, in der sie nach der Überlieferung geschahen. Das Früheste steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Plebejer ziehen aus der Stadt auf einen Berg., 2. Die Gesetze werden aufgeschrieben und öffentlich aufgestellt., 3. Ein Plebejer darf Konsul werden., 4. Beschlüsse der Plebejer gelten für alle Bürger.
-- Erklärung: 494 v. Chr. zogen die Plebejer aus. Um 450 v. Chr. wurden die Gesetze aufgeschrieben, 367 v. Chr. wurde das Konsulat geöffnet und 287 v. Chr. galten ihre Beschlüsse für alle.
+- Erklärung: 494 v. Chr. zogen die Plebejer aus der Stadt. Um 450 v. Chr. wurden die Gesetze aufgeschrieben. Seit 367 v. Chr. durfte ein Plebejer Konsul werden, und seit 287 v. Chr. galten ihre Beschlüsse für alle.
 - Link: [../?via=tutor#rechte-reihenfolge](../?via=tutor#rechte-reihenfolge)
 
 ### Aufgabe gruppe-merkmal
 
 - Aufgabe: Ordne zu: Was gehört zu wem?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Patrizier – alte Adelsfamilien, die lange alle hohen Ämter besetzten; Plebejer – die übrigen Bürger, die im Heer dienten, aber kaum Rechte hatten; Volkstribun – schützte die Plebejer und konnte Beschlüsse durch Veto stoppen
-- Erklärung: Der Streit drehte sich darum, wer Ämter besetzen und mitentscheiden durfte.
+- Lösung: Patrizier – alte Adelsfamilien, die lange allein die hohen Ämter besetzten; Plebejer – die übrigen Bürger, die im Heer dienten, aber kaum Rechte hatten; Volkstribun – schützte die Plebejer und konnte Beschlüsse durch Veto stoppen
+- Erklärung: Der Streit drehte sich darum, wer Ämter besetzen und mitbestimmen durfte.
 - Link: [../?via=tutor#gruppe-merkmal](../?via=tutor#gruppe-merkmal)
 
 ### Aufgabe plebejer-druck
@@ -92,11 +112,11 @@ Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **
 - Aufgabe: Wie setzten die Plebejer nach der Überlieferung ihre Forderungen durch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie verweigerten gemeinsam Arbeit und Dienst im Heer – Ohne sie stand Rom still. Das machte Druck auf die Patrizier.
   - ✗ Sie boten den Patriziern Geld, damit diese Ämter abgaben – Die Quellen erzählen von einem Auszug, nicht von Kauf.
-  - ✗ Sie wählten eigene Konsuln und ignorierten den Senat – Zuerst erhielten sie Volkstribune. Das Konsulat kam viel später.
+  - ✓ Sie verweigerten gemeinsam Arbeit und Dienst im Heer – Ohne sie fehlten Rom Arbeiter und Soldaten. Das setzte die Patrizier unter Druck.
+  - ✗ Sie wählten eigene Konsuln und hörten nicht mehr auf den Senat – Zuerst bekamen sie Volkstribunen. Das Konsulat, also das Amt des Konsuls, kam viel später.
 - Lösung: Sie verweigerten gemeinsam Arbeit und Dienst im Heer
-- Erklärung: Die Plebejer waren für Rom wichtig, besonders als Soldaten. Darum konnten sie mit ihrem Streik etwas erreichen.
+- Erklärung: Rom brauchte die Plebejer, besonders als Soldaten. Darum konnten sie mit ihrem Streik etwas erreichen.
 - Link: [../?via=tutor#plebejer-druck](../?via=tutor#plebejer-druck)
 
 ### Aufgabe plebejer-rechte
@@ -104,10 +124,10 @@ Mit solchen Aktionen erreichten die Plebejer nach und nach mehr: Sie wählten **
 - Aufgabe: Welche dieser Rechte erkämpften die Plebejer? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eigene Volkstribunen mit Veto – Sie schützten die Plebejer und stoppten Beschlüsse.
-  - ✓ Aufgeschriebene Gesetze für alle – So konnten Richter das Recht nicht mehr nach Belieben beugen.
-  - ✓ Zugang zum Amt des Konsuls – Später durfte ein Konsul Plebejer sein.
+  - ✓ Aufgeschriebene Gesetze, die man lesen konnte – Weil jeder nachlesen konnte, was galt, konnten Richter das Recht nicht mehr so leicht verdrehen.
   - ✗ Das Recht, den Senat aufzulösen – Der Senat blieb bestehen. Die Plebejer gewannen Schutz und Ämter, nicht seine Auflösung.
-- Lösung: Eigene Volkstribunen mit Veto; Aufgeschriebene Gesetze für alle; Zugang zum Amt des Konsuls
-- Erklärung: Die Plebejer gewannen Schutz, Rechtssicherheit und Zugang zu Ämtern.
+  - ✓ Eigene Volkstribunen mit Veto – Sie schützten die Plebejer und stoppten Beschlüsse.
+  - ✓ Zugang zum Amt des Konsuls – Später durfte ein Konsul Plebejer sein.
+- Lösung: Aufgeschriebene Gesetze, die man lesen konnte; Eigene Volkstribunen mit Veto; Zugang zum Amt des Konsuls
+- Erklärung: Die Plebejer gewannen Schutz, Gesetze, die alle kennen konnten, und Zugang zu Ämtern.
 - Link: [../?via=tutor#plebejer-rechte](../?via=tutor#plebejer-rechte)

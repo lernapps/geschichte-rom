@@ -39,15 +39,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/quelle-und-darstellung/, https://lernapps.net/apps/map/geschichte/c/monarchie/, https://lernapps.net/apps/map/geschichte/c/attische-demokratie/
 
-Kurze Wiederholung zu Quellen, Monarchie und Demokratie in Athen.
+Kurze Wiederholung: Quellen, Monarchie und Demokratie in Athen.
 
 ### Kannst du das schon?
 
-**Quelle und Darstellung:** Ich kann eine Quelle von einer Darstellung unterscheiden, zum Beispiel einen Brief aus der Zeit von einem Text im Schulbuch. Eine Quelle stammt aus der Zeit selbst. Eine Darstellung erzählt später davon.
+**Quelle und Darstellung:** Ich kann eine Quelle von einer Darstellung unterscheiden. Eine Quelle stammt aus der Zeit selbst, zum Beispiel ein Brief von damals. Eine Darstellung erzählt erst später von dieser Zeit, zum Beispiel ein Text im Schulbuch.
 
-**Monarchie:** Ich kann am Beispiel des Pharaos erklären, was eine Monarchie ist und wie ein Herrscher seine Macht begründen kann. Ein Einzelner herrscht, oft bis zum Tod.
+**Monarchie:** Ich kann am Beispiel des Pharaos erklären, was eine Monarchie ist: Ein Einzelner herrscht, oft bis zu seinem Tod. Ich kann auch erklären, wie ein Herrscher seine Macht begründen kann.
 
-**Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte, zum Beispiel mit Volksversammlung, Rat und Scherbengericht. Dort stimmten die Bürger selbst ab. Frauen, Fremde und Sklaven durften nicht mitbestimmen.
+**Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte. Dazu gehören die Volksversammlung, der Rat und das Scherbengericht, mit dem die Bürger einen Mann aus der Stadt schicken konnten. In Athen stimmten die Bürger selbst ab. Frauen, Fremde und Sklaven durften aber nicht mitbestimmen.
 
 Kurztest: Ein Brief, den ein Pharao selbst diktierte, ist für uns …
 - eine Quelle. ✓: Er stammt aus der Zeit selbst.

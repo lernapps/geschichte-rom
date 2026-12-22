@@ -39,36 +39,42 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Alltag im antiken Rom“
 
-Das Alltagsleben in der Großstadt Rom beschreiben: Wohnen, Thermen, Forum und Brot und Spiele.
+Den Alltag in der Großstadt Rom beschreiben: Wohnen, Thermen, Forum sowie Brot und Spiele.
 
 ### Ein Gang durch die Stadt
 
-**Rom, im Jahr 10 v. Chr.** Philon (erfunden) wurde freigelassen. Heute führt er den Nachbarjungen durch die Stadt. Schätzungen sagen: Rund eine Million Menschen leben hier. Auf dem **Forum**, dem Platz im Zentrum, stehen Tempel, Gerichte und Marktstände. Die meisten wohnen aber ganz anders als Gaius.
+**Rom, im Jahr 10 v. Chr.** Philon (erfunden) ist jetzt frei: die Familie Marcius hat ihn freigelassen. Heute führt er den Nachbarjungen durch die Stadt. Schätzungen sagen, dass hier rund eine Million Menschen leben. Auf dem **Forum**, dem Platz im Zentrum, stehen Tempel, Gerichte und Marktstände. Die meisten Menschen wohnen aber ganz anders als die Familie Marcius.
 
 ### Wohnen, Baden, Brot und Spiele
 
-Die meisten Römer mieteten eine Wohnung in einer **Insula**, einem Mietshaus mit mehreren Stockwerken. Unten lagen Läden. Oben wurden die Zimmer kleiner, heißer und billiger. Es gab kaum fließendes Wasser: Man holte es am Brunnen. Feuer war eine große Gefahr. Reiche wie Gaius wohnten in einem eigenen Haus mit Hof.
+**Wohnen.** Die Stadt war voll und der Platz knapp. Deshalb mieteten die meisten Römer eine Wohnung in einer **Insula**, einem Mietshaus mit mehreren Stockwerken. Unten lagen Läden. Nach oben wurden die Zimmer kleiner, heißer und billiger. Fließendes Wasser gab es kaum, man holte es am Brunnen. Feuer war eine große Gefahr. Reiche wie die Familie Marcius wohnten in einem eigenen Haus mit Hof.
 
-In den **Thermen**, den öffentlichen Bädern, wuschen sich die Römer, trieben Sport und trafen Freunde. Der Eintritt war billig.
+**Baden.** Weil die Wohnungen kaum Bäder hatten, gingen die Römer in die **Thermen**, die öffentlichen Bäder. Dort wuschen sie sich, trieben Sport und trafen Freunde. Der Eintritt war billig.
 
-Der Kaiser sorgte für die Stadt: Er ließ Getreide verteilen und gab Spiele: Wagenrennen im Circus Maximus und später Kämpfe im Kolosseum. Ein Dichter spottete darüber.
+**Brot und Spiele.** Viele Menschen in Rom waren arm. Der Kaiser wollte, dass sie zufrieden blieben und sich nicht gegen ihn wandten. Deshalb ließ er Getreide verteilen und veranstaltete Spiele: Wagenrennen im Circus Maximus, später auch Kämpfe im Kolosseum. Ein Dichter spottete darüber.
+
+Wie sah eine Insula innen aus? Das zeigt die Zeichnung.
 
 Bild: Zeichnung eines Mietshauses im Querschnitt mit fünf Stockwerken. Unten, bei Marke 1, liegen drei Läden. Bei Marke 2 liegen die größeren Wohnungen der unteren Stockwerke. Bei Marke 3 liegen die kleinen Zimmer ganz oben. Bei Marke 4 steht ein Brunnen vor dem Haus. Bildunterschrift: Zeichnung: Eine Insula (Mietshaus) im Querschnitt Beschriftungen: 1 Läden im Erdgeschoss, 2 größere Wohnungen unten, 3 kleine, heiße Zimmer oben, 4 Brunnen auf der Straße
 
 - **Insula**: Ein römisches Mietshaus mit mehreren Stockwerken. Es gab oft Feuer, und Wasser holte man am Brunnen.
 
+Was hielt der Dichter Juvenal von Brot und Spielen?
+
 > Das Volk, das einst Heere, Ämter und alles vergab, hält sich jetzt zurück und wünscht sich nur noch zwei Dinge: Brot und Spiele.
 >
-> – Juvenal, Satire 10, Verse 78 bis 81 (eigene Übersetzung, sinngemäß), um 110 bis 130
+> – Juvenal, Satire 10, Verse 78 bis 81 (eigene Übersetzung, sinngemäß), um 110 bis 130 n. Chr.
+
+Darf man Juvenal alles glauben? Schau, was für ein Text das ist und wozu er ihn schrieb.
 
 Quellenkärtchen: Juvenal über Brot und Spiele:
 - Frage | Antwort
 - Was? | Eine Spottschrift (Satire) in Versen
 - Wer? | Juvenal, ein römischer Dichter (echt)
-- Wann? | um 110 bis 130
+- Wann? | um 110 bis 130 n. Chr.
 - Für wen? | Für gebildete Leser in Rom
-- Warum? | Er spottet: Das Volk gibt sich mit Geschenken zufrieden und will nicht mehr mitbestimmen. Er übertreibt.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben
+- Warum? | Er spottet, weil das Volk sich mit Geschenken zufriedengibt und nicht mehr mitbestimmen will. Dabei übertreibt er.
+- Überrest oder Tradition? | Tradition: absichtlich für Leser geschrieben
 
 ### Übung
 
@@ -82,18 +88,20 @@ Quellenkärtchen: Juvenal über Brot und Spiele:
 
 ### Meine Antwort auf die Leitfrage
 
-Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?** Wähle Belege und ein Urteil.
+Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltreich, und was machte das mit der Stadt?** Wähle zuerst die Belege aus, also die Tatsachen, die die Frage beantworten. Wähle danach ein Urteil.
 
 - Aufgabe `urteil-weltreich-belege` (unten)
 
 - Aufgabe `urteil-weltreich` (unten)
 
+- Aufgabe `land-streit-erklaeren` (unten)
+
 ### Aufgabe insula-teile
 
-- Aufgabe: Die Zeichnung zeigt eine Insula. Ordne jeder Marke ihre Bedeutung zu.
+- Aufgabe: Die Zeichnung zeigt eine Insula. Was findet man an welcher Stelle? Ordne jeder Marke das Richtige zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: A – Läden; B – größere Wohnungen; C – kleine, heiße Zimmer; D – Wasserstelle
-- Erklärung: Unten Läden, in der Mitte bessere Wohnungen, oben kleine Zimmer. Wasser holte man auf der Straße.
+- Erklärung: Unten lagen Läden, darüber größere Wohnungen und ganz oben kleine, heiße Zimmer. Wasser holte man am Brunnen auf der Straße.
 - Link: [../?via=tutor#insula-teile](../?via=tutor#insula-teile)
 
 ### Aufgabe juvenal-brot
@@ -101,11 +109,11 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Juvenal schreibt, das Volk wünsche sich nur „Brot und Spiele“. Was meint er damit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Volk lässt sich mit Essen und Unterhaltung ruhig halten und redet nicht mehr mit – Das ist Spott über die Menschen in der Kaiserzeit.
-  - ✗ Das Volk fordert vom Kaiser Bäckereien und Theater, um zu protestieren – Es geht um Geschenke von oben, nicht um Proteste.
-  - ✗ Das Volk hält Essen und Spiele für wichtiger als jeden Krieg und lobt den Kaiser – Juvenal spottet. Er lobt nicht.
-- Lösung: Das Volk lässt sich mit Essen und Unterhaltung ruhig halten und redet nicht mehr mit
-- Erklärung: Der Dichter übertreibt, aber er zeigt: Der Kaiser kaufte Zufriedenheit mit Getreide und Spielen.
+  - ✓ Die Leute sind mit Essen und Spaß zufrieden und reden nicht mehr mit – Juvenal spottet damit über die Menschen der Kaiserzeit.
+  - ✗ Die Leute haben Hunger und verlangen vom Kaiser mehr Rechte im Staat – Lies noch einmal, was das Volk im Zitat tut.
+  - ✗ Der Dichter lobt den Kaiser, weil dieser gut für die Leute sorgt – Juvenal spottet. Er lobt nicht.
+- Lösung: Die Leute sind mit Essen und Spaß zufrieden und reden nicht mehr mit
+- Erklärung: Der Dichter übertreibt. Trotzdem zeigt er etwas: Der Kaiser gab den Menschen Getreide und Spiele, damit sie zufrieden blieben.
 - Link: [../?via=tutor#juvenal-brot](../?via=tutor#juvenal-brot)
 
 ### Aufgabe thermen
@@ -113,10 +121,10 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Wozu gingen die Römer in die Thermen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sich waschen und baden – Wohnungen hatten kaum Bäder.
+  - ✓ Sich waschen und baden – Die Wohnungen hatten kaum Bäder.
+  - ✗ Trinkwasser für den Haushalt holen – Wasser holte man am Brunnen auf der Straße.
   - ✓ Sport treiben – Dazu gab es Höfe und Räume.
   - ✓ Freunde treffen und reden – Die Thermen waren ein Treffpunkt.
-  - ✗ Trinkwasser für den Haushalt holen – Wasser holte man am Brunnen auf der Straße.
 - Lösung: Sich waschen und baden; Sport treiben; Freunde treffen und reden
 - Erklärung: Die Thermen waren Bad, Sportplatz und Treffpunkt in einem.
 - Link: [../?via=tutor#thermen](../?via=tutor#thermen)
@@ -126,9 +134,9 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Woher bekamen die meisten Bewohner einer Insula ihr Wasser?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vom Brunnen auf der Straße – Fließendes Wasser gab es in den Wohnungen kaum.
   - ✗ Aus Leitungen im Treppenhaus – Wasserleitungen führten nicht in die Stockwerke.
-  - ✗ Aus dem Hof wie bei reichen Familien – Insulae hatten keinen Hof mit eigenem Wasser.
+  - ✓ Vom Brunnen auf der Straße – Fließendes Wasser gab es in den Wohnungen kaum.
+  - ✗ Aus einem Brunnen im eigenen Hof – Eine Insula hatte keinen Hof mit eigenem Wasser.
 - Lösung: Vom Brunnen auf der Straße
 - Erklärung: Wasser holte man auf der Straße. Nur Reiche hatten Wasser im eigenen Haus.
 - Link: [../?via=tutor#wasser-wohnung](../?via=tutor#wasser-wohnung)
@@ -138,12 +146,12 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Welche Belege passen zur Leitfrage? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Reiche Römer kauften Land und Sklaven, Kleinbauern wurden arm. – Das zeigt, was die Eroberungen in Rom auslösten.
   - ✓ Rom eroberte Karthago, Griechenland und Gallien. – So wuchs das Reich.
-  - ✓ Reiche Römer kauften Land und Sklaven, Bauern verarmten. – Das zeigt, was der Erfolg in Rom auslöste.
-  - ✓ Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps. – Aus der Republik wurde ein Kaiserreich.
-  - ✗ Die Beute der Eroberungen kam gleichmäßig allen Bürgern zugute. – Reiche gewannen viel, arme Bauern verloren.
-- Lösung: Rom eroberte Karthago, Griechenland und Gallien.; Reiche Römer kauften Land und Sklaven, Bauern verarmten.; Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps.
-- Erklärung: Belege zeigen das Wachsen des Reiches und die Folgen für die Stadt.
+  - ✗ Die Kleinbauern bekamen durch die Siege größere Höfe als vorher. – Die Reichen gewannen viel, viele Kleinbauern verloren ihr Land.
+  - ✓ Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps. – So wurde aus der Republik die Kaiserzeit.
+- Lösung: Reiche Römer kauften Land und Sklaven, Kleinbauern wurden arm.; Rom eroberte Karthago, Griechenland und Gallien.; Berufsheere folgten ihren Feldherren, und Augustus wurde Princeps.
+- Erklärung: Die Leitfrage hat zwei Teile. Deshalb braucht es Belege dafür, wie das Reich wuchs, und dafür, was das mit der Stadt machte.
 - Link: [../?via=tutor#urteil-weltreich-belege](../?via=tutor#urteil-weltreich-belege)
 
 ### Aufgabe urteil-weltreich
@@ -151,9 +159,22 @@ Die **Leitfrage** dieses Kapitels war: **Wie wurde aus der Stadt Rom ein Weltrei
 - Aufgabe: Welches Urteil passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Eroberungen machten Rom reich und groß, und die Menschen in der Stadt hatten davon Land, Arbeit und Frieden. – Viele Kleinbauern und Sklaven litten.
+  - ✗ Die Eroberungen machten Rom größer, aber in der Stadt änderte sich wenig, denn Politik und Heer blieben wie vorher. – Sie veränderten Politik, Heer und Alltag.
   - ✓ Die Eroberungen machten Rom reich und groß, brachten aber Streit, Bürgerkrieg und am Ende die Herrschaft eines Einzelnen. – Es nennt Gewinn und Preis.
-  - ✗ Die Eroberungen waren für alle in Rom ein Gewinn, denn sie brachten Reichtum und Frieden für jeden Bürger. – Arme Bauern und Sklaven litten.
-  - ✗ Die Eroberungen veränderten nur die Grenzen, in Rom selbst blieben Politik und Heer unverändert. – Sie veränderten Politik, Heer und Alltag.
 - Lösung: Die Eroberungen machten Rom reich und groß, brachten aber Streit, Bürgerkrieg und am Ende die Herrschaft eines Einzelnen.
-- Erklärung: Ein gutes Urteil wägt ab: Was gewann Rom, und was kostete es?
+- Erklärung: Ein gutes Urteil wägt ab, also betrachtet beide Seiten: Was gewann Rom, und was kostete es?
 - Link: [../?via=tutor#urteil-weltreich](../?via=tutor#urteil-weltreich)
+
+### Aufgabe land-streit-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Rom zur Zeit der Gracchen war und was die Menschen dazu brachte, um das Land zu streiten.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Reiche Römer besaßen riesige Landgüter, auf denen Sklaven arbeiteten, und viele Kleinbauern hatten ihr Land verloren. Quelle: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P2 (Inhalt) Die Gracchen wollten den armen Bürgern helfen und ihnen Staatsland geben. Quelle: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P3 (Inhalt) Viele reiche Römer nutzten das Staatsland schon lange und wollten es behalten. Quelle: [/weltreich-kaiserzeit/krise/#erklaerung](../../../weltreich-kaiserzeit/krise/#erklaerung)
+  - P4 (Form) Ich habe ganze Sätze geschrieben und mit „weil“ oder „deshalb“ begründet.
+- Musterantwort: Durch die Eroberungen kauften reiche Römer immer mehr Land und ließen Sklaven darauf arbeiten. Viele Kleinbauern hatten lange im Heer gedient, deshalb waren ihre Höfe verfallen. Sie verloren ihr Land und lebten arm in Rom. Die Gracchen wollten ihnen helfen und ihnen Staatsland geben. Viele reiche Römer nutzten dieses Land aber schon lange und wollten es behalten. Deshalb kam es zum Streit, und beide Brüder wurden getötet.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#land-streit-erklaeren](../?via=tutor#land-streit-erklaeren)

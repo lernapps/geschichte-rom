@@ -39,15 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Krise der Republik“
 
-Erklären, wie die Eroberungen zu Konflikten in Rom führten und die Republik in eine Krise stürzten.
+Erklären, wie die Eroberungen zu Streit in Rom führten und die Republik in eine Krise stürzten.
 
 ### Eine Rede vor dem Volk
 
-**Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Sein Vater Gaius Marcius gibt ihm eine alte Rede zu lesen.
+**Rom, im Jahr 63 v. Chr.** Philon (erfunden) erzählt Lucius von seinem Bruder. Er arbeitet als Sklave auf einem riesigen Landgut. Früher gehörte das Land freien Bauern. Lucius fragt, wie das kam. Sein Vater Gaius Marcius gibt ihm eine alte Rede zu lesen. Gehalten hat sie Tiberius Gracchus, ein Politiker, der den Armen helfen wollte.
 
 > Die wilden Tiere in Italien haben jedes eine Höhle und ein Lager. Die Männer aber, die für Italien kämpfen und sterben, haben nichts als Luft und Licht. Ohne Haus und ohne festen Ort irren sie mit Frau und Kindern umher.
 >
 > – Plutarch, Tiberius Gracchus 9 (eigene Übersetzung, gekürzt; Rede des Tiberius Gracchus), um 100 n. Chr.
+
+Wie genau kennen wir die Worte dieser Rede? Das Quellenkärtchen gibt Auskunft.
 
 Quellenkärtchen: Rede des Tiberius Gracchus bei Plutarch:
 - Frage | Antwort
@@ -60,11 +62,23 @@ Quellenkärtchen: Rede des Tiberius Gracchus bei Plutarch:
 
 ### Wie aus Siegen Streit wurde
 
-Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und ließen es von Sklaven bewirtschaften, auf riesigen Gütern. Kleine Bauern waren lange im Heer. Ihre Höfe verfielen, sie verloren sie und zogen arm nach Rom.
+**Land in wenigen Händen.** Die Eroberungen brachten Beute und viele Sklaven nach Rom. Reiche Römer kauften immer mehr Land. So entstanden riesige Landgüter, auf denen Sklaven arbeiten mussten.
 
-133 v. Chr. wollte der **Volkstribun** (ein von den einfachen Bürgern gewählter Beamter) Tiberius Gracchus Staatsland an arme Bürger verteilen. Er wurde im Streit getötet, ebenso später sein Bruder Gaius Gracchus. Um 107 v. Chr. machte der Feldherr (Anführer des Heeres) Marius das Heer zu einem **Berufsheer**: Soldaten dienten gegen Sold und hofften auf Land vom Feldherrn. Sie folgten nun ihm und nicht mehr dem Staat. So konnten Feldherren wie Sulla mit ihren Soldaten gegen Rom ziehen. 73 bis 71 v. Chr. erhob sich der Sklave Spartacus mit vielen Sklaven. Die Republik geriet in Bürgerkriege.
+**Bauern ohne Hof.** Viele Kleinbauern (Bauern mit wenig Land) dienten lange im Heer. Weil sie fehlten, verfielen ihre Höfe. Am Ende verloren sie ihr Land und zogen arm in die Stadt Rom.
 
-- **Berufsheer**: Ein Heer, dessen Soldaten Sold bekommen und viele Jahre dienen. Es gehorcht oft seinem Feldherrn.
+**Streit um das Land.** 133 v. Chr. wollte Tiberius Gracchus ihnen helfen. Er war **Volkstribun**, ein Beamter, der die einfachen Bürger schützen sollte. Er wollte Staatsland (Land, das dem Staat gehörte) an arme Bürger verteilen.
+
+**Die Gegner.** Viele Senatoren gehörten zu den reichen Landbesitzern. (Der **Senat** war der Rat der Republik.) Sie nutzten Staatsland schon lange und wollten es behalten. Im Streit erschlugen Senatoren und ihre Anhänger Tiberius.
+
+**Der zweite Bruder.** Später machte sein Bruder Gaius Gracchus weiter. Auch er wollte Land verteilen. Außerdem sollten ärmere Bürger in Rom billiges Getreide bekommen. 121 v. Chr. kam er im Kampf mit seinen Gegnern ums Leben. Die beiden Brüder heißen zusammen **die Gracchen**.
+
+**Ein neues Heer.** Um 107 v. Chr. brauchte der Feldherr (Anführer des Heeres) Marius mehr Soldaten. Deshalb nahm er auch arme Männer auf und machte das Heer zu einem **Berufsheer**. Die Soldaten dienten für Sold, also Lohn, und hofften auf Land. Beides erwarteten sie von ihrem Feldherrn. Deshalb folgten sie ihm mehr als dem Staat. So konnte der Feldherr Sulla, ein Gegner von Marius, 88 v. Chr. mit seinen Soldaten sogar gegen Rom ziehen. Seine Gegner hatten ihm den Befehl in einem Krieg wegnehmen und Marius geben wollen.
+
+**Aufstand der Sklaven.** Auch die Sklaven litten. Sie wollten frei sein. Von 73 bis 71 v. Chr. kämpften viele von ihnen unter dem Sklaven Spartacus gegen Rom. Am Ende besiegte sie das römische Heer. Spartacus fiel im Kampf, viele Gefangene wurden am Kreuz hingerichtet.
+
+**Bürgerkriege.** Nicht nur Sklaven griffen zu den Waffen. Auch die Römer kämpften gegeneinander, weil mächtige Männer mit ihren Heeren um die Macht stritten. Die Republik, der Staat ohne König, konnte ihren Streit nicht mehr friedlich lösen. Sie war in einer Krise.
+
+- **Berufsheer**: Ein Heer, dessen Soldaten Sold (Lohn) bekommen und viele Jahre dienen. Es gehorcht oft mehr seinem Feldherrn als dem Staat.
 
 ### Übung
 
@@ -82,8 +96,8 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
 
 - Aufgabe: Bringe die Ursachenkette in die richtige Reihenfolge. Die früheste Ursache steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Rom erobert viele Länder., 2. Reiche kaufen Land und lassen Sklaven darauf arbeiten., 3. Kleinbauern verlieren ihre Höfe und ziehen in die Stadt., 4. Tiberius Gracchus will Land an Arme verteilen.
-- Erklärung: Aus den Eroberungen folgte die Not der Bauern, und daraus folgte der Streit um das Land.
+- Lösung: 1. Rom erobert viele Länder., 2. Reiche Römer kaufen Land und lassen Sklaven darauf arbeiten., 3. Kleinbauern verlieren ihre Höfe und ziehen in die Stadt., 4. Tiberius Gracchus will Land an arme Bürger verteilen.
+- Erklärung: Die Eroberungen machten die Reichen reicher. Viele Kleinbauern gerieten dagegen in Not, und deshalb kam es zum Streit um das Land.
 - Link: [../?via=tutor#krise-kette](../?via=tutor#krise-kette)
 
 ### Aufgabe krise-personen
@@ -91,7 +105,7 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
 - Aufgabe: Ordne jede Person oder Gruppe ihrer Rolle in der Krise zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Tiberius Gracchus – wollte Land an arme Bürger verteilen; Marius – machte das Heer zu einem Berufsheer; Sulla – zog mit seinem Heer gegen Rom; Spartacus – führte einen Aufstand von Sklaven an
-- Erklärung: Alle vier zeigen, dass die alte Ordnung die Spannungen nicht mehr hielt.
+- Erklärung: Alle vier zeigen, dass die Republik den Streit nicht mehr friedlich lösen konnte.
 - Link: [../?via=tutor#krise-personen](../?via=tutor#krise-personen)
 
 ### Aufgabe berufsheer-gefahr
@@ -99,11 +113,11 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
 - Aufgabe: Warum war ein Berufsheer für die Republik gefährlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Soldaten folgten dem Feldherrn, der ihnen Sold und Land versprach, auch gegen den Staat – Die Treue ging vom Staat auf den Feldherrn über.
-  - ✗ Berufssoldaten waren schlechter ausgebildet als Bauern und verloren Schlachten – Sie waren gut ausgebildet. Das Problem war ihre Treue.
-  - ✗ Berufssoldaten verlangten so hohen Sold, dass der Staat bankrott ging – Die Eroberungen brachten viel Beute. Das Geld war nicht das Problem.
-- Lösung: Die Soldaten folgten dem Feldherrn, der ihnen Sold und Land versprach, auch gegen den Staat
-- Erklärung: Wer Soldaten bezahlte und versorgte, hatte ihre Gefolgschaft. Das schwächte die Republik.
+  - ✗ Die Berufssoldaten verlangten so viel Sold, dass der Staat kein Geld mehr hatte – Die Eroberungen brachten viel Beute. Das Geld war nicht das Problem.
+  - ✓ Die Soldaten folgten eher ihrem Feldherrn als dem Staat, auch im Kampf gegen Rom – Sie erhofften sich Sold und Land vom Feldherrn. Deshalb waren sie ihm treu.
+  - ✗ Die Soldaten waren schlecht ausgebildet und verloren deshalb oft wichtige Schlachten – Sie waren gut ausgebildet. Das Problem war ihre Treue.
+- Lösung: Die Soldaten folgten eher ihrem Feldherrn als dem Staat, auch im Kampf gegen Rom
+- Erklärung: Wer die Soldaten bezahlte und versorgte, dem folgten sie. Das schwächte die Republik.
 - Link: [../?via=tutor#berufsheer-gefahr](../?via=tutor#berufsheer-gefahr)
 
 ### Aufgabe krise-ursachen
@@ -111,22 +125,22 @@ Die Eroberungen brachten Beute und viele Sklaven. Reiche Römer kauften Land und
 - Aufgabe: Was gehörte zu den Ursachen der Krise? Wähle alle passenden Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Große Güter, die von Sklaven bewirtschaftet wurden – Freie Bauern verloren ihre Arbeit und ihr Land.
   - ✓ Soldaten, die ihrem Feldherrn folgten – Daraus entstanden Bürgerkriege.
-  - ✓ Streit um die Verteilung von Land – Daran stritten sich Gracchen und ihre Gegner.
-  - ✗ Ein Mangel an Sklaven, weil Rom kaum noch Kriege führte – Rom führte viele Kriege, und es gab mehr Sklaven als je zuvor.
-- Lösung: Große Güter, die von Sklaven bewirtschaftet wurden; Soldaten, die ihrem Feldherrn folgten; Streit um die Verteilung von Land
-- Erklärung: Die Krise wuchs aus den Folgen des Erfolgs: Reichtum, Sklaverei und mächtige Feldherren.
+  - ✓ Riesige Landgüter, auf denen Sklaven arbeiteten – Kleinbauern verloren dabei ihr Land.
+  - ✗ Verlorene Kriege, durch die Rom viel Land abgeben musste – Rom gewann damals viel Land dazu. Schwierig wurde es durch die Folgen der Siege.
+  - ✓ Streit um die Verteilung von Land – Darüber stritten die Gracchen (die Brüder Tiberius und Gaius Gracchus) und ihre Gegner.
+- Lösung: Soldaten, die ihrem Feldherrn folgten; Riesige Landgüter, auf denen Sklaven arbeiteten; Streit um die Verteilung von Land
+- Erklärung: Die Krise entstand, weil Rom so viel erobert hatte. Die Siege brachten Reichtum für wenige, viele Sklaven und mächtige Feldherren.
 - Link: [../?via=tutor#krise-ursachen](../?via=tutor#krise-ursachen)
 
 ### Aufgabe gracchen-ende
 
-- Aufgabe: Warum wurden Tiberius und Gaius Gracchus zu Gegnern vieler Senatoren?
+- Aufgabe: Warum wurden viele Senatoren (Mitglieder des Senats, des Rats der Republik) zu Gegnern von Tiberius und Gaius Gracchus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wollten Staatsland an arme Bürger verteilen, das reiche Römer nutzten – Reiche Landbesitzer verloren dadurch Land und Macht.
-  - ✗ Sie wollten den Senat abschaffen und selbst Könige werden – Es gibt keinen Beleg für Königspläne. Es ging um Land.
-  - ✗ Sie forderten, dass Rom keine Kriege mehr führen darf – Ihre Reformen betrafen das Land, nicht die Kriege.
-- Lösung: Sie wollten Staatsland an arme Bürger verteilen, das reiche Römer nutzten
-- Erklärung: Die Gracchen griffen die Interessen reicher Landbesitzer an. Darum starben sie im Streit.
+  - ✗ Die Brüder wollten, dass Rom weniger Kriege gegen andere führt – Ihre Reformen betrafen das Land, nicht die Kriege.
+  - ✗ Die Brüder wollten den Senat abschaffen und Könige werden – Es gibt keinen Beleg für Königspläne. Es ging um Land.
+  - ✓ Die Brüder wollten Armen Staatsland geben, das Reiche nutzten – Reiche Landbesitzer hätten dadurch Land und Macht verloren.
+- Lösung: Die Brüder wollten Armen Staatsland geben, das Reiche nutzten
+- Erklärung: Die Gracchen wollten den Reichen etwas wegnehmen, was diese für sich behalten wollten. Deshalb wehrten sich ihre Gegner, und beide Brüder kamen im Streit ums Leben.
 - Link: [../?via=tutor#gracchen-ende](../?via=tutor#gracchen-ende)

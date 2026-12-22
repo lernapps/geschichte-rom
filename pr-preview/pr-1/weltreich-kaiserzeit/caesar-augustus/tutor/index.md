@@ -39,17 +39,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Caesar, Augustus und das Prinzipat“
 
-Erklären, wie Caesar und Augustus die Alleinherrschaft errichteten und wie aus der Republik das Kaisertum wurde.
+Erklären, wie Caesar und Augustus allein an die Macht kamen und wie aus der Republik die Kaiserzeit wurde.
 
-### Zwei Quellen eines Herrschers
+### Was Augustus über sich sagte
 
-**Rom, im Jahr 44 v. Chr.** Senatoren ermorden Caesar. Er hatte sich zum Diktator auf Lebenszeit machen lassen. Gaius Marcius (erfunden) sagt: „Sie wollten die Republik retten. Aber der Streit geht weiter.“ Am Ende siegt Caesars Adoptivsohn Octavian. Er nennt sich später **Augustus**. Was er über sich sagte, kannst du lesen und auf einer Münze sehen.
+**Rom, im Jahr 44 v. Chr.** Senatoren (Mitglieder des Senats, des Rats der Republik) ermorden Caesar. Er hatte sich zum Diktator auf Lebenszeit machen lassen, also zum Herrscher mit fast unbegrenzter Macht. Gaius Marcius (erfunden) sagt: „Sie wollten die Republik retten, den Staat ohne König. Aber der Streit geht weiter.“ Am Ende siegt Octavian, den Caesar als Sohn angenommen hatte. Er heißt später **Augustus**. Was er über sich sagte, kannst du lesen und auf einer Münze sehen.
+
+Im Zitat stehen drei schwierige Wörter. **Staatsgewalt** ist die Macht, den Staat zu lenken. **Ansehen** hat, wen die Menschen sehr achten. **Amtsgewalt** ist die Macht, die jemand durch ein Amt hat.
 
 > Nachdem ich die Bürgerkriege beendet hatte, gab ich die Staatsgewalt aus meiner Macht dem Senat und dem römischen Volk zurück. Seit dieser Zeit übertraf ich alle an Ansehen, an Amtsgewalt aber besaß ich nicht mehr als die anderen, die mit mir im Amt waren.
 >
 > – Augustus, Tatenbericht (Res Gestae) 34 (eigene Übersetzung, gekürzt), um 14 n. Chr.
 
-Bild: Schwarzweißfoto einer Tempelwand in Ankara, in die lange Zeilen lateinischer Schrift eingemeißelt sind. Bildunterschrift: Die Inschrift des Tatenberichts an der Wand des Tempels für Augustus und Roma in Ankara (Foto um 1900 bis 1920). Das Zitat oben ist die Übersetzung eines Abschnitts davon. Die Schrift ist auf dem Foto nur teilweise lesbar.
+Augustus ließ seine Taten aufschreiben. Wo konnte man diesen Tatenbericht lesen? Das Foto zeigt eine Abschrift.
+
+Bild: Schwarzweißfoto einer Tempelwand in Ankara, in die lange Zeilen lateinischer Schrift eingemeißelt sind. Bildunterschrift: Der Tatenbericht als Inschrift an der Wand des Tempels für Augustus und die Göttin Roma in Ankara (Foto um 1900 bis 1920). Das Zitat oben ist die Übersetzung eines Abschnitts davon. Die Schrift ist auf dem Foto nur teilweise lesbar.
+
+Wer hat den Tatenbericht geschrieben, und wozu?
 
 Quellenkärtchen: Der Tatenbericht des Augustus:
 - Frage | Antwort
@@ -57,29 +63,41 @@ Quellenkärtchen: Der Tatenbericht des Augustus:
 - Wer? | Augustus selbst (echt)
 - Wann? | um 14 n. Chr., kurz vor seinem Tod
 - Für wen? | Für alle Römer, die ihn lesen sollten
-- Warum? | Er wollte als gerechter Retter der Republik gelten.
+- Warum? | Die Römer sollten ihn für den gerechten Retter der Republik halten.
 - Überrest oder Tradition? | Tradition: absichtlich für die Nachwelt geschrieben
 
+Auch auf Münzen zeigte sich Augustus, als er noch Octavian hieß. Was sollten die Menschen dort sehen?
+
 Bild: Foto einer Silbermünze, links Vorderseite mit dem Kopf eines Mannes, rechts Rückseite mit einem Krokodil. Bildunterschrift: Denar des Octavian von 28 v. Chr., Vorderseite (links) und Rückseite (rechts). Die Umschrift der Rückseite lautet AEGVPTO CAPTA („Ägypten erobert“).
+
+Was verrät die Münze über den, der sie prägen ließ?
 
 Quellenkärtchen: Die Münze mit dem Krokodil:
 - Frage | Antwort
 - Was? | Eine Silbermünze, ein Denar (so hieß die römische Silbermünze)
 - Wer? | Octavian, Caesars Adoptivsohn, ließ sie prägen (echt)
-- Wann? | um 28 v. Chr.
+- Wann? | 28 v. Chr.
 - Für wen? | Für alle, die damit bezahlten
-- Warum? | Er wollte den Sieg über Ägypten feiern.
+- Warum? | Octavian wollte seinen Sieg über Ägypten feiern.
 - Überrest oder Tradition? | Beides: Die Münze ist ein erhaltener Gegenstand (Überrest). Das Bild darauf wurde absichtlich gewählt.
 
 ### Vom Diktator zum Princeps
 
-Caesar eroberte 58 bis 50 v. Chr. Gallien. 49 v. Chr. zog er mit seinem Heer über den Rubikon nach Italien und begann einen Bürgerkrieg. Er siegte und wurde Diktator auf Lebenszeit. 44 v. Chr. ermordeten ihn Senatoren.
+**Caesar greift nach der Macht.** Der Feldherr (Anführer des Heeres) Caesar eroberte von 58 bis 50 v. Chr. Gallien, etwa das heutige Frankreich. Viele Senatoren fürchteten seine Macht. Sie verlangten, dass er sein Heer abgab. Caesar fürchtete, dass seine Gegner ihn dann vor Gericht bringen würden. Deshalb zog er 49 v. Chr. mit dem Heer über den Grenzfluss Rubikon nach Italien. Es begann ein Bürgerkrieg, Römer gegen Römer. Caesar siegte. 44 v. Chr. ermordeten ihn Senatoren.
 
-Octavian besiegte 31 v. Chr. bei Actium, einem Ort an der griechischen Küste, Marcus Antonius und Kleopatra. 27 v. Chr. gab ihm der Senat den Ehrennamen **Augustus**. Er nannte sich nur **Princeps**, „erster Bürger“, und ließ Senat und Ämter bestehen. Doch das Heer gehorchte ihm, und er bezahlte es. So entstand das **Prinzipat**, die Kaiserzeit. Sie brachte lange Frieden, die „Pax Augusta“.
+**Octavian setzt sich durch.** Octavian wollte Caesars Mörder bestrafen und selbst Caesars Macht erben. Später stritt er mit Marcus Antonius, einem Feldherrn, der ebenfalls herrschen wollte. Antonius hatte sich mit Kleopatra, der Königin von Ägypten, verbündet. 31 v. Chr. besiegte Octavian die beiden bei Actium an der griechischen Küste.
+
+**Der erste Bürger.** 27 v. Chr. gab der Senat Octavian den Ehrennamen **Augustus**. Die Römer hassten Könige. Caesars Mörder hatten gefürchtet, Caesar wolle König werden. Augustus wusste das. Deshalb nannte er sich nicht König, sondern **Princeps**, „erster Bürger“. Senat und Ämter ließ er bestehen. Doch das Heer gehorchte ihm, weil er es bezahlte. So begann das **Prinzipat** und mit ihm die Kaiserzeit.
+
+Viele Römer nahmen das hin, denn sie waren die Bürgerkriege leid. Unter Augustus erlebten sie eine lange Zeit des Friedens, die „Pax Augusta“.
+
+Wer hatte nun welche Aufgabe, und wer hatte die Macht? Das zeigt das Schaubild. Beamte waren zum Beispiel die Konsuln, die höchsten Beamten.
+
+Am Pfeil von den Bürgern zu den Beamten steht „14 n. Chr.“. Das heißt: Zuerst wählten die Bürger die Beamten noch selbst. Nach dem Tod des Augustus im Jahr 14 n. Chr. wählte der Senat sie.
 
 Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Heer. Der Senat berät den Princeps und wählt die Beamten. Die Bürger wählten die Beamten früher selbst, seit 14 n. Chr. nicht mehr.
 
-- **Prinzipat**: Die Herrschaft des Princeps. Sie sah noch aus wie die Republik, doch einer hatte die Macht.
+- **Prinzipat**: Die Herrschaft des Princeps. Sie sah noch aus wie die Republik, doch in Wirklichkeit hatte einer die Macht.
 
 ### Übung
 
@@ -97,33 +115,33 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 
 ### Aufgabe muenze-zweck
 
-- Aufgabe: Was wollte Augustus mit der Münze zeigen, auf der ein Krokodil liegt? Das Krokodil steht für Ägypten.
+- Aufgabe: Auf der Münze mit dem Krokodil steht das Tier für Ägypten. Was wollte Octavian, der spätere Augustus, damit zeigen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er feierte den Sieg über Ägypten, das nun unter römischer Herrschaft stand – Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.
-  - ✗ Er warb für den Handel mit Ägypten, dem wichtigen Getreideland Roms – Die Umschrift sagt: Ägypten wurde erobert.
+  - ✓ Er feierte den Sieg über Ägypten, das nun von Rom beherrscht wurde – Münzen gingen durch viele Hände. So verbreitete sich die Botschaft.
+  - ✗ Er warb für den Handel mit Ägypten, das viel Getreide nach Rom lieferte – Die Schrift auf der Münze sagt: Ägypten wurde erobert.
   - ✗ Er erinnerte an Caesars Bündnis mit Ägypten und seiner Königin – Octavian besiegte Antonius und Kleopatra. Das Bild feiert diesen Sieg.
-- Lösung: Er feierte den Sieg über Ägypten, das nun unter römischer Herrschaft stand
-- Erklärung: Münzen waren auch Werbung für den Herrscher: Sie zeigen, wie er gesehen werden wollte.
+- Lösung: Er feierte den Sieg über Ägypten, das nun von Rom beherrscht wurde
+- Erklärung: Münzen waren auch Werbung für den Herrscher, denn viele Menschen sahen sie. Sie zeigen, wie er gesehen werden wollte.
 - Link: [../?via=tutor#muenze-zweck](../?via=tutor#muenze-zweck)
 
 ### Aufgabe augustus-bericht
 
-- Aufgabe: Augustus schreibt, er habe nicht mehr Amtsgewalt gehabt als die anderen. Warum darf man das nicht einfach glauben?
+- Aufgabe: Augustus schreibt, er habe nicht mehr Amtsgewalt (Macht durch ein Amt) gehabt als die anderen Beamten. Warum darf man ihm nicht einfach glauben, dass er nicht mächtiger war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er schrieb über sich selbst und wollte gut dastehen, und Heer und Geld lagen in seiner Hand – Wer über sich selbst schreibt, wählt aus. Das Schaubild zeigt, wer das Heer führte.
-  - ✗ Der Text entstand erst lange nach seinem Tod und stammt von seinen politischen Gegnern – Er entstand zu Lebzeiten des Augustus, in seinem Auftrag.
-  - ✗ Augustus schrieb nur über das Heer, aber nichts über Senat und Volk seiner Zeit – Er nennt gerade Senat und Volk, denen er die Macht zurückgegeben haben will.
-- Lösung: Er schrieb über sich selbst und wollte gut dastehen, und Heer und Geld lagen in seiner Hand
-- Erklärung: Eine Quelle sagt auch dann etwas, wenn sie nicht ganz stimmt: Sie zeigt, wie der Schreiber gesehen werden wollte.
+  - ✗ Der Senat hatte ihm damals die Macht über das Heer genommen – Schau im Schaubild nach, wer das Heer befehligte.
+  - ✓ Er wollte selbst gut dastehen, und über Heer und Geld bestimmte er – Wer über sich selbst schreibt, wählt aus, was er sagt. Das Schaubild zeigt, wer das Heer befehligte.
+  - ✗ Den Text schrieben seine Gegner lange nach seinem Tod, um ihm zu schaden – Er entstand zu Lebzeiten des Augustus, in seinem Auftrag.
+- Lösung: Er wollte selbst gut dastehen, und über Heer und Geld bestimmte er
+- Erklärung: Eine Quelle hilft auch dann, wenn nicht alles darin stimmt, denn sie zeigt, wie der Schreiber gesehen werden wollte.
 - Link: [../?via=tutor#augustus-bericht](../?via=tutor#augustus-bericht)
 
 ### Aufgabe caesar-folge
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge. Das Früheste steht oben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Caesar erobert Gallien., 2. Caesar zieht mit seinem Heer nach Italien., 3. Senatoren ermorden Caesar., 4. Octavian siegt bei Actium., 5. Octavian erhält den Namen Augustus.
+- Lösung: 1. Caesar erobert Gallien., 2. Caesar zieht mit seinem Heer über den Rubikon., 3. Senatoren ermorden Caesar., 4. Octavian siegt bei Actium., 5. Octavian erhält den Namen Augustus.
 - Erklärung: Gallien 58 bis 50 v. Chr., Rubikon 49, Caesars Tod 44, Actium 31, der Name Augustus 27 v. Chr.
 - Link: [../?via=tutor#caesar-folge](../?via=tutor#caesar-folge)
 
@@ -132,7 +150,7 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 - Aufgabe: Ordne zu: Was passt zu wem?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Caesar – eroberte Gallien und wurde Diktator auf Lebenszeit; Augustus – nannte sich „erster Bürger“ und ließ den Senat bestehen; Die Mörder Caesars – wollten die Republik retten
-- Erklärung: Caesar nahm die Macht offen. Augustus ließ die Formen der Republik bestehen und herrschte doch allein.
+- Erklärung: Caesar zeigte offen, dass er herrschte. Augustus ließ Senat und Ämter bestehen und herrschte trotzdem allein.
 - Link: [../?via=tutor#caesar-augustus-zuordnen](../?via=tutor#caesar-augustus-zuordnen)
 
 ### Aufgabe caesar-augustus-jahre
@@ -140,7 +158,7 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 - Aufgabe: Caesar wurde 44 v. Chr. ermordet. Octavian erhielt 27 v. Chr. den Namen Augustus. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 17 Jahre
-- Erklärung: 44 − 27 = 17. In dieser Zeit gab es Bürgerkriege, bis Augustus allein stand.
+- Erklärung: 44 − 27 = 17. In dieser Zeit gab es Bürgerkriege, bis Augustus als einziger mächtiger Mann übrig war.
 - Tipp der App: Beide Jahre liegen vor Christus. Zieh die kleinere Zahl von der größeren ab.
 - Typische Fehler und was die App sagt:
   - 71: Das ist die Summe. Gesucht ist der Abstand.
@@ -151,9 +169,9 @@ Interaktiv: Schaubild des Prinzipats: Der Princeps befehligt und bezahlt das Hee
 - Aufgabe: Warum nannte sich Augustus nicht König, sondern „erster Bürger“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Wort König war in Rom verhasst, und er wollte als Bürger unter Bürgern gelten – So ließ er Senat und Ämter bestehen und herrschte doch allein.
-  - ✗ Der Senat hatte ihm den Königstitel verboten, und er gehorchte – Der Senat gab ihm Ehrentitel. Er selbst wählte die Form seiner Herrschaft.
-  - ✗ Ein König hätte weniger Macht gehabt als ein Princeps – Seine Macht war faktisch größer als die eines Königs der Frühzeit.
-- Lösung: Das Wort König war in Rom verhasst, und er wollte als Bürger unter Bürgern gelten
-- Erklärung: Augustus verbarg seine Alleinherrschaft hinter den Formen der Republik.
+  - ✗ Ein König hätte weniger Macht gehabt als ein Princeps – In Wirklichkeit hatte er mehr Macht als ein König aus Roms früher Zeit.
+  - ✗ Der Senat hatte ihm verboten, sich König zu nennen – Der Senat gab ihm Ehrentitel. Er selbst wählte die Form seiner Herrschaft.
+  - ✓ Die Römer hassten Könige, deshalb gab er sich als Bürger – So ließ er Senat und Ämter bestehen und herrschte trotzdem allein.
+- Lösung: Die Römer hassten Könige, deshalb gab er sich als Bürger
+- Erklärung: Augustus herrschte allein, ließ es aber so aussehen, als gäbe es die Republik noch.
 - Link: [../?via=tutor#augustus-koenig](../?via=tutor#augustus-koenig)

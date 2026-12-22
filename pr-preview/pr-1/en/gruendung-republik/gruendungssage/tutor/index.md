@@ -39,25 +39,33 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The founding legend of Rome”
 
-Tell the legend of Romulus and Remus and explain why it is not safe history.
+Tell the legend of Romulus and Remus and explain why it is not a safe history.
 
 ### Key question of the chapter
 
 **Key question: Who had a say in Rome, and how did that change?**
 
-The timeline shows when Rome existed: from its founding in the legend to the end of the Western Roman Empire. Egypt and Greece come before.
+The whole chapter is about this question. But first there is another one: When did Rome exist at all?
+
+The timeline answers it. Rome lasted from its founding, as the legend tells it, to the end of the Western Roman Empire. Later the empire was divided, and the western part is called the Western Roman Empire. Egypt and Greece existed before Rome. It also marks the start of the republic, the time when Rome no longer had a king.
 
 Interactive: Timeline of ancient times: Rome lasts from 753 BC (founding in the legend) to AD 476 (end of the Western Roman Empire). Marked are the start of the Republic in 509 BC and the end of the Western Roman Empire in AD 476. Before it come Egypt (about 3000 BC) and Greece (about 800 BC).
 
 ### A question in Rome
 
-**Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator. Today he shows her and her brother Lucius a picture of the she-wolf with the twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
+**Rome, in the year 63 BC.** Marcia is eleven years old. She is invented, like her whole family. Her father Gaius Marcius is a senator, a member of the senate, the council of the republic. Today he shows Marcia and her brother Lucius a picture: a she-wolf with twins. "Every child in Rome knows this story," he says. Marcia asks: "Did it really happen?"
 
-Picture: Photo of a bronze statue: a she-wolf stands with lowered head, two small children drink beneath her. Caption: The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old; the twins were added only in the Renaissance, about 1471. The picture shows the legend, not a source for its truth.
+Picture: Photo of a bronze statue: a she-wolf stands with lowered head, two small children drink beneath her. Caption: The Capitoline She-wolf (bronze, Musei Capitolini, Rome). The wolf is very old. The twins were added only about AD 1471, in the Renaissance. This is the name of a time when artists discovered the art of ancient times again. The statue shows what the legend tells. But it does not prove that the legend is true.
 
 ### Legend or history?
 
-The **legend** of Rome's founding goes like this: Two brothers, Romulus and Remus, were left as babies by the river Tiber. A she-wolf nursed them, and a shepherd raised them. When they were grown up they wanted to found a city. They quarrelled about who should rule. Romulus killed Remus and became the first king of Rome. This is said to have happened in 753 BC. (Own retelling.)
+What does the **legend** tell about the founding of Rome?
+
+Two brothers, Romulus and Remus, were left as babies by the river Tiber. They survived all the same, because a she-wolf nursed them. Then a shepherd raised them.
+
+When the brothers were grown up, they wanted to found a city. But both wanted to decide who should rule, so they quarrelled. Romulus killed Remus and became the first king of Rome. This is said to have happened in 753 BC. (Own retelling.)
+
+The Roman writer Titus Livius, in English called Livy, tells how a shepherd found the children. Two things first. Young animals drink milk from **teats**. The herd is called the king's herd because it belonged to a king: according to Livy another king, Amulius, already ruled in that region at the time. The words “is said to” belong to the quotation. They show that Livy passes on what people told.
 
 - **Legend**: A story about how something began. Gods, wonders and heroes often appear. People passed it on by word of mouth for a long time, and it changed on the way.
 
@@ -65,18 +73,24 @@ The **legend** of Rome's founding goes like this: Two brothers, Romulus and Remu
 >
 > – Titus Livius, Ab urbe condita 1,4,6 (own translation), about 27 BC
 
+How safe is what Livy writes? The source card helps you to check.
+
+The last line asks what kind of source it is. **Remains** were left over by chance. A **tradition** was written down on purpose so that others learn about it.
+
 Source card: Livy on the founding of Rome:
 - Question | Answer
 - What? | A history of Rome: “From the Founding of the City”.
 - Who? | Titus Livius (Livy), a Roman writer (real).
 - When? | He wrote from about 27 BC.
 - For whom? | For educated Romans who could read.
-- Why? | He wanted to record the deeds of the Roman people and show what made Rome great.
-- Remains (unintentional) or tradition (intentional)? | Intentional (tradition): Livy passes on what people told. He was not there.
+- Why? | He wanted to record what the Romans had achieved and show what made Rome great.
+- Remains (unintentional) or tradition (intentional)? | Tradition: Livy wrote down on purpose what people told. He was not there.
 
-Livy lived about 700 years after the year he describes. For him the twins are sons of the war god Mars. A history, by contrast, tries to say what really happened and relies on sources. Archaeologists found remains of huts from the 8th century BC on the Palatine, one of the hills of Rome. So people lived there early. There is no proof for Romulus and Remus.
+Livy lived about 700 years after 753 BC. So he could not have seen himself what he tells. In his book the twins are even sons of the war god Mars.
 
-Livy's book is still valuable: it shows how the Romans in the time of Augustus wanted to see their own origin.
+A history, by contrast, tries to say what really happened, and it relies on sources for this. Finds help too: on the Palatine, a hill in Rome, archaeologists have dug up remains of huts from the 8th century BC. So people lived there early. But there is no proof for Romulus and Remus.
+
+Livy's book is valuable all the same. It shows how the Romans in the time of Augustus, the first emperor, wanted to see their own origin.
 
 ### Practice
 
@@ -92,14 +106,14 @@ Livy's book is still valuable: it shows how the Romans in the time of Augustus w
 
 ### Exercise livius-dabei
 
-- Task: Livy tells of Romulus and Remus although he was not there. What is his account still valuable for, for historians?
+- Task: Livy was not there when Rome was founded. Why is his story still valuable for historians?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows how the Romans about 27 BC wanted to see their origin – As tradition it says much about its own time.
-  - ✗ It reports statements by witnesses who lived in 753 BC – Livy wrote about 700 years later and names no witnesses of that time.
+  - ✓ It shows how the Romans about 27 BC wanted to see their origin – A tradition says much about the time in which it was written down.
   - ✗ It proves through finds that Romulus founded the city – There are finds only for huts on the Palatine, not for Romulus.
+  - ✗ It reports statements by witnesses who lived in 753 BC – Livy wrote about 700 years later and names no witnesses of that time.
 - Solution: It shows how the Romans about 27 BC wanted to see their origin
-- Explanation: A tradition often shows the self-image of its time, even when it is not a safe account of the past.
+- Explanation: A tradition often shows how people in the writer's time wanted to see themselves, even when it is not a safe account of the past.
 - Link: [../?via=tutor#livius-dabei](../?via=tutor#livius-dabei)
 
 ### Exercise sage-aussage
@@ -107,11 +121,11 @@ Livy's book is still valuable: it shows how the Romans in the time of Augustus w
 - Task: A classmate says: “Romulus founded Rome, because Livy writes so.” What is missing from this reasoning?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Livy wrote about 700 years later and was not there – Without contemporaries and finds the legend is no safe proof.
-  - ✗ Livy wrote in Greek, and that did not count in Rome – Livy wrote in Latin, the language of Rome.
-  - ✗ Livy was an archaeologist and had not yet dug anything up – Livy was a writer. There was no archaeology then.
+  - ✗ Livy wrote in Greek and was little known in Rome – Livy wrote in Latin, the language of Rome.
+  - ✓ Livy wrote about 700 years later and was not there – Nobody from that time reports it and there are no finds, so the legend is no safe proof.
+  - ✗ Livy tells of the she-wolf but hardly anything about Romulus – Livy also tells about Romulus. That is not what is missing.
 - Solution: Livy wrote about 700 years later and was not there
-- Explanation: Whoever wants to prove a statement asks when and why the source was made.
+- Explanation: Whoever wants to prove a statement has to ask when and why the source was made.
 - Link: [../?via=tutor#sage-aussage](../?via=tutor#sage-aussage)
 
 ### Exercise livius-abstand
@@ -130,18 +144,18 @@ Livy's book is still valuable: it shows how the Romans in the time of Augustus w
 - Task: Put the legend in the order in which it is told. The first event comes first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The twins are left by the Tiber., 2. A she-wolf nurses them., 3. A shepherd raises the boys., 4. Romulus kills Remus., 5. Romulus becomes the first king of Rome.
-- Explanation: The legend follows the brothers' lives. The city stands only at the end: it is said to have begun in 753 BC.
+- Explanation: The legend follows the lives of the brothers. The city and its king come only at the end: it is said to have begun in 753 BC.
 - Link: [../?via=tutor#sage-reihenfolge](../?via=tutor#sage-reihenfolge)
 
 ### Exercise sage-zweifel
 
-- Task: Which considerations show that the founding legend is not a safe history? Choose all that fit.
+- Task: Why is the founding legend not a safe history? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Livy wrote about 700 years after 753 BC. – He was not there and knew only what people told.
-  - ✓ Livy wanted to show what made Rome great. – Whoever writes like that chooses and interprets.
   - ✓ Livy passes on what people told. – That is tradition, not remains.
-  - ✗ Huts were found on the Palatine, so the legend is true. – The huts show only that people lived there early. There is no proof of twins or a she-wolf.
-- Solution: Livy wrote about 700 years after 753 BC.; Livy wanted to show what made Rome great.; Livy passes on what people told.
-- Explanation: The long gap and the writer's purpose are warning signs. Finds prove only what they themselves show.
+  - ✗ No traces of early people were found on the Palatine. – Remains of huts were found there. But they are no proof of twins or a she-wolf.
+  - ✓ Livy wrote about 700 years after 753 BC. – He was not there and knew only what people told.
+  - ✓ Livy wanted to show what made Rome great. – Whoever has such an aim chooses and interprets.
+- Solution: Livy passes on what people told.; Livy wrote about 700 years after 753 BC.; Livy wanted to show what made Rome great.
+- Explanation: The long gap and the writer's aim call for caution. Finds prove only what they themselves show.
 - Link: [../?via=tutor#sage-zweifel](../?via=tutor#sage-zweifel)

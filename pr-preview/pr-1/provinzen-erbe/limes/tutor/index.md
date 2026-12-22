@@ -43,13 +43,17 @@ Erklären, was der Limes war und wie Römer und Germanen an dieser Grenze zusamm
 
 ### Zwei Briefe von der Grenze
 
-**Am Limes, um das Jahr 100.** Marcus Marcius (erfunden) schreibt an seine Schwester Valeria (erfunden): „Die Nächte sind kalt. Schick mir bitte warme Socken. Gestern kam ein Händler aus dem Norden. Er bot Felle und Bernstein an. Wir gaben ihm Wein und Salz. Ein Wachturm brannte letzte Woche, wir wissen nicht, wer es war.“ Dieser Brief ist erfunden. Er ist nach den Briefen gestaltet, die man in Vindolanda in Britannien fand.
+**Am Limes, um das Jahr 100 n. Chr.** Der **Limes** ist die bewachte Grenze des Römischen Reiches. Dort dient jetzt Marcus. Marcus Marcius (erfunden) schreibt an seine Schwester Valeria (erfunden): „Die Nächte sind kalt. Schick mir bitte warme Socken. Gestern kam ein Händler aus dem Norden. Er bot Felle und Bernstein an. Wir gaben ihm Wein und Salz. Ein Wachturm brannte letzte Woche, wir wissen nicht, wer es war.“ Dieser Brief ist erfunden. Sein Vorbild sind echte Briefe, die man in Vindolanda fand, einem römischen Lager in Britannien.
+
+Was schrieben die Menschen an der Grenze wirklich? Ein echter Brief aus Vindolanda zeigt es.
 
 > Am dritten Tag vor den Iden des September, liebe Lepidina, lade ich dich herzlich zu meinem Geburtstag ein. Komm unbedingt, damit der Tag für mich schöner wird. Grüße deinen Cerialis. Mein Aelius und der kleine Sohn grüßen dich.
 >
 > – Claudia Severa, Vindolanda-Tafel 291 (eigene Nacherzählung), um 100
 
-Bild: Foto einer dünnen Holztafel mit Zeilen alter Tintenschrift. Bildunterschrift: Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag am Hadrianswall in Britannien, nicht am Rhein.
+Was bedeuten die Namen und Wörter? Die „Iden“ waren bei den Römern die Mitte eines Monats, im September der 13. Gemeint ist also der 11. September. Lepidina ist die Freundin, Cerialis ist ihr Mann. Aelius ist der Mann der Claudia Severa.
+
+Bild: Foto einer dünnen Holztafel mit Zeilen alter Tintenschrift. Bildunterschrift: Die Vindolanda-Tafel 291 (British Museum): die Geburtstagseinladung der Claudia Severa, mit ihrem eigenhändigen Gruß am Ende. Vindolanda lag in Britannien, nicht am Rhein. Dort bauten die Römer ab 122 n. Chr. den Hadrianswall, eine lange Grenzmauer.
 
 Quellenkärtchen: Die Geburtstagseinladung:
 - Frage | Antwort
@@ -57,22 +61,34 @@ Quellenkärtchen: Die Geburtstagseinladung:
 - Wer? | Claudia Severa (echt), Frau eines römischen Kommandanten, an Sulpicia Lepidina (echt)
 - Wann? | um 100
 - Für wen? | Nur für Lepidina, die Frau des Kommandanten von Vindolanda
-- Warum? | Sie wollte eine Freundin zum Geburtstag einladen.
+- Warum? | Sie wollte, dass ihre Freundin zum Geburtstag kommt.
 - Überrest oder Tradition? | Überrest: Ein Alltagsbrief, nicht für die Nachwelt gedacht. Er blieb im feuchten Boden erhalten.
 
 ### Eine Grenze, an der Menschen sich begegneten
 
-Der **Limes** war die Grenze des Römischen Reiches, gesichert durch Wachtürme, Kastelle, einen Graben und eine Palisade oder Mauer. Der Obergermanisch-Raetische Limes zog sich vom Rhein bis zur Donau, etwa 550 Kilometer. Die Römer und die **Germanen** jenseits der Grenze kämpften manchmal. Im Jahr 9 verlor der römische Feldherr Varus drei Legionen im Teutoburger Wald gegen Germanen unter Arminius. Meist aber herrschte Alltag: Händler kreuzten die Grenze, Germanen dienten als Soldaten im römischen Heer, und römische Waren kamen weit nach Norden. Karte: Der Limes ist als schmaler Streifen eingezeichnet.
+**Die Grenze:** Am Limes standen Wachtürme und Kastelle, also befestigte Lager für Soldaten. Dazu kamen ein Graben und eine Mauer oder eine Palisade, ein Zaun aus Pfählen. So konnten die Römer sehen und bestimmen, wer in ihr Reich kam. Der Teil zwischen Rhein und Donau heißt Obergermanisch-Raetischer Limes, nach den Provinzen Obergermanien und Raetien. Provinzen sind Gebiete, die Rom erobert hatte und verwaltete. Er war etwa 550 Kilometer lang.
+
+**Kämpfe:** Jenseits der Grenze lebten die **Germanen**. Rom wollte auch über Germanen herrschen, doch viele wehrten sich. Im Jahr 9, also vor dem Bau des Limes, schlugen Germanen unter ihrem Anführer Arminius den römischen Feldherrn Varus im Teutoburger Wald. Varus verlor drei Legionen, große Einheiten des Heeres.
+
+**Alltag:** Meist aber blieb es friedlich, weil beide Seiten voneinander etwas wollten. Händler zogen über die Grenze, denn auf der anderen Seite gab es begehrte Waren. Manche Germanen dienten sogar als Soldaten im römischen Heer, weil sie dort Geld verdienten.
+
+Wie bewachten die Römer die Grenze? Das Foto zeigt einen nachgebauten Turm.
 
 Bild: Foto eines hölzernen Turms auf einer Wiese, mit einem Zaun aus Pfählen daneben. Bildunterschrift: Ein nachgebauter hölzerner Wachturm am Rätischen Limes bei Rainau-Buch (Baden-Württemberg).
 
+Wo verlief der Limes? Auf der Karte ist er als schmaler Streifen eingezeichnet. Der Rhein fließt von den Alpen nach Norden zur Nordsee. Die Donau fließt von Süddeutschland nach Osten. Der Limes begann am Rhein bei Koblenz und endete an der Donau bei Eining, nahe Regensburg. Köln liegt am Rhein, nordwestlich vom Anfang des Limes. Trier liegt an der Mosel, westlich des Rheins und damit hinter der Grenze. Kalkriese liegt bei Osnabrück, also außerhalb des Reiches, nördlich des Limes.
+
 Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über den Taunus, den Main und den Neckar bis zur Donau bei Eining. Rechts des Rheins liegt römisches Land. Orte: Köln, Mainz, Trier, Xanten, Augsburg, Regensburg und Kalkriese.
 
-- **Limes**: Die befestigte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
+- **Limes**: Die bewachte Grenze des Römischen Reiches mit Wachtürmen und Kastellen.
 
 - **Germanen**: Die vielen Völker, die nördlich und östlich des Römischen Reiches lebten. Das Wort „Germanen“ kommt von den Römern.
 
-**Zwei Sichten (erfunden):** **Marcus** (Offizier): „Der Limes schützt Rom. Wer hier handeln will, meldet sich bei uns.“ **Hrodo** (germanischer Händler): „Ich verkaufe Felle und Bernstein. Römische Münzen sind in meinem Dorf gern gesehen.“
+Wie dachten die Menschen auf beiden Seiten über die Grenze? Die beiden folgenden Stimmen sind erfunden.
+
+**Marcus** (Offizier): „Ich soll das Reich vor Angriffen schützen. Deshalb meldet sich bei uns, wer hier handeln will.“
+
+**Hrodo** (germanischer Händler): „Ich verkaufe Felle und Bernstein an die Römer. Mit ihren Münzen kann ich viel kaufen. Deshalb nehme ich den Weg zur Grenze auf mich.“
 
 ### Übung
 
@@ -88,10 +104,10 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 
 ### Aufgabe limes-sicht
 
-- Aufgabe: Ordne zu, wer was sagen könnte.
+- Aufgabe: Wer könnte was über das Leben an der Grenze sagen? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Marcus, Offizier – „Der Limes schützt das Reich, und wir kontrollieren den Handel.“; Hrodo, Händler – „Römisches Geld hilft mir, Felle und Bernstein zu verkaufen.“; Claudia Severa – „Ich lade dich zu meinem Geburtstag ein.“
-- Erklärung: Jede Person sieht die Grenze anders: als Schutz, als Marktplatz oder als Ort ihres Alltags.
+- Lösung: Marcus, Offizier – „Der Limes schützt das Reich, und wir kontrollieren den Handel.“; Hrodo, Händler – „Für meine Felle bekomme ich dort römische Münzen.“; Claudia Severa – „Ich lebe bei den Soldaten und wünsche mir Besuch von meiner Freundin.“
+- Erklärung: Jede Person erlebt die Grenze anders, weil sie dort eine andere Aufgabe hat oder etwas anderes will.
 - Link: [../?via=tutor#limes-sicht](../?via=tutor#limes-sicht)
 
 ### Aufgabe limes-brief
@@ -99,19 +115,19 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 - Aufgabe: Welche Aussage über die Sicht von Marcus und Hrodo auf den Limes stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Marcus sieht Schutz und Kontrolle, Hrodo sieht vor allem Handelschancen – Beide treffen sich am Limes, aber aus verschiedenen Gründen.
-  - ✗ Beide sehen den Limes vor allem als Hindernis für ihre Geschäfte – Marcus ist Offizier und will die Grenze sichern.
-  - ✗ Marcus sieht Handelschancen, Hrodo sieht Schutz und Kontrolle – Die Rollen sind vertauscht: Der Offizier kontrolliert, der Händler verkauft.
-- Lösung: Marcus sieht Schutz und Kontrolle, Hrodo sieht vor allem Handelschancen
-- Erklärung: Wer an der Grenze lebt, sieht sie je nach Rolle anders: als Schutz, Kontrolle oder Markt.
+  - ✗ Marcus will die Grenze für Händler sperren, Hrodo will sie angreifen – Lies noch einmal, was die beiden selbst sagen.
+  - ✓ Marcus will die Grenze bewachen, Hrodo will an ihr Handel treiben – Beide sind am Limes, aber aus verschiedenen Gründen.
+  - ✗ Marcus will an der Grenze Handel treiben, Hrodo will sie bewachen – Überlege, welche Aufgabe ein Offizier hat und was ein Händler will.
+- Lösung: Marcus will die Grenze bewachen, Hrodo will an ihr Handel treiben
+- Erklärung: Was jemand an der Grenze tun muss oder will, bestimmt, wie er sie sieht.
 - Link: [../?via=tutor#limes-brief](../?via=tutor#limes-brief)
 
 ### Aufgabe limes-waren
 
-- Aufgabe: Ordne jede Ware ihrer Herkunft und ihrem Weg über den Limes zu.
+- Aufgabe: Woher kam jede Ware, und wer wollte sie haben? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wein – kam aus den römischen Provinzen und war bei Germanen begehrt; Felle – kamen aus dem Norden und wurden an Römer verkauft; Bernstein – kam von der Ostsee und war bei Römern begehrt
-- Erklärung: Gehandelt wurde, was der andere nicht hatte: Römisches ging nach Norden, Nördliches nach Süden.
+- Lösung: Wein – kam aus den römischen Provinzen und war bei den Germanen begehrt; Felle – kamen aus dem Norden und wurden an Römer verkauft; Bernstein – kam von der Ostsee und war bei den Römern begehrt
+- Erklärung: Jede Seite kaufte, was sie selbst nicht hatte. Deshalb gingen Waren in beide Richtungen über die Grenze.
 - Link: [../?via=tutor#limes-waren](../?via=tutor#limes-waren)
 
 ### Aufgabe limes-laenge
@@ -119,7 +135,7 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 - Aufgabe: Wie lang war der Obergermanisch-Raetische Limes ungefähr? Bis 50 Kilometer daneben zählt noch als richtig.
 - Antwortformat: eine Zahl eintippen (Kilometer)
 - Lösung: 550 Kilometer (erlaubte Abweichung: 50 Kilometer)
-- Erklärung: Etwa 550 Kilometer. Heute gehört der Limes zum Welterbe.
+- Erklärung: Etwa 550 Kilometer. Heute gehört der Limes zum Welterbe: Er gilt als so wertvoll, dass er für alle Menschen erhalten werden soll.
 - Link: [../?via=tutor#limes-laenge](../?via=tutor#limes-laenge)
 
 ### Aufgabe limes-nur-kampf
@@ -127,9 +143,9 @@ Interaktiv: Karte des Limes um 150: Der Limes läuft vom Rhein bei Koblenz über
 - Aufgabe: Hrodo bringt römische Münzen in sein germanisches Dorf. Was zeigt das über die Grenze?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Grenze trennte, verband aber beide Seiten durch Handel – Münzen und Waren überquerten den Limes.
-  - ✗ Hrodo war römischer Soldat und kehrte nach Hause zurück – Hrodo ist ein germanischer Händler.
-  - ✗ Das germanische Dorf gehörte zum Römischen Reich – Das Dorf lag jenseits der Grenze.
-- Lösung: Die Grenze trennte, verband aber beide Seiten durch Handel
-- Erklärung: Am Limes mischten sich Kampf, Handel und Alltag.
+  - ✗ Die Römer verboten den Menschen jenseits der Grenze den Handel – Hrodo durfte handeln, wenn er sich meldete.
+  - ✗ Germanische Dörfer nahe der Grenze gehörten zum Römischen Reich – Hrodos Dorf lag jenseits der Grenze.
+  - ✓ Menschen auf beiden Seiten handelten über die Grenze hinweg – Münzen kamen mit den Händlern über die Grenze.
+- Lösung: Menschen auf beiden Seiten handelten über die Grenze hinweg
+- Erklärung: Am Limes gab es beides: Kämpfe und friedlichen Alltag mit Handel.
 - Link: [../?via=tutor#limes-nur-kampf](../?via=tutor#limes-nur-kampf)

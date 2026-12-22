@@ -43,10 +43,10 @@ Kurze Wiederholung zu Spuren der Vergangenheit und zur Demokratie in Athen.
 
 ### Kannst du das schon?
 
-**Spuren der Vergangenheit:** Ich kann in meiner Umgebung Spuren der Vergangenheit finden, zum Beispiel alte Gebäude, Straßennamen oder Denkmäler. Solche Spuren erzählen, was früher war.
+**Spuren der Vergangenheit:** Ich kann in meiner Umgebung Spuren der Vergangenheit finden, zum Beispiel alte Gebäude, Straßennamen oder Denkmäler. Solche Spuren erzählen uns, was früher war.
 
-**Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte, zum Beispiel mit Volksversammlung, Rat und Scherbengericht. Dort entschieden die Bürger selbst.
+**Attische Demokratie:** Ich kann beschreiben, wie die Demokratie in Athen funktionierte. Demokratie heißt: Die Bürger entscheiden selbst. In Athen taten sie das zum Beispiel in der Volksversammlung. Dazu kamen der Rat und das Scherbengericht. Beim Scherbengericht schrieben die Bürger einen Namen auf eine Tonscherbe. Wer die meisten Stimmen bekam, musste die Stadt für zehn Jahre verlassen.
 
 Kurztest: Ein Straßenname wie „Römerstraße“ ist …
-- eine Spur der Vergangenheit. ✓: Er erinnert an früher.
-- kein Hinweis auf früher.: Namen bewahren oft alte Geschichte.
+- eine Spur der Vergangenheit. ✓: Er erinnert uns an früher.
+- ein Hinweis auf das heutige Ziel.: Überlege, wann die Römer gelebt haben.

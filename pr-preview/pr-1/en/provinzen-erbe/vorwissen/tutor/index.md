@@ -43,10 +43,10 @@ A short reminder about traces of the past and democracy in Athens.
 
 ### Can you do this already?
 
-**Traces of the past:** I can find traces of the past in my surroundings, for example old buildings, street names or monuments. Such traces tell what was there before.
+**Traces of the past:** I can find traces of the past in my surroundings, for example old buildings, street names or monuments. Such traces tell us what was there before.
 
-**Athenian democracy:** I can describe how democracy worked in Athens, for example with the assembly, the council and ostracism. There the citizens decided themselves.
+**Athenian democracy:** I can describe how democracy worked in Athens. Democracy means: the citizens decide themselves. In Athens they did this, for example, in the assembly. There were also the council and ostracism. In an ostracism the citizens wrote a name on a piece of broken pottery. The man with the most votes had to leave the city for ten years.
 
 Short test: A street name like “Roman Road” is …
 - a trace of the past. ✓: It reminds us of earlier times.
-- no hint of earlier times.: Names often keep old history.
+- a sign of where it leads today.: Think about when the Romans lived.
