@@ -7,6 +7,11 @@ description:
   en: Describe how a Roman family was built and what role father, mother, children and slaves had.
 competencies:
   - roemische-familie
+scope:
+  de: |
+    Zur römischen familia gehörten Eltern, Kinder und die Sklaven des Hauses. Der pater familias hatte bis zu seinem Tod Macht über Kinder, Enkel und Sklaven. Die Mutter führte den Haushalt, durfte aber weder wählen noch ein Amt haben. Söhne wurden für Senat, Gericht oder Heer ausgebildet, Töchter früh verheiratet. Sklaven hatten keine Rechte, manche wurden freigelassen. Am Ende beantwortet die Seite die Leitfrage des Kapitels: Zuerst bestimmten vor allem Adlige, dann erkämpften die Plebejer mehr Mitsprache, Frauen und Sklaven blieben ohne Stimme. Eheformen, Erbrecht und Schule werden nicht genauer behandelt.
+  en: |
+    The Roman familia included parents, children and the slaves of the house. The pater familias had power over children, grandchildren and slaves until his death. The mother ran the household but could neither vote nor hold office. Sons were trained for the senate, the courts or the army, daughters were married early. Slaves had no rights, some were set free. At the end the page answers the chapter's key question: at first mostly nobles decided, then the plebeians won more of a say, while women and slaves still had no vote. Forms of marriage, inheritance law and schooling are not treated in detail.
 blocks:
   - type: section
     id: einstieg

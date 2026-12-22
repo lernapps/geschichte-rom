@@ -7,6 +7,11 @@ description:
   en: Describe how the republic was built, with consuls, senate and assembly.
 competencies:
   - roemische-republik
+scope:
+  de: |
+    In der Republik gab es zwei Konsuln, die nur ein Jahr amtierten und das Heer führten, damit keiner allein herrschte. Der Senat aus etwa 600 erfahrenen Männern auf Lebenszeit beriet sie. Die Volksversammlung der Bürger wählte die Beamten und beschloss Gesetze. In Notlagen ernannten die Konsuln früher für höchstens sechs Monate einen Diktator; Sulla und Caesar hielten später diese Frist nicht ein. Der Grieche Polybios sah in dieser Ordnung Königliches, Aristokratisches und Demokratisches gemischt. Weitere Ämter und das genaue Wahlverfahren werden nicht behandelt.
+  en: |
+    In the republic there were two consuls, who served for only one year and led the army, so that no one ruled alone. The senate of about 600 experienced men, members for life, advised them. The citizens' assembly elected the officials and passed laws. In emergencies the consuls once appointed a dictator for six months at most; Sulla and Caesar later did not keep to this limit. The Greek Polybius saw this order as a mixture of royal, aristocratic and democratic elements. Other offices and the exact voting procedure are not covered.
 blocks:
   - type: section
     id: einstieg

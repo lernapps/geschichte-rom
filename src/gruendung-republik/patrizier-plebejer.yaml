@@ -7,6 +7,11 @@ description:
   en: Explain the struggle between patricians and plebeians and how the plebeians won more rights.
 competencies:
   - patrizier-und-plebejer
+scope:
+  de: |
+    Die Patrizier waren die alten Adelsfamilien und hatten lange allein die hohen Ämter und Priesterämter. Die Plebejer waren alle übrigen Bürger, etwa Bauern, Handwerker und Händler; sie mussten im Heer kämpfen, hatten aber kaum Rechte. Nach der Überlieferung zogen sie 494 v. Chr. aus der Stadt und verweigerten Arbeit und Kriegsdienst. Menenius Agrippa holte sie mit der Fabel vom Magen und den Gliedern zurück, und sie erhielten Volkstribunen mit Vetorecht. Später folgten aufgeschriebene Gesetze (um 450), der Zugang zum Konsulat (367) und Beschlüsse der Plebejerversammlung für alle (287). Rom gab nach, weil es die Plebejer brauchte. Frauen und Sklaven gewannen dadurch kein Stimmrecht. Einzelne Gesetzestexte und weitere Auszüge sind nicht Thema.
+  en: |
+    The patricians were the old noble families, and for a long time only they held the high offices and priesthoods. The plebeians were all other citizens, such as farmers, craftsmen and traders; they had to fight in the army but had hardly any rights. According to tradition they left the city in 494 BC and refused to work or serve as soldiers. Menenius Agrippa brought them back with the fable of the stomach and the limbs, and they received tribunes of the people with a veto. Later came written laws (about 450), access to the consulship (367) and resolutions of the plebeian assembly binding everyone (287). Rome gave way because it needed the plebeians. Women and slaves gained no vote from this. The wording of individual laws and further walkouts are not covered.
 blocks:
   - type: section
     id: einstieg

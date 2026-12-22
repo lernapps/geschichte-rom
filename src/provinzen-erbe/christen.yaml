@@ -7,6 +7,11 @@ description:
   en: Describe how Christians in the Roman Empire were first persecuted and Christianity then became the state religion.
 competencies:
   - christen-im-roemischen-reich
+scope:
+  de: |
+    Das Christentum, der Glaube an Jesus Christus, entstand in Judäa und verbreitete sich über die Straßen des Reiches. Weil Christen nur an einen Gott glaubten, opferten sie weder den römischen Göttern noch dem Kaiser; viele Römer hielten sie deshalb für verdächtig. Verfolgungen gab es etwa unter Nero nach dem Brand Roms 64 und unter Diokletian um 303; Plinius fragte um 112 Kaiser Trajan, wie er mit Christen verfahren solle. Die Hoffnung auf ein Leben nach dem Tod, die Hilfe für Arme und Kranke und die Offenheit für alle ließen die Gemeinden wachsen. 313 gewährte Konstantin Religionsfreiheit, 380 machte Theodosius das Christentum zur Staatsreligion. Die Seite bewertet keinen Glauben und behandelt weder die Glaubenslehre im Einzelnen noch die spätere Kirchengeschichte.
+  en: |
+    Christianity, the faith in Jesus Christ, began in Judaea and spread along the roads of the empire. Because Christians believed in only one God, they sacrificed neither to the Roman gods nor to the emperor; many Romans therefore found them suspicious. There were persecutions, for example under Nero after the fire of Rome in 64 and under Diocletian about 303; about 112 Pliny asked Emperor Trajan how to deal with Christians. Hope of a life after death, help for the poor and sick and openness to everyone made the communities grow. In 313 Constantine granted freedom of religion, in 380 Theodosius made Christianity the state religion. The page judges no faith and covers neither the teachings in detail nor later church history.
 blocks:
   - type: section
     id: einstieg

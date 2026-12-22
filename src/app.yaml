@@ -15,3 +15,22 @@ intro:
     On the way you keep asking: Is this legend or history? Who is telling this, and why? You also see on maps how the Roman Empire grows.
 languages: [de, en]
 chapters: [gruendung-republik, weltreich-kaiserzeit, provinzen-erbe]
+scope:
+  text:
+    de: |
+      Die App zeigt die Geschichte Roms in drei Kapiteln. Erstens Gründungssage, Herrschaftsformen, Republik, Patrizier und Plebejer und die römische Familie. Zweitens die Ausdehnung zum Weltreich, die Krise der Republik, Caesar und Augustus und der Alltag in Rom. Drittens Romanisierung, Limes, Christen im Reich und das Erbe Roms. Durchgehend geht es darum, Sage von Geschichte zu unterscheiden, bei Quellen nach Verfasser und Absicht zu fragen und die Sicht der verschiedenen Gruppen zu erklären. Die Familie Marcius ist erfunden.
+    en: |
+      The app presents the history of Rome in three chapters. First the founding legend, forms of rule, the republic, patricians and plebeians and the Roman family. Second the growth into a world empire, the crisis of the republic, Caesar and Augustus and daily life in Rome. Third Romanisation, the limes, Christians in the empire and Rome's legacy. Throughout, the point is to tell legend from history, to ask who wrote a source and why, and to explain the views of the different groups. The Marcius family is invented.
+  out:
+    - de: "Spätantike nach 380, Ende des Weströmischen Reiches im Einzelnen, Völkerwanderung und Byzanz"
+      en: "Late antiquity after 380, the details of the fall of the Western Roman Empire, the Migration Period and Byzantium"
+    - de: "Griechische Geschichte und Ägypten über die kurze Wiederholung hinaus"
+      en: "Greek history and Egypt beyond the short review"
+    - de: "Latein als Sprache lernen (Grammatik, Übersetzen)"
+      en: "Learning Latin as a language (grammar, translating)"
+    - de: "Schlachtverläufe, Waffen, Kriegstechnik und Gladiatorenkämpfe im Einzelnen"
+      en: "The course of battles, weapons, military technology and gladiator fights in detail"
+    - de: "Römische Götterwelt, Sagen außer der Gründungssage und christliche Glaubenslehre"
+      en: "The Roman gods, legends other than the founding legend and Christian teachings"
+    - de: "Politik und Staaten der Gegenwart"
+      en: "Present-day politics and states"

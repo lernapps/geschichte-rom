@@ -7,6 +7,11 @@ description:
   en: Tell monarchy, aristocracy and democracy apart and place the periods of Rome.
 competencies:
   - herrschaftsformen
+scope:
+  de: |
+    Herrschaftsformen lassen sich danach ordnen, wer entscheidet: einer (Monarchie), wenige vornehme Familien (Aristokratie) oder viele Bürger (Demokratie). Rom hatte nach der Überlieferung zuerst Könige, ab 509 v. Chr. die Republik mit gewählten Beamten auf Zeit und ab 27 v. Chr. Kaiser. Auch in einer Demokratie wie Athen durften nicht alle mitbestimmen. Spätere oder heutige Staatsformen gehören nicht dazu.
+  en: |
+    Forms of rule can be sorted by who decides: one person (monarchy), a few noble families (aristocracy) or many citizens (democracy). According to tradition Rome first had kings, from 509 BC the republic with officials elected for a limited time, and from 27 BC emperors. Even in a democracy like Athens not everyone had a say. Later or present-day forms of government are not covered.
 blocks:
   - type: section
     id: einstieg

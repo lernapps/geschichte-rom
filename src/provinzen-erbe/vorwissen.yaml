@@ -6,6 +6,11 @@ description:
   de: "Kurze Wiederholung zu Spuren der Vergangenheit und zur Demokratie in Athen."
   en: "A short reminder about traces of the past and democracy in Athens."
 recap: [geschichte/spuren-der-vergangenheit, geschichte/attische-demokratie]
+scope:
+  de: |
+    Wiederholung vor dem Kapitel: Gebäude, Straßennamen und Denkmäler sind Spuren, die von früher erzählen. In der attischen Demokratie entschieden die Bürger selbst, in der Volksversammlung, mit dem Rat und im Scherbengericht, das einen Mann für zehn Jahre aus der Stadt schickte. Die Seite frischt nur dieses Wissen auf und vertieft Athen nicht.
+  en: |
+    A review before the chapter: buildings, street names and monuments are traces that tell of the past. In Athenian democracy the citizens decided themselves, in the assembly, with the council and in ostracism, which sent a man out of the city for ten years. The page only refreshes this knowledge and goes no deeper into Athens.
 blocks:
   - type: section
     id: wiederholung

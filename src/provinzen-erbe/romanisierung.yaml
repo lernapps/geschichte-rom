@@ -7,6 +7,11 @@ description:
   en: Explain how the Romans shaped life in the provinces, including in present-day Germany.
 competencies:
   - romanisierung
+scope:
+  de: |
+    Romanisierung heißt, dass Menschen in den Provinzen vieles Römische übernahmen und mit Eigenem mischten. Rom brachte Straßen, Kastelle, Städte wie Köln, Trier und Augsburg, Latein, Recht, Münzen und Waren. Mitgemacht haben viele wegen Vorteilen, Ansehen und dem Bürgerrecht, das nach Militärdienst oft verliehen wurde und ab 212 fast allen Freien zustand. Tacitus sieht in der römischen Lebensweise auch ein Mittel der Unterwerfung; die Britannier selbst kommen nicht zu Wort. 117 war das Reich am größten. Die einzelnen Kulturen der Provinzen vor Rom werden nicht behandelt.
+  en: |
+    Romanisation means that people in the provinces took over much that was Roman and mixed it with their own ways. Rome brought roads, forts, towns such as Cologne, Trier and Augsburg, Latin, law, coins and goods. Many joined in for the advantages, for standing and for citizenship, which was often granted after military service and from 212 belonged to almost all free people. Tacitus also sees the Roman way of life as a means of subjection; the Britons themselves are not heard. In 117 the empire was at its largest. The individual cultures of the provinces before Rome are not covered.
 blocks:
   - type: section
     id: leitfrage

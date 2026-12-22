@@ -7,6 +7,11 @@ description:
   en: Describe how Rome grew from a city-state to a world empire and show the stages on a map.
 competencies:
   - expansion-roms
+scope:
+  de: |
+    Rom wuchs von der Stadt am Tiber zum Weltreich: bis 264 v. Chr. fast ganz Italien, dann drei Punische Kriege gegen Karthago mit dem Gewinn von Sizilien, Sardinien und Teilen Hispaniens; 146 v. Chr. Zerstörung Karthagos und Korinths, Provinz Africa, Makedonien und Griechenland; später Gallien, Gebiete im Osten wie Kleinasien und 30 v. Chr. Ägypten. Gründe waren Beute, Land, Ruhm der Feldherren und Sicherheit. Viele Besiegte verloren Freiheit und Besitz. Eroberte Gebiete außerhalb Italiens hießen Provinzen. Schlachten, Feldherren wie Hannibal und Kriegstechnik sind nicht Thema.
+  en: |
+    Rome grew from a city on the Tiber into a world empire: almost all of Italy by 264 BC, then three Punic Wars against Carthage, which brought Sicily, Sardinia and parts of Hispania; in 146 BC the destruction of Carthage and Corinth, the province of Africa, Macedonia and Greece; later Gaul, lands in the east such as Asia Minor, and Egypt in 30 BC. The reasons were booty, land, glory for the generals and security. Many of the defeated lost their freedom and property. Conquered lands outside Italy were called provinces. Battles, generals such as Hannibal and military technology are not covered.
 blocks:
   - type: section
     id: leitfrage

@@ -7,6 +7,11 @@ description:
   en: Explain how Caesar and Augustus came to rule alone and how the republic turned into the imperial age.
 competencies:
   - caesar-und-augustus
+scope:
+  de: |
+    Caesar eroberte Gallien, überschritt 49 v. Chr. mit dem Heer den Rubikon, gewann den Bürgerkrieg, ließ sich zum Diktator auf Lebenszeit machen und wurde 44 v. Chr. ermordet. Sein Adoptivsohn Octavian besiegte 31 v. Chr. bei Actium Antonius und Kleopatra und erhielt 27 v. Chr. den Namen Augustus. Als Princeps ließ er Senat und Ämter bestehen, herrschte aber durch das Heer, das er bezahlte: das Prinzipat. Viele nahmen es hin, weil endlich Frieden war. Sein Tatenbericht und seine Münzen zeigen, wie er gesehen werden wollte, und sind kritisch zu lesen. Die späteren Kaiser werden hier nicht behandelt.
+  en: |
+    Caesar conquered Gaul, crossed the Rubicon with his army in 49 BC, won the civil war, had himself made dictator for life and was murdered in 44 BC. His adopted son Octavian defeated Antony and Cleopatra at Actium in 31 BC and received the name Augustus in 27 BC. As princeps he kept the senate and the offices, but ruled through the army, which he paid: the principate. Many accepted this because there was peace at last. His account of his deeds and his coins show how he wanted to be seen and must be read critically. The later emperors are not covered here.
 blocks:
   - type: section
     id: einstieg

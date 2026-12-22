@@ -7,6 +7,11 @@ description:
   en: Show traces of Greek and Roman antiquity in our culture, for example in language, buildings, law and politics.
 competencies:
   - erbe-der-antike
+scope:
+  de: |
+    Spuren der Antike im Alltag: Wörter aus dem Latein (Straße, Mauer, Fenster, Kaiser), römische Städte wie Köln, Trier, Augsburg und Regensburg, Straßen, Brücken, Bäder und Wasserleitungen, aufgeschriebenes und geordnetes Recht, die Begriffe Republik und Senat und die Monatsnamen Juli und August. Die Demokratie stammt dagegen aus Athen. Am Ende beantwortet die Seite die Leitfrage, wie Rom die beherrschten Länder veränderte und was blieb. 476 endete das Weströmische Reich; wie es dazu kam und was folgte, gehört nicht dazu.
+  en: |
+    Traces of antiquity in everyday life: German words from Latin (Straße, Mauer, Fenster, Kaiser), Roman towns such as Cologne, Trier, Augsburg and Regensburg, roads, bridges, baths and aqueducts, law that was written down and put in order, the terms republic and senate, and the month names July and August. Democracy, by contrast, comes from Athens. At the end the page answers the key question of how Rome changed the lands it ruled and what remained. The Western Roman Empire ended in 476; how this happened and what followed is not covered.
 blocks:
   - type: section
     id: einstieg

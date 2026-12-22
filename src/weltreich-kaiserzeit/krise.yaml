@@ -7,6 +7,11 @@ description:
   en: Explain how the conquests led to conflicts in Rome and threw the republic into crisis.
 competencies:
   - krise-der-republik
+scope:
+  de: |
+    Die Eroberungen brachten Beute und viele Sklaven. Reiche kauften immer mehr Land und ließen Sklaven auf riesigen Gütern arbeiten. Viele Kleinbauern dienten lange im Heer, ihre Höfe verfielen, und sie zogen verarmt nach Rom. Der Volkstribun Tiberius Gracchus wollte ab 133 v. Chr. Staatsland an Arme verteilen. Viele Senatoren nutzten dieses Land selbst und wehrten sich; Tiberius wurde erschlagen, sein Bruder Gaius, der auch billiges Getreide wollte, starb 121 v. Chr. Marius nahm um 107 v. Chr. Arme ins Berufsheer auf, das seinem Feldherrn mehr folgte als dem Staat; Sulla zog 88 v. Chr. gegen Rom. Sklaven erhoben sich 73 bis 71 v. Chr. unter Spartacus. Bürgerkriege zeigten die Krise. Plutarch überliefert die Rede des Tiberius erst viel später. Einzelheiten der Gesetze und Feldzüge gehören nicht dazu.
+  en: |
+    The conquests brought booty and many slaves. The rich bought more and more land and had slaves work on huge estates. Many small farmers served in the army for a long time, their farms fell into ruin, and they moved to Rome in poverty. From 133 BC the tribune Tiberius Gracchus wanted to share out state land among the poor. Many senators used this land themselves and fought back; Tiberius was beaten to death, and his brother Gaius, who also wanted cheap grain, died in 121 BC. About 107 BC Marius took poor men into a professional army, which followed its general more than the state; Sulla marched on Rome in 88 BC. Slaves rose under Spartacus from 73 to 71 BC. Civil wars showed the crisis. Plutarch passes on Tiberius's speech only much later. Details of the laws and campaigns are not covered.
 blocks:
   - type: section
     id: einstieg

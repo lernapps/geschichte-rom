@@ -6,6 +6,11 @@ description:
   de: "Kurze Wiederholung: Quellen, Monarchie und Demokratie in Athen."
   en: "A short reminder: sources, monarchy and democracy in Athens."
 recap: [geschichte/quelle-und-darstellung, geschichte/monarchie, geschichte/attische-demokratie]
+scope:
+  de: |
+    Wiederholung vor dem Kapitel: Eine Quelle stammt aus der untersuchten Zeit selbst, eine Darstellung berichtet erst später darüber. In einer Monarchie herrscht ein Einzelner, etwa der Pharao. In Athen stimmten die Bürger selbst ab, unter anderem in der Volksversammlung; Frauen, Fremde und Sklaven waren ausgeschlossen. Die Seite erinnert nur an dieses Wissen und vertieft weder Ägypten noch Athen.
+  en: |
+    A review before the chapter: a source comes from the time under study itself, an account reports on it only later. In a monarchy one person rules, for example the pharaoh. In Athens the citizens voted themselves, among other places in the assembly; women, foreigners and slaves were shut out. The page only recalls this knowledge and goes no deeper into Egypt or Athens.
 blocks:
   - type: section
     id: wiederholung

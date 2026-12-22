@@ -7,6 +7,11 @@ description:
   en: Explain what the limes was and how Romans and Germanic peoples lived and traded together on this border.
 competencies:
   - limes
+scope:
+  de: |
+    Der Limes war die bewachte Grenze mit Wachtürmen, Kastellen, Graben und Mauer oder Palisade; der obergermanisch-raetische Abschnitt zwischen Rhein und Donau war etwa 550 Kilometer lang. Jenseits lebten die Germanen. Es gab Kämpfe wie die Niederlage des Varus gegen Arminius im Jahr 9, also noch vor dem Limes, meist aber friedlichen Alltag mit Handel; manche Germanen dienten im römischen Heer. Die Tafeln aus Vindolanda in Britannien zeigen das Leben an einer Grenze. Marcus und Hrodo sind erfunden. Spätere Germaneneinfälle und das Ende des Limes sind nicht Thema.
+  en: |
+    The limes was the guarded border with watchtowers, forts, a ditch and a wall or palisade; the Upper German-Raetian stretch between the Rhine and the Danube was about 550 kilometres long. Beyond it lived the Germanic peoples. There was fighting, such as the defeat of Varus by Arminius in AD 9, before the limes was built, but mostly peaceful daily life with trade; some Germanic men served in the Roman army. The tablets from Vindolanda in Britain show life on a frontier. Marcus and Hrodo are invented. Later Germanic invasions and the end of the limes are not covered.
 blocks:
   - type: section
     id: einstieg
